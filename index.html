@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOTTA의 FM27 모드</title>
+<meta name="description" content="Football Manager 27에 넣어 쓰는 한국어 모드 다섯 개. 출전시간 알림 & 단톡방, 훈련 기초 자동화, 이적시장 마감 알림, 구단주 핫라인, 시즌 결산.">
+<link rel="canonical" href="https://motta-fm.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0F0F0F">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://motta-fm.github.io/">
+<meta property="og:title" content="MOTTA의 FM27 모드">
+<meta property="og:description" content="Football Manager 27 한국어 모드 다섯 개. 언제나 최신판을 받고, 설치한 뒤에는 스스로 업데이트됩니다.">
+<meta property="og:image" content="https://motta-fm.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css">
+<style>
+:root{
+  --page:#161616; --side:#0F0F0F; --panel:#1C1C1C; --head:#222222; --cell:#262626;
+  --line:#2C2C2C; --line-strong:#3A3A3A;
+  --text:#F2F2F0; --dim:#B3B3AD; --faint:#8E8E89;
+  --blue:#73B3FF; --blue-chip:rgba(115,179,255,.18); --blue-chip-on:rgba(115,179,255,.30);
+  --ok:#7CCB93; --wait:#E3B661; --no:#8E8E89;
+  --note:rgba(227,182,97,.10); --note-line:rgba(227,182,97,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--page);color:var(--text);font-family:"Wanted Sans Variable","Wanted Sans",-apple-system,"Malgun Gothic",sans-serif;
+  font-size:16px;line-height:1.65;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:3px}
+
+.app{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+
+/* 왼쪽 메뉴 (FM 왼쪽 메뉴처럼) */
+.side{background:var(--side);border-right:1px solid var(--line);position:sticky;top:0;height:100vh;overflow:auto;padding:22px 0}
+.brand{padding:0 22px 22px;border-bottom:1px solid var(--line)}
+.brand b{display:block;font-size:19px;font-weight:700;letter-spacing:.01em}
+.brand span{font-size:14px;color:var(--faint)}
+.grp{padding:18px 0 6px}
+.grp h2{padding:0 22px 6px;font-size:13px;font-weight:600;color:var(--faint)}
+.menu a{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:9px 22px;color:var(--dim);text-decoration:none;font-size:15px;border-left:3px solid transparent}
+.menu a:hover{background:rgba(255,255,255,.05);color:var(--text)}
+.menu a[aria-current="true"]{background:rgba(255,255,255,.07);color:var(--text);border-left-color:var(--blue)}
+.menu a small{font-size:12.5px;color:var(--faint);font-variant-numeric:tabular-nums}
+
+/* 오른쪽 */
+.main{min-width:0}
+.inner{max-width:1240px;padding:0 48px}
+.top{padding:48px 0 40px;border-bottom:1px solid var(--line)}
+.top h1{font-size:42px;font-weight:700;line-height:1.25;letter-spacing:-.015em}
+.top p{margin-top:12px;color:var(--dim);font-size:17px;max-width:40em}
+.top .acts{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.top .count{margin-left:8px;color:var(--faint);font-size:15px}
+
+.btn{display:inline-flex;align-items:center;gap:9px;font:inherit;font-size:15px;font-weight:600;line-height:1;padding:13px 18px;border-radius:6px;border:1px solid transparent;cursor:pointer;text-decoration:none}
+.btn-main{background:var(--blue-chip);color:#D6E8FF;border-color:rgba(115,179,255,.35)}
+.btn-main:hover{background:var(--blue-chip-on)}
+.btn-sub{background:var(--cell);color:var(--text);border-color:var(--line-strong)}
+.btn-sub:hover{background:#2E2E2E}
+.btn svg{width:16px;height:16px}
+
+/* 패널 */
+.panel{margin-top:32px;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.panel > header{background:var(--head);border-bottom:1px solid var(--line);padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.panel > header h2{font-size:15px;font-weight:700}
+.panel > header span{font-size:13.5px;color:var(--faint)}
+
+/* 모드 자세히 */
+.detail{display:grid;grid-template-columns:3fr 2fr}
+.detail figure{border-right:1px solid var(--line);background:#121212}
+.detail figure img{width:100%;height:100%;min-height:420px;object-fit:cover;object-position:top left;display:block}
+.detail .info{padding:28px 30px}
+.detail h3{font-size:28px;font-weight:700;line-height:1.3}
+.detail .ver{margin-top:4px;color:var(--faint);font-size:14.5px}
+.detail .line{margin-top:14px;font-size:17px}
+.detail ul{margin-top:12px;padding-left:1.1em;color:var(--dim)}
+.detail li{margin-top:5px}
+.detail li::marker{color:var(--faint)}
+.caution{margin-top:16px;background:var(--note);border:1px solid var(--note-line);color:#F0D9A8;border-radius:6px;padding:12px 14px;font-size:14.5px}
+.news{margin-top:18px;background:var(--cell);border-radius:6px;padding:12px 14px;font-size:14.5px;color:var(--dim)}
+.news b{color:var(--text);font-weight:600}
+.news ul{margin-top:4px}
+.facts{margin-top:16px;display:grid;grid-template-columns:max-content 1fr;gap:3px 16px;font-size:14.5px}
+.facts dt{color:var(--faint)} .facts dd{color:var(--dim)}
+.detail .acts{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.file{margin-top:8px;font-size:13.5px;color:var(--faint)}
+.pager{display:flex;justify-content:space-between;border-top:1px solid var(--line);font-size:14.5px}
+.pager button{flex:1;background:none;border:0;color:var(--dim);font:inherit;padding:12px 20px;cursor:pointer;text-align:left}
+.pager button + button{text-align:right;border-left:1px solid var(--line)}
+.pager button:hover{background:rgba(255,255,255,.04);color:var(--text)}
+
+/* 표 */
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:12px 20px;text-align:left;border-bottom:1px solid var(--line)}
+thead th{font-size:13.5px;font-weight:600;color:var(--faint);background:var(--panel)}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+tbody th{font-weight:600}
+tbody th a{color:var(--text);text-decoration:none}
+tbody th a:hover{color:var(--blue)}
+.st{display:inline-flex;align-items:center;gap:8px}
+.st i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.st.ok{color:var(--ok)} .st.ok i{background:var(--ok)}
+.st.wait{color:var(--wait)} .st.wait i{border:2px solid var(--wait);width:9px;height:9px}
+.st.no{color:var(--no)} .st.no i{border:2px solid var(--line-strong);width:9px;height:9px}
+.legend{padding:12px 20px;font-size:13.5px;color:var(--faint);border-top:1px solid var(--line)}
+
+/* 설치 */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);counter-reset:s}
+.steps li{list-style:none;counter-increment:s;padding:22px 22px 24px;border-right:1px solid var(--line)}
+.steps li:last-child{border-right:0}
+.steps h3{font-size:16px;display:flex;gap:10px;align-items:center}
+.steps h3::before{content:counter(s);display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--cell);border:1px solid var(--line-strong);font-size:13px;color:var(--dim)}
+.steps p{margin-top:8px;color:var(--dim);font-size:15px}
+code{font-family:inherit;background:var(--cell);border:1px solid var(--line);padding:0 6px;border-radius:4px;font-size:.92em;color:var(--text)}
+
+/* 자주 묻는 것 */
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{cursor:pointer;list-style:none;padding:15px 48px 15px 20px;font-weight:600;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{background:rgba(255,255,255,.03)}
+.faq summary::after{content:"";position:absolute;right:22px;top:50%;width:8px;height:8px;border-right:2px solid var(--faint);border-bottom:2px solid var(--faint);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq .a{padding:0 20px 18px;color:var(--dim);max-width:52em;font-size:15px}
+
+footer{padding:40px 0 56px;color:var(--faint);font-size:13.5px}
+footer p+p{margin-top:4px}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#2A2A2A;border:1px solid var(--line-strong);color:var(--text);padding:12px 16px;border-radius:6px;font-size:15px;max-width:92vw;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+
+@media (max-width:900px){
+  .app{grid-template-columns:1fr}
+  .side{position:sticky;top:0;height:auto;z-index:5;padding:0;border-right:0;border-bottom:1px solid var(--line)}
+  .brand{padding:14px 18px 10px;border-bottom:0;display:flex;gap:10px;align-items:baseline}
+  .grp.info{display:none}
+  .grp{padding:0 0 10px}
+  .grp h2{display:none}
+  .menu{display:flex;overflow-x:auto;gap:6px;padding:0 18px;scrollbar-width:none}
+  .menu a{flex:none;border:1px solid var(--line-strong);border-radius:999px;padding:7px 13px;font-size:14px}
+  .menu a small{display:none}
+  .menu a[aria-current="true"]{border-color:var(--blue);background:var(--blue-chip)}
+  .inner{padding:0 18px}
+  .panel{scroll-margin-top:124px}
+  .top{padding:30px 0 28px}
+  .top h1{font-size:31px}
+  .top .count{margin:6px 0 0;width:100%}
+  .detail{grid-template-columns:1fr}
+  .detail figure{border-right:0;border-bottom:1px solid var(--line)}
+  .detail figure img{min-height:0;aspect-ratio:16/10;height:auto}
+  .detail .info{padding:22px 18px}
+  .detail h3{font-size:24px}
+  .steps{grid-template-columns:1fr}
+  .steps li{border-right:0;border-bottom:1px solid var(--line)}
+  th,td{padding:11px 10px;font-size:14px}
+  .lang{display:none}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><b>MOTTA</b><span>FM27 모드</span></div>
+    <div class="grp">
+      <h2>모드</h2>
+      <nav class="menu" id="menu" aria-label="모드"></nav>
+    </div>
+    <div class="grp info">
+      <h2>안내</h2>
+      <nav class="menu">
+        <a href="#compat">내 게임에서 되나요</a>
+        <a href="#install">처음 설치할 때</a>
+        <a href="#faq">자주 묻는 것</a>
+        <a href="https://github.com/wakoop" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="inner">
+      <div class="top">
+        <h1>MOTTA의 FM27 모드</h1>
+        <p>Football Manager 27에 넣어 쓰는 한국어 모드 다섯 개입니다. 받기 버튼은 언제나 가장 최신판을 받고, 설치한 뒤에는 게임을 켤 때 스스로 업데이트됩니다.</p>
+        <div class="acts">
+          <button class="btn btn-main" id="getAll">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+            다섯 개 모두 받기
+          </button>
+          <a class="btn btn-sub" href="#install">설치 순서 보기</a>
+          <span class="count" id="count"></span>
+        </div>
+      </div>
+
+      <section class="panel" id="modPanel" aria-live="polite">
+        <header><h2 id="panelTitle">모드</h2><span id="panelPos"></span></header>
+        <div class="detail" id="detail"></div>
+        <div class="pager"><button id="prev"></button><button id="next"></button></div>
+      </section>
+
+      <section class="panel" id="compat">
+        <header><h2>내 게임에서 되나요</h2><span>지금 공개된 판 기준, 모두 Windows 64비트 PC판용</span></header>
+        <table>
+          <thead><tr><th>모드</th><th>Steam</th><th>PC 게임패스</th><th>맥</th><th class="lang">게임 언어</th></tr></thead>
+          <tbody id="compatRows"></tbody>
+        </table>
+        <p class="legend">확인 전: 설치 파일이 게임 폴더를 찾아 설치는 하지만, 그 판에서 실제로 도는지는 아직 확인하지 못했습니다.</p>
+      </section>
+
+      <section class="panel" id="install">
+        <header><h2>처음 설치할 때</h2></header>
+        <ol class="steps">
+          <li><h3>BepInEx 6 넣기</h3>
+            <p>모드를 게임에 불러오는 프로그램입니다. <a href="https://builds.bepinex.dev/projects/bepinex_be/793" target="_blank" rel="noopener">BepInEx 6 IL2CPP be.793</a>(Windows x64)을 게임 폴더에 풀고, 게임을 한 번 켰다 끕니다. 이미 쓰고 있다면 넘어가세요.</p></li>
+          <li><h3>ZIP 받아 압축 풀기</h3>
+            <p>받은 ZIP을 <b>모두 압축 풀기</b>로 풉니다. GitHub의 <i>Source code</i> 파일은 설치 파일이 아닙니다.</p></li>
+          <li><h3>게임 끄고 설치 파일 실행</h3>
+            <p>FM27을 끈 뒤 ZIP 안의 <code>Install_FM27.cmd</code>를 실행합니다. 설치 파일이 없는 모드는 <code>BepInEx</code> 폴더를 게임 폴더에 덮어 넣습니다.</p></li>
+        </ol>
+      </section>
+
+      <section class="panel faq" id="faq">
+        <header><h2>자주 묻는 것</h2></header>
+        <div id="faqList"></div>
+      </section>
+
+      <footer>
+        <p>만든 사람 MOTTA. 문제가 생기면 모드마다 있는 버그 제보로 알려 주세요.</p>
+        <p>Football Manager는 Sports Interactive의 상표입니다. 이 모드들은 공식 제품이 아닙니다.</p>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="mods.js"></script>
+<script>
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const IMG = "img/";
+const base = m => `https://github.com/${OWNER}/${m.repo}`;
+const st = v => `<span class="st ${v}"><i aria-hidden="true"></i>${COMPAT_WORD[v]}</span>`;
+const info = {};   // GitHub에서 읽은 것
+
+document.getElementById("menu").innerHTML = MODS.map(m => `<a href="#${m.id}" data-id="${m.id}">${esc(m.name)}<small data-v></small></a>`).join("");
+document.getElementById("compatRows").innerHTML = MODS.map(m => `
+  <tr><th scope="row"><a href="#${m.id}">${esc(m.name)}</a></th>
+  <td>${st(m.compat.steam)}</td><td>${st(m.compat.gamepass)}</td><td>${st(m.compat.mac)}</td><td class="lang">${m.compat.lang}</td></tr>`).join("");
+document.getElementById("faqList").innerHTML = FAQ.map(f => `<details><summary>${esc(f.q)}</summary><div class="a">${f.a}</div></details>`).join("");
+
+let cur = 0;
+function show(i, scroll) {
+  cur = (i + MODS.length) % MODS.length;
+  const m = MODS[cur], d = info[m.id];
+  document.getElementById("panelTitle").textContent = m.name;
+  document.getElementById("panelPos").textContent = `${cur + 1} / ${MODS.length}`;
+  document.querySelectorAll("#menu a").forEach(a => a.setAttribute("aria-current", a.dataset.id === m.id));
+  const dl = d && d.url ? d.url : `${base(m)}/releases/latest`;
+  document.getElementById("detail").innerHTML = `
+    <figure><img src="${IMG + m.img}" alt="${esc(m.imgAlt)}"${m.imgPos ? ` style="object-position:${m.imgPos}"` : ""}></figure>
+    <div class="info">
+      <h3>${esc(m.name)}</h3>
+      <p class="ver">${d ? `${d.tag}, ${fmt.date(d.date)}에 올림` : "최신판"}</p>
+      <p class="line">${esc(m.line)}</p>
+      <ul>${m.points.map(p => `<li>${esc(p)}</li>`).join("")}</ul>
+      ${m.caution ? `<p class="caution">${esc(m.caution)}</p>` : ""}
+      ${d && d.notes.length ? `<div class="news"><b>이번 판에서 바뀐 것</b><ul>${d.notes.slice(0, 2).map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
+      <dl class="facts"><dt>여는 법</dt><dd>${esc(m.opens)}</dd><dt>필요한 것</dt><dd>${esc(m.needs)}</dd></dl>
+      <div class="acts">
+        <a class="btn btn-main" href="${dl}">${d && d.size ? `받기 (${fmt.mb(d.size)})` : "받기"}</a>
+        <a class="btn btn-sub" href="${base(m)}#readme" target="_blank" rel="noopener">설치 안내</a>
+        <a class="btn btn-sub" href="${base(m)}/issues/new/choose" target="_blank" rel="noopener">버그 제보</a>
+      </div>
+      ${d && d.file ? `<p class="file">${esc(d.file)}</p>` : ""}
+    </div>`;
+  const p = MODS[(cur - 1 + MODS.length) % MODS.length], n = MODS[(cur + 1) % MODS.length];
+  document.getElementById("prev").textContent = "‹ " + p.name;
+  document.getElementById("next").textContent = n.name + " ›";
+  if (scroll) document.getElementById("modPanel").scrollIntoView({ block: "start" });
+}
+const fromHash = () => { const i = MODS.findIndex(m => "#" + m.id === location.hash); if (i >= 0) { show(i, true); return true; } return false; };
+window.addEventListener("hashchange", fromHash);
+document.getElementById("prev").onclick = () => history.replaceState(null, "", "#" + MODS[(cur - 1 + MODS.length) % MODS.length].id) || show(cur - 1);
+document.getElementById("next").onclick = () => history.replaceState(null, "", "#" + MODS[(cur + 1) % MODS.length].id) || show(cur + 1);
+if (!fromHash()) show(0);
+else window.addEventListener("load", () => setTimeout(() => document.getElementById("modPanel").scrollIntoView({ block: "start" }), 50));
+
+MODS.forEach(async m => {
+  try {
+    info[m.id] = await latest(m);
+    document.querySelector(`#menu a[data-id="${m.id}"] [data-v]`).textContent = info[m.id].tag.replace(/-beta$/, "");
+    if (MODS[cur].id === m.id) show(cur);
+  } catch {}
+});
+Promise.all(MODS.map(m => totalDownloads(m).catch(() => null))).then(a => {
+  if (a.some(x => x === null)) return;
+  document.getElementById("count").textContent = `지금까지 모두 ${fmt.num(a.reduce((s, x) => s + x, 0))}번 받았습니다.`;
+});
+const toast = t => { const e = document.getElementById("toast"); e.textContent = t; e.classList.add("on"); clearTimeout(e._t); e._t = setTimeout(() => e.classList.remove("on"), 5000); };
+document.getElementById("getAll").addEventListener("click", () => downloadAll(toast));
+</script>
+</body>
+</html>

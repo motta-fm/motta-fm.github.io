@@ -1,0 +1,157 @@
+// 모드 자료. 내용은 각 저장소 README와 릴리스 노트 원문에서 가져왔다(2026-12-05).
+// 버전·날짜·파일·바뀐 점·받은 횟수는 GitHub에서 그때그때 읽는다.
+window.OWNER = "wakoop";
+
+// compat: ok = 확인됨, wait = 설치는 되지만 작동 확인 전, no = 안 됨
+window.MODS = [
+  {
+    id: "playtime", repo: "fm27-playtime-chat-kr", asset: /PlaytimeChat.*\.zip$/i,
+    img: "playtime.jpg", imgAlt: "선수단 단톡방과 감독 DM 화면",
+    name: "출전시간 알림 & 단톡방",
+    line: "약속한 출전시간을 지키고 있는지 경기마다 챙겨 줍니다.",
+    points: [
+      "출전시간을 약속받은 선수가 덜 뛰면 게임 메시지함으로 알려 줘요",
+      "로테이션 도우미가 몸 상태를 보고 쉬게 할 선수, 선발로 쓸 선수를 권해요",
+      "선수들이 떠드는 선수단 단톡방과, 불만이 생긴 선수의 DM이 와요"
+    ],
+    opens: "Ctrl + Shift + F4", needs: "BepInEx be.793 이상",
+    compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "상관없음" }
+  },
+  {
+    id: "chore", repo: "fm27-chore-butler-kr", asset: /ChoreButler.*\.zip$/i,
+    img: "chore.jpg", imgAlt: "훈련 기초 자동화 창과 스카우트 추천 자동 폐기 설정",
+    name: "훈련 기초 자동화",
+    line: "매번 손으로 누르던 반복 작업 세 가지를 대신 합니다.",
+    points: [
+      "주 전술의 자리에 맞춰 개인 훈련 역할과 추가 집중을 정해 둬요",
+      "같은 포지션끼리 유망주 둘과 베테랑 멘토 하나로 멘토링 그룹을 만들어요",
+      "고른 등급보다 낮은 스카우트 추천은 날마다 알아서 폐기해요"
+    ],
+    opens: "오른쪽 아래 T 버튼, Ctrl + Shift + F8", needs: "BepInEx be.788 이상, 게임 언어 한국어",
+    compat: { steam: "ok", gamepass: "wait", mac: "ok", lang: "한국어만" }
+  },
+  {
+    id: "transfer", repo: "FM27TransferAlert", asset: /TransferAlert.*\.zip$/i,
+    img: "transfer.jpg", imgAlt: "이적 마감 알림 창과 선수 카드",
+    name: "이적시장 마감 알림",
+    line: "마감 직전에 놓치기 쉬운 선수를 오른쪽 아래 알림으로 알려 줍니다.",
+    points: [
+      "5대 리그에서 이적 명단이나 임대 명단에 오른 선수를 알려 줘요",
+      "마감 전에 기록해 둔 몸값과 비교해 갑자기 떨어진 선수를 찾아요",
+      "선수 카드에서 바로 게임의 선수 화면을 열 수 있어요"
+    ],
+    opens: "F8", needs: "BepInEx be.793에서 확인",
+    compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "상관없음" }
+  },
+  {
+    id: "hotline", repo: "fm27-hotline-kr", asset: /Hotline.*\.zip$/i,
+    img: "hotline.jpg", imgPos: "100% 20%", imgAlt: "게임 화면 오른쪽에 뜬 구단주 핫라인 휴대폰",
+    name: "구단주 핫라인",
+    line: "구단주, 스폰서, 재무 담당이 휴대폰으로 요구를 보냅니다.",
+    points: [
+      "\"다음 3경기에서 승점 4점\" 같은 요구가 메시지로 와요",
+      "경기 결과와 출전 시간을 읽어 지켰는지 저절로 판정해요",
+      "지키면 협상권과 신뢰가 쌓이고, 거듭 어기면 불이익이 와요"
+    ],
+    caution: "이 모드는 실제 게임 값을 바꿀 수 있습니다. 요구를 거듭 어기면 이적 예산 일부를 급료 예산으로 옮기고, 마지막에는 감독을 내보냅니다. 둘 다 설정에서 끌 수 있으니 설치 안내를 먼저 읽어 주세요.",
+    opens: "오른쪽 휴대폰 아이콘, Ctrl + Shift + ;", needs: "BepInEx be.791 이상, 게임 언어 한국어",
+    compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "한국어만" }
+  },
+  {
+    id: "recap", repo: "fm27-season-recap-kr", asset: /season-recap.*\.zip$/i,
+    img: "recap.jpg", imgAlt: "예시 구단으로 만든 시즌 결산 표지",
+    name: "시즌 결산",
+    line: "시즌이 끝나면 한 시즌을 열 장짜리 결산으로 정리합니다.",
+    points: [
+      "명경기와 기자단 기사, 월별 시즌 흐름을 한 장에 모아요",
+      "대회, 출전 명단, 이적, 재정, 수상, 부상, 팬 평가까지 넘겨 봐요",
+      "지난 결산을 다시 열고, 전 시즌과 비교하고, HTML로 저장해요"
+    ],
+    opens: "구단 화면에서 Ctrl + F6", needs: "설치 파일이 BepInEx까지 준비",
+    compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "상관없음" }
+  }
+];
+
+window.COMPAT_WORD = { ok: "됨", wait: "확인 전", no: "안 됨" };
+
+// ---- GitHub에서 읽기 (한 번 읽은 것은 10분 동안 다시 씀) ----
+async function cached(key, fn) {
+  const now = Date.now();
+  try { const c = JSON.parse(sessionStorage.getItem(key) || "null"); if (c && now - c.t < 600000) return c.d; } catch {}
+  const d = await fn();
+  try { sessionStorage.setItem(key, JSON.stringify({ t: now, d })); } catch {}
+  return d;
+}
+async function gh(path) {
+  const r = await fetch("https://api.github.com" + path, { headers: { Accept: "application/vnd.github+json" } });
+  if (!r.ok) throw new Error("GitHub " + r.status);
+  return r.json();
+}
+
+// 릴리스 노트에서 "한눈에" 같은 요약 줄을 3개까지 뽑는다
+function highlights(body) {
+  if (!body) return [];
+  const lines = body.replace(/\r/g, "").split("\n");
+  let i = lines.findIndex(l => /한눈에|^\s*\[KO\]|주요 변경/.test(l));
+  if (i < 0) return [];
+  const out = [];
+  for (i = i + 1; i < lines.length && out.length < 3; i++) {
+    const l = lines[i].trim();
+    if (!l) { if (out.length) break; else continue; }
+    if (!l.startsWith("- ")) { if (out.length) break; else continue; }
+    let t = l.slice(2).replace(/\*\*/g, "").replace(/`/g, "").trim();
+    if (/^\(v[\d.]+\)/.test(t)) continue;           // 예전 판 줄은 건너뜀
+    const cut = t.indexOf("니다.");                   // 긴 문장은 첫 문장만
+    if (cut > 0) t = t.slice(0, cut + 3);
+    out.push(t);
+  }
+  return out;
+}
+
+// data.js(몇 시간마다 GitHub Actions가 새로 만듦)에 있으면 그것을 쓰고, 없을 때만 GitHub에 직접 묻는다
+const pre = id => window.MOD_DATA && window.MOD_DATA.mods && window.MOD_DATA.mods[id];
+
+window.latest = m => pre(m.id) ? Promise.resolve(pre(m.id)) : cached("rel2:" + m.repo, async () => {
+  const j = await gh(`/repos/${OWNER}/${m.repo}/releases/latest`);
+  const a = (j.assets || []).find(x => m.asset.test(x.name));
+  return { tag: j.tag_name, date: j.published_at, url: a && a.browser_download_url, size: a && a.size, file: a && a.name, notes: highlights(j.body) };
+});
+
+window.totalDownloads = m => pre(m.id) ? Promise.resolve(pre(m.id).downloads) : cached("dl2:" + m.repo, async () => {
+  const j = await gh(`/repos/${OWNER}/${m.repo}/releases?per_page=100`);
+  return j.reduce((s, r) => s + (r.assets || []).filter(a => /\.zip$/i.test(a.name)).reduce((t, a) => t + a.download_count, 0), 0);
+});
+
+window.fmt = {
+  mb: n => (n / 1048576).toFixed(1) + "MB",
+  date: iso => { const d = new Date(iso); return `${d.getFullYear()}년 ${d.getMonth() + 1}월 ${d.getDate()}일`; },
+  num: n => n.toLocaleString("ko-KR")
+};
+
+// "모두 받기": 받은 주소를 숨은 창으로 차례로 연다
+window.downloadAll = async (onMsg) => {
+  const urls = [];
+  for (const m of MODS) { try { const d = await latest(m); if (d.url) urls.push(d.url); } catch {} }
+  if (!urls.length) { onMsg("GitHub에 연결되지 않아 받을 수 없습니다. 모드마다 있는 받기 버튼을 눌러 주세요."); return; }
+  onMsg(`ZIP ${urls.length}개를 받습니다. 브라우저가 여러 파일 받기를 물으면 허용을 눌러 주세요.`);
+  urls.forEach((u, i) => setTimeout(() => {
+    const f = document.createElement("iframe");
+    f.style.display = "none"; f.src = u; document.body.appendChild(f);
+    setTimeout(() => f.remove(), 60000);
+  }, i * 1000));
+};
+
+window.FAQ = [
+  { q: "BepInEx는 무엇이고, 어떤 판을 받아야 하나요?",
+    a: "모드를 게임에 불러오는 프로그램입니다. Windows용 <b>BepInEx 6 IL2CPP</b>를 받으세요. 모드마다 필요한 최소 판이 조금씩 다른데, <b>be.793 이상</b>이면 다섯 개 모두 됩니다. 이미 다른 모드를 쓰고 있다면 따로 설치하지 않아도 됩니다. <a href=\"https://builds.bepinex.dev/projects/bepinex_be/793\" target=\"_blank\" rel=\"noopener\">BepInEx be.793 받는 곳</a>" },
+  { q: "PC 게임패스(Xbox 앱)판에서도 되나요?",
+    a: "설치 파일이 게임패스 게임 폴더도 찾아 설치합니다. 다만 게임패스판에서 실제로 도는지는 아직 확인하지 못했습니다. 써 보셨다면 그 모드의 버그 제보로 결과를 알려 주세요. BepInEx를 넣은 뒤 오류 창이 뜨면 <a href=\"https://github.com/wakoop/fm27-chore-butler-kr#readme\" target=\"_blank\" rel=\"noopener\">훈련 기초 자동화 안내</a>에 고치는 법이 있습니다." },
+  { q: "맥에서도 되나요?",
+    a: "지금은 <b>훈련 기초 자동화</b>만 됩니다. 애플 실리콘 맥(M1 이상)의 Steam판과 Epic판에서 확인했고, 커뮤니티의 <a href=\"https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified\" target=\"_blank\" rel=\"noopener\">맥용 BepInEx</a>가 필요합니다. 인텔 맥은 안 됩니다." },
+  { q: "세이브가 망가지지는 않나요?",
+    a: "이적시장 마감 알림과 시즌 결산은 게임을 읽기만 합니다. 출전시간 알림은 게임 메시지함에 알림을 넣고, 훈련 기초 자동화는 게임에서 직접 누르던 설정을 대신 누릅니다. <b>구단주 핫라인</b>은 예산을 옮기거나 감독을 내보낼 수 있고, 둘 다 설정에서 끌 수 있습니다. 어떤 모드든 중요한 세이브는 미리 복사해 두세요." },
+  { q: "자동 업데이트는 무엇을 보내나요?",
+    a: "보내는 정보는 없습니다. 게임을 켜면 GitHub에 새 판이 있는지 한 번 보고, 있으면 받아 두었다가 다음에 켤 때 적용합니다. 끄는 법은 모드마다 설치 안내에 있습니다." },
+  { q: "지우려면 어떻게 하나요?",
+    a: "게임을 끄고 게임 폴더의 <code>BepInEx\\plugins</code> 안에서 그 모드의 폴더를 지웁니다. 구단주 핫라인은 금고에 묶인 돈이 있으면 먼저 풀어야 하니 <a href=\"https://github.com/wakoop/fm27-hotline-kr#readme\" target=\"_blank\" rel=\"noopener\">핫라인 안내</a>의 지우기 부분을 읽어 주세요." }
+];

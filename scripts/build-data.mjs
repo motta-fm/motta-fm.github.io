@@ -1,0 +1,66 @@
+// 모드 다섯 개의 최신 릴리스 정보를 data.json 하나로 모은다.
+// 홈페이지는 이 파일만 읽는다(방문자마다 GitHub에 묻지 않아서 호출 한도에 안 걸림).
+// 쓰는 법: node build-data.mjs <출력 경로>   (GITHUB_TOKEN이 있으면 씀)
+import { writeFileSync } from "node:fs";
+
+const OWNER = "wakoop";
+const MODS = [
+  { id: "playtime", repo: "fm27-playtime-chat-kr", asset: /PlaytimeChat.*\.zip$/i },
+  { id: "chore",    repo: "fm27-chore-butler-kr",  asset: /ChoreButler.*\.zip$/i },
+  { id: "transfer", repo: "FM27TransferAlert",     asset: /TransferAlert.*\.zip$/i },
+  { id: "hotline",  repo: "fm27-hotline-kr",       asset: /Hotline.*\.zip$/i },
+  { id: "recap",    repo: "fm27-season-recap-kr",  asset: /season-recap.*\.zip$/i },
+];
+
+const headers = { Accept: "application/vnd.github+json", "User-Agent": "motta-fm27-site" };
+if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+
+async function gh(path) {
+  const r = await fetch("https://api.github.com" + path, { headers });
+  if (!r.ok) throw new Error(`${path}: GitHub ${r.status}`);
+  return r.json();
+}
+
+// 릴리스 노트에서 "한눈에" 같은 요약 줄을 3개까지 뽑는다 (mods.js와 같은 규칙)
+function highlights(body) {
+  if (!body) return [];
+  const lines = body.replace(/\r/g, "").split("\n");
+  let i = lines.findIndex(l => /한눈에|^\s*\[KO\]|주요 변경/.test(l));
+  if (i < 0) return [];
+  const out = [];
+  for (i = i + 1; i < lines.length && out.length < 3; i++) {
+    const l = lines[i].trim();
+    if (!l) { if (out.length) break; else continue; }
+    if (!l.startsWith("- ")) { if (out.length) break; else continue; }
+    let t = l.slice(2).replace(/\*\*/g, "").replace(/`/g, "").trim();
+    if (/^\(v[\d.]+\)/.test(t)) continue;
+    const cut = t.indexOf("니다.");
+    if (cut > 0) t = t.slice(0, cut + 3);
+    out.push(t);
+  }
+  return out;
+}
+
+const mods = {};
+let total = 0;
+for (const m of MODS) {
+  const rels = (await gh(`/repos/${OWNER}/${m.repo}/releases?per_page=100`)).filter(r => !r.draft);
+  const latest = rels.find(r => !r.prerelease) || rels[0];
+  if (!latest) throw new Error(`${m.repo}: 릴리스 없음`);
+  const a = (latest.assets || []).find(x => m.asset.test(x.name));
+  if (!a) throw new Error(`${m.repo}: 설치 ZIP 없음 (${latest.tag_name})`);
+  const downloads = rels.reduce((s, r) => s + (r.assets || []).filter(x => /\.zip$/i.test(x.name)).reduce((t, x) => t + x.download_count, 0), 0);
+  total += downloads;
+  mods[m.id] = {
+    tag: latest.tag_name, date: latest.published_at,
+    url: a.browser_download_url, size: a.size, file: a.name,
+    notes: highlights(latest.body), downloads
+  };
+}
+
+// .js로 쓰면 <script>로 읽히게 한다(파일로 연 페이지에서도 읽힘)
+const out = process.argv[2] || "data.js";
+const json = JSON.stringify({ updated: new Date().toISOString(), total, mods }, null, 2);
+writeFileSync(out, (out.endsWith(".js") ? `window.MOD_DATA = ${json};` : json) + "\n");
+console.log(`OK ${out}: 모드 ${Object.keys(mods).length}개, 모두 ${total}번 받음`);
+for (const [id, d] of Object.entries(mods)) console.log(`  ${id} ${d.tag} ${d.file} ${d.size}B 받음 ${d.downloads} 바뀐 점 ${d.notes.length}줄`);

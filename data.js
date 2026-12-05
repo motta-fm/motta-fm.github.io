@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-05T15:42:25.095Z",
-  "total": 4696,
+  "updated": "2026-12-05T15:47:56.934Z",
+  "total": 4711,
   "mods": {
     "playtime": {
       "tag": "v0.43.5-beta",
@@ -12,7 +12,7 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 0.43.4와 같아요"
       ],
-      "downloads": 1226
+      "downloads": 1230
     },
     "chore": {
       "tag": "v0.6.9-beta",
@@ -24,7 +24,7 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 0.6.8과 같아요"
       ],
-      "downloads": 3030
+      "downloads": 3039
     },
     "transfer": {
       "tag": "v1.0.12",
@@ -63,6 +63,19 @@ window.MOD_DATA = {
         "결산 창 새 디자인: 게임 안 결산 창을 FM 화면처럼 새로 다듬었습니다."
       ],
       "downloads": 334
+    },
+    "advice": {
+      "tag": "v0.1.0-beta",
+      "date": "2026-12-05T15:34:03Z",
+      "url": "https://github.com/wakoop/fm27-staff-advice-mute-kr/releases/download/v0.1.0-beta/MOTTA-FM27-StaffAdviceMute-v0.1.0-beta.zip",
+      "size": 51975,
+      "file": "MOTTA-FM27-StaffAdviceMute-v0.1.0-beta.zip",
+      "notes": [
+        "처음 판: '스탭 조언' 메시지(영입 조언, 코치 조언, 전술 조언 등)를 날짜가 넘어갈 때 자동으로 읽음 처리해요",
+        "받은 편지함 목록(메시지 화면, 홈의 메시지 칸)에서 스탭 조언 줄을 안 보이게 해요",
+        "새 판이 나오면 게임을 켤 때 저절로 받아요(맥 포함)"
+      ],
+      "downloads": 2
     }
   }
 };

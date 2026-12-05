@@ -92,7 +92,7 @@ window.MODS = [
       "지난 결산을 다시 열고, 전 시즌과 비교하고, HTML로 저장해요"
     ],
     opens: "구단 화면에서 Ctrl + F6", needs: "설치 파일이 BepInEx까지 준비",
-    compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "상관없음" }
+    compat: { steam: "ok", gamepass: "ok", mac: "no", lang: "상관없음" }
   }
 ];
 

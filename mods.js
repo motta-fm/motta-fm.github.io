@@ -10,7 +10,7 @@ window.MODS = [
     img: "playtime-1.jpg", imgAlt: "선수단 단톡방 화면",
     shots: [
       { f: "playtime-1.jpg", alt: "선수단 단톡방: 선수들이 떠드는 대화" },
-      { f: "playtime-2.jpg", alt: "그룹 대화: 출전 시간이 적은 선수들의 불만" },
+      { f: "playtime-2.jpg", alt: "설정: 점검 주기와 로테이션 도우미" },
       { f: "playtime-3.jpg", alt: "메시지함 점검 카드: 먼저 챙길 선수" }
     ],
     name: "출전시간 알림 & 단톡방",

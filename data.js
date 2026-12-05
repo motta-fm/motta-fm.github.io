@@ -1,19 +1,17 @@
 window.MOD_DATA = {
-  "updated": "2026-12-05T09:53:43.398Z",
-  "total": 4131,
+  "updated": "2026-12-05T12:22:17.255Z",
+  "total": 4352,
   "mods": {
     "playtime": {
-      "tag": "v0.43.0-beta",
-      "date": "2026-12-05T08:11:51Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.43.0-beta/MOTTA-FM27-PlaytimeChat-v0.43.0-beta.zip",
-      "size": 2063000,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.43.0-beta.zip",
+      "tag": "v0.43.3-beta",
+      "date": "2026-12-05T12:01:15Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.43.3-beta/MOTTA-FM27-PlaytimeChat-v0.43.3-beta.zip",
+      "size": 2064162,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.43.3-beta.zip",
       "notes": [
-        "단톡방이 펼친 폴더블 폰 모양이 됐어요. 아이콘에서 커지며 열리고, 아이콘으로 줄어들며 닫혀요",
-        "대화방이 폰의 메시지 앱처럼 바뀌었어요: 둥근 말풍선, 파란 내 말, 말풍선 아래 시각과 읽음",
-        "설정의 단톡방 쪽 '폰 화면'에서 어두운 폰과 밝은 폰을 고를 수 있어요"
+        "폰을 열었을 때 구석의 단톡방 아이콘이 폰 위에 겹쳐 보이던 문제를 고쳤어요"
       ],
-      "downloads": 1082
+      "downloads": 1145
     },
     "chore": {
       "tag": "v0.6.8-beta",
@@ -25,7 +23,7 @@ window.MOD_DATA = {
         "맥(애플 실리콘 · Steam판과 Epic판)을 정식으로 지원해요 — 맥 사용자가 확인해 줬어요",
         "맥용 BepInEx(be.788)에서 뜨던 '오래됐다'는 잘못된 경고를 없앴어요"
       ],
-      "downloads": 2699
+      "downloads": 2829
     },
     "transfer": {
       "tag": "v1.0.10",
@@ -38,7 +36,7 @@ window.MOD_DATA = {
         "줄 오른쪽의 ☆로 선수를 찜하고, 새 '★ 찜' 탭에서 모아 봐요",
         "줄 오른쪽의 [숨기기]로 관심 없는 선수를 목록과 새 알림에서 빼요 (정렬 줄 오른쪽 [숨김]에서 되살리기)"
       ],
-      "downloads": 45
+      "downloads": 50
     },
     "hotline": {
       "tag": "v0.2.2-beta",
@@ -51,7 +49,7 @@ window.MOD_DATA = {
         "옮긴 돈을 급료로 쓰면 어김 1번으로 세요",
         "재정 화면에서 예산을 되돌려도 어김으로 세지 않고 다시 옮겨요"
       ],
-      "downloads": 9
+      "downloads": 28
     },
     "recap": {
       "tag": "v0.6.18",
@@ -64,7 +62,7 @@ window.MOD_DATA = {
         "명경기·기사 화면에서 홈·원정 구단 로고와 함께 명경기를 보고, 오른쪽에서 월별 경기 흐름과 내가 뽑은 명경기 메모를 확인할 수 있습니다.",
         "지난 최종 결산에서 같은 구단의 직전 시즌 성적을 비교할 수 있습니다."
       ],
-      "downloads": 296
+      "downloads": 300
     }
   }
 };

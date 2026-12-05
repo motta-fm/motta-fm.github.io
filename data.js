@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-05T15:36:45.719Z",
-  "total": 4694,
+  "updated": "2026-12-05T15:42:25.095Z",
+  "total": 4696,
   "mods": {
     "playtime": {
       "tag": "v0.43.5-beta",
@@ -62,7 +62,7 @@ window.MOD_DATA = {
         "설치가 빨라졌습니다: 이제 ZIP에 든 완성된 모드 파일을 복사만 합니다.",
         "결산 창 새 디자인: 게임 안 결산 창을 FM 화면처럼 새로 다듬었습니다."
       ],
-      "downloads": 332
+      "downloads": 334
     }
   }
 };

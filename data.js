@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-05T15:47:56.934Z",
-  "total": 4711,
+  "updated": "2026-12-05T16:00:20.039Z",
+  "total": 4734,
   "mods": {
     "playtime": {
       "tag": "v0.43.5-beta",
@@ -12,7 +12,7 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 0.43.4와 같아요"
       ],
-      "downloads": 1230
+      "downloads": 1235
     },
     "chore": {
       "tag": "v0.6.9-beta",
@@ -24,7 +24,7 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 0.6.8과 같아요"
       ],
-      "downloads": 3039
+      "downloads": 3055
     },
     "transfer": {
       "tag": "v1.0.12",
@@ -49,7 +49,7 @@ window.MOD_DATA = {
         "옮긴 돈을 급료로 쓰면 어김 1번으로 세요",
         "재정 화면에서 예산을 되돌려도 어김으로 세지 않고 다시 옮겨요"
       ],
-      "downloads": 42
+      "downloads": 43
     },
     "recap": {
       "tag": "v0.6.19",
@@ -62,7 +62,7 @@ window.MOD_DATA = {
         "설치가 빨라졌습니다: 이제 ZIP에 든 완성된 모드 파일을 복사만 합니다.",
         "결산 창 새 디자인: 게임 안 결산 창을 FM 화면처럼 새로 다듬었습니다."
       ],
-      "downloads": 334
+      "downloads": 335
     },
     "advice": {
       "tag": "v0.1.0-beta",

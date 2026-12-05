@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-05T09:39:31.538Z",
-  "total": 4102,
+  "updated": "2026-12-05T09:53:43.398Z",
+  "total": 4131,
   "mods": {
     "playtime": {
       "tag": "v0.43.0-beta",
@@ -13,7 +13,7 @@ window.MOD_DATA = {
         "대화방이 폰의 메시지 앱처럼 바뀌었어요: 둥근 말풍선, 파란 내 말, 말풍선 아래 시각과 읽음",
         "설정의 단톡방 쪽 '폰 화면'에서 어두운 폰과 밝은 폰을 고를 수 있어요"
       ],
-      "downloads": 1077
+      "downloads": 1082
     },
     "chore": {
       "tag": "v0.6.8-beta",
@@ -25,7 +25,7 @@ window.MOD_DATA = {
         "맥(애플 실리콘 · Steam판과 Epic판)을 정식으로 지원해요 — 맥 사용자가 확인해 줬어요",
         "맥용 BepInEx(be.788)에서 뜨던 '오래됐다'는 잘못된 경고를 없앴어요"
       ],
-      "downloads": 2679
+      "downloads": 2699
     },
     "transfer": {
       "tag": "v1.0.10",
@@ -41,17 +41,17 @@ window.MOD_DATA = {
       "downloads": 45
     },
     "hotline": {
-      "tag": "v0.2.1-beta",
-      "date": "2026-12-05T04:32:26Z",
-      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.2.1-beta/MOTTA-FM27-Hotline-v0.2.1-beta.zip",
-      "size": 1543408,
-      "file": "MOTTA-FM27-Hotline-v0.2.1-beta.zip",
+      "tag": "v0.2.2-beta",
+      "date": "2026-12-05T09:41:11Z",
+      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.2.2-beta/MOTTA-FM27-Hotline-v0.2.2-beta.zip",
+      "size": 1545236,
+      "file": "MOTTA-FM27-Hotline-v0.2.2-beta.zip",
       "notes": [
-        "새 버전이 나오면 게임을 켤 때 저절로 받아 두고, 다음에 켤 때 적용해요",
-        "업데이트되면 이 카드로 바뀐 점을 알려 줘요",
-        "관리 화면 맨 아래에서 버전을 보고, 바뀐 점을 다시 볼 수 있어요"
+        "예산 불이익이 이적시장이 닫힐 때까지 이어져요",
+        "옮긴 돈을 급료로 쓰면 어김 1번으로 세요",
+        "재정 화면에서 예산을 되돌려도 어김으로 세지 않고 다시 옮겨요"
       ],
-      "downloads": 5
+      "downloads": 9
     },
     "recap": {
       "tag": "v0.6.18",

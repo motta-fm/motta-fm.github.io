@@ -21,7 +21,7 @@ window.MODS = [
       "선수들이 떠드는 선수단 단톡방과, 불만이 생긴 선수의 DM이 와요"
     ],
     opens: "Ctrl + Shift + F4", needs: "BepInEx be.793 이상",
-    compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "상관없음" }
+    compat: { steam: "ok", gamepass: "ok", mac: "no", lang: "상관없음" }
   },
   {
     id: "chore", repo: "fm27-chore-butler-kr", asset: /ChoreButler.*\.zip$/i,
@@ -39,7 +39,7 @@ window.MODS = [
       "고른 등급보다 낮은 스카우트 추천은 날마다 알아서 폐기해요"
     ],
     opens: "오른쪽 아래 T 버튼, Ctrl + Shift + F8", needs: "BepInEx be.788 이상, 게임 언어 한국어",
-    compat: { steam: "ok", gamepass: "wait", mac: "ok", lang: "한국어만" }
+    compat: { steam: "ok", gamepass: "ok", mac: "ok", lang: "한국어만" }
   },
   {
     id: "transfer", repo: "FM27TransferAlert", asset: /TransferAlert.*\.zip$/i,
@@ -75,7 +75,7 @@ window.MODS = [
     ],
     caution: "이 모드는 실제 게임 값을 바꿀 수 있습니다. 요구를 거듭 어기면 이적 예산 일부를 급료 예산으로 옮기고, 마지막에는 감독을 내보냅니다. 둘 다 설정에서 끌 수 있으니 설치 안내를 먼저 읽어 주세요.",
     opens: "오른쪽 휴대폰 아이콘, Ctrl + Shift + ;", needs: "BepInEx be.791 이상, 게임 언어 한국어",
-    compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "한국어만" }
+    compat: { steam: "ok", gamepass: "ok", mac: "no", lang: "한국어만" }
   },
   {
     id: "recap", repo: "fm27-season-recap-kr", asset: /season-recap.*\.zip$/i,
@@ -171,7 +171,7 @@ window.FAQ = [
   { q: "BepInEx는 무엇이고, 어떤 판을 받아야 하나요?",
     a: "모드를 게임에 불러오는 프로그램입니다. Windows용 <b>BepInEx 6 IL2CPP</b>를 받으세요. 모드마다 필요한 최소 판이 조금씩 다른데, <b>be.793 이상</b>이면 다섯 개 모두 됩니다. 이미 다른 모드를 쓰고 있다면 따로 설치하지 않아도 됩니다. <a href=\"https://builds.bepinex.dev/projects/bepinex_be/793\" target=\"_blank\" rel=\"noopener\">BepInEx be.793 받는 곳</a>" },
   { q: "PC 게임패스(Xbox 앱)판에서도 되나요?",
-    a: "설치 파일이 게임패스 게임 폴더도 찾아 설치합니다. 다만 게임패스판에서 실제로 도는지는 아직 확인하지 못했습니다. 써 보셨다면 그 모드의 버그 제보로 결과를 알려 주세요. BepInEx를 넣은 뒤 오류 창이 뜨면 <a href=\"https://github.com/wakoop/fm27-chore-butler-kr#readme\" target=\"_blank\" rel=\"noopener\">훈련 기초 자동화 안내</a>에 고치는 법이 있습니다." },
+    a: "됩니다. 다섯 모드 모두 설치 파일이 게임패스 게임 폴더(보통 <code>C:\\XboxGames\\Football Manager 27\\Content</code>)를 찾아 설치합니다. Xbox 앱에서 게임을 업데이트하거나 [확인 및 복구]를 하면 BepInEx가 지워질 수 있으니, 모드가 안 뜨면 BepInEx와 모드를 다시 넣어 주세요. BepInEx를 넣은 뒤 오류 창이 뜨면 <a href=\"https://github.com/wakoop/fm27-chore-butler-kr#readme\" target=\"_blank\" rel=\"noopener\">훈련 기초 자동화 안내</a>에 고치는 법이 있습니다." },
   { q: "맥에서도 되나요?",
     a: "지금은 <b>훈련 기초 자동화</b>만 됩니다. 애플 실리콘 맥(M1 이상)의 Steam판과 Epic판에서 확인했고, 커뮤니티의 <a href=\"https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified\" target=\"_blank\" rel=\"noopener\">맥용 BepInEx</a>가 필요합니다. 인텔 맥은 안 됩니다." },
   { q: "세이브가 망가지지는 않나요?",

@@ -18,7 +18,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <!-- 처음 보이는 모드(첫째)의 그림을 스크립트보다 먼저 받기 시작 -->
-<link rel="preload" as="image" href="img/playtime-1.jpg" imagesrcset="img/playtime-1-800.jpg 800w, img/playtime-1.jpg 1600w" imagesizes="(max-width:900px) 100vw, 720px" fetchpriority="high">
+<link rel="preload" as="image" href="img/playtime-1.webp" imagesrcset="img/playtime-1-400.webp 400w, img/playtime-1-800.webp 800w, img/playtime-1.webp 1600w" imagesizes="(max-width:900px) 100vw, 720px" fetchpriority="high">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css"></noscript>
@@ -91,15 +91,17 @@ a{color:var(--blue);text-underline-offset:3px}
 /* 모드 자세히 */
 .detail{display:grid;grid-template-columns:3fr 2fr}
 .shot{border-right:1px solid var(--line);background:#0C0C0C;display:flex;flex-direction:column;justify-content:center;min-width:0}
-.detail figure{position:relative;aspect-ratio:16/10;flex:none;cursor:zoom-in;background:#0C0C0C}
+.detail figure{position:relative;aspect-ratio:16/10;flex:none;background:#0C0C0C}
+.zoomBtn{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:0}
 /* 그림은 칸을 채우기만 하고 칸 높이를 바꾸지 않는다(그림이 늦게 와도 아래가 밀리지 않게) */
 /* 게임 화면은 잘리지 않게 통째로 보여 준다(핫라인 휴대폰처럼 오른쪽 끝에 있는 것도 보이게) */
 .detail figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
 .detail figure .zoomhint{position:absolute;right:12px;bottom:12px;display:inline-flex;align-items:center;gap:6px;background:rgba(15,15,15,.82);border:1px solid var(--line-strong);color:var(--text);font-size:13px;padding:6px 10px;border-radius:6px;pointer-events:none}
 .detail figure .zoomhint svg{width:14px;height:14px}
 /* 마우스가 있으면 올렸을 때만 보인다(그림 오른쪽 아래를 가리지 않게). 손가락으로 쓰는 기기는 늘 보인다 */
-@media (hover:hover){.detail figure .zoomhint{opacity:0;transition:opacity .15s}.detail figure:hover .zoomhint,.detail figure:focus-visible .zoomhint{opacity:1}}
-.detail figure figcaption{position:absolute;left:0;right:0;top:0;padding:10px 14px;font-size:13.5px;color:var(--text);background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,0));pointer-events:none}
+@media (hover:hover){.detail figure .zoomhint{opacity:0;transition:opacity .15s}.detail figure:hover .zoomhint,.zoomBtn:focus-visible .zoomhint{opacity:1}}
+.shot .cap{padding:10px 14px;font-size:14px;color:var(--dim);border-top:1px solid var(--line);background:var(--panel)}
+.shot .cap b{color:var(--faint);font-weight:500;margin-left:6px;font-variant-numeric:tabular-nums}
 .thumbs{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:thin}
 .thumbs button{flex:none;width:112px;aspect-ratio:16/10;padding:0;border:2px solid transparent;border-radius:5px;overflow:hidden;background:#121212;cursor:pointer;opacity:.6;transition:opacity .15s}
 .thumbs button:hover{opacity:.9}
@@ -309,12 +311,12 @@ document.getElementById("faqList").innerHTML = FAQ.map(f => `<details><summary>$
 
 // 모드마다 보여 줄 그림: shots가 있으면 게임 화면 여러 장, 없으면 대표 그림 한 장
 const shotsOf = m => m.shots && m.shots.length ? m.shots : [{ f: m.img, alt: m.imgAlt, pos: m.imgPos }];
-const small = f => IMG + f.replace(".jpg", "-800.jpg");
-const imgTag = (s, extra = "") => `<img src="${IMG + s.f}" srcset="${small(s.f)} 800w, ${IMG + s.f} 1600w" sizes="(max-width:900px) 100vw, 720px" alt="${esc(s.alt)}"${s.pos ? ` style="object-position:${s.pos}"` : ""}${extra}>`;
+const big = f => `${IMG}${f}.webp`;
+const tiny = f => `${IMG}${f}-400.webp`;
+const imgTag = (s, extra = "") => `<img src="${big(s.f)}" srcset="${tiny(s.f)} 400w, ${IMG}${s.f}-800.webp 800w, ${big(s.f)} 1600w" sizes="(max-width:900px) 100vw, 720px" alt="${esc(s.alt)}"${s.pos ? ` style="object-position:${s.pos}"` : ""}${extra}>`;
 
 document.getElementById("cards").innerHTML = MODS.map(m => {
-  const s = shotsOf(m)[0];
-  return `<a class="card" href="#${m.id}" data-id="${m.id}"><span class="th"><img src="${small(s.f)}" alt="" loading="lazy"${s.pos ? ` style="object-position:${s.pos}"` : ""}></span><b>${esc(m.name)}</b><small data-v>${esc(m.opens.split(",")[0])}</small></a>`;
+  return `<a class="card" href="#${m.id}" data-id="${m.id}"><span class="th"><img src="${IMG}card-${m.id}-400.webp" srcset="${IMG}card-${m.id}-400.webp 400w, ${IMG}card-${m.id}.webp 800w" sizes="(max-width:900px) 58vw, 220px" alt="" loading="lazy"></span><b>${esc(m.name)}</b><small data-v>${esc(m.opens.split(",")[0])}</small></a>`;
 }).join("");
 
 let cur = 0, shot = 0;
@@ -322,9 +324,10 @@ function setShot(j) {
   const list = shotsOf(MODS[cur]);
   shot = (j + list.length) % list.length;
   const s = list[shot];
-  document.getElementById("mainShot").innerHTML = imgTag(s, ` fetchpriority="high"`) +
-    (list.length > 1 ? `<figcaption>${esc(s.alt)}</figcaption>` : "") +
-    `<span class="zoomhint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5M11 8.5v5M8.5 11h5"/></svg>크게 보기</span>`;
+  document.getElementById("mainShot").innerHTML = `<button type="button" class="zoomBtn" aria-label="${esc(s.alt)}, 크게 보기">` + imgTag(s, ` fetchpriority="high"`) +
+    `<span class="zoomhint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5M11 8.5v5M8.5 11h5"/></svg>크게 보기</span></button>`;
+  document.getElementById("shotCap").innerHTML = esc(s.alt) + (list.length > 1 ? `<b>${shot + 1} / ${list.length}</b>` : "");
+  document.querySelector("#mainShot .zoomBtn").onclick = () => openZoom();
   document.querySelectorAll("#thumbs button").forEach((b, k) => b.setAttribute("aria-pressed", k === shot));
 }
 function show(i, scroll) {
@@ -337,8 +340,9 @@ function show(i, scroll) {
   const list = shotsOf(m);
   document.getElementById("detail").innerHTML = `
     <div class="shot">
-      <figure id="mainShot" tabindex="0" role="button" aria-label="그림 크게 보기"></figure>
-      ${list.length > 1 ? `<div class="thumbs" id="thumbs">${list.map((s, k) => `<button type="button" aria-label="${esc(s.alt)}"><img src="${small(s.f)}" alt="" loading="lazy"${s.pos ? ` style="object-position:${s.pos}"` : ""}></button>`).join("")}</div>` : ""}
+      <figure id="mainShot"></figure>
+      <p class="cap" id="shotCap"></p>
+      ${list.length > 1 ? `<div class="thumbs" id="thumbs">${list.map((s, k) => `<button type="button" aria-label="${esc(s.alt)}"><img src="${tiny(s.f)}" alt="" loading="lazy"${s.pos ? ` style="object-position:${s.pos}"` : ""}></button>`).join("")}</div>` : ""}
     </div>
     <div class="info">
       <h3>${esc(m.name)}</h3>
@@ -363,9 +367,6 @@ function show(i, scroll) {
   show.last = m.id;
   setShot(shot);
   document.querySelectorAll("#thumbs button").forEach((b, k) => b.onclick = () => setShot(k));
-  const fig = document.getElementById("mainShot");
-  fig.onclick = () => openZoom();
-  fig.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openZoom(); } };
   if (scroll) document.getElementById("modPanel").scrollIntoView({ block: "start" });
 }
 const fromHash = () => { const i = MODS.findIndex(m => "#" + m.id === location.hash); if (i >= 0) { show(i, true); return true; } return false; };
@@ -394,7 +395,7 @@ const zoom = document.getElementById("zoom");
 function paintZoom() {
   const list = shotsOf(MODS[cur]), s = list[shot];
   const z = document.getElementById("zoomImg");
-  z.src = IMG + s.f; z.alt = s.alt;
+  z.src = big(s.f); z.alt = s.alt;
   document.getElementById("zoomCap").textContent = `${MODS[cur].name} · ${s.alt}` + (list.length > 1 ? ` (${shot + 1}/${list.length})` : "");
   document.getElementById("zoomPrev").hidden = document.getElementById("zoomNext").hidden = list.length < 2;
 }

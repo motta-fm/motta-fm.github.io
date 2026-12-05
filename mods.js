@@ -1,5 +1,6 @@
 // 모드 자료. 내용은 각 저장소 README와 릴리스 노트 원문에서 가져왔다(2026-12-05).
-// shots: 게임에서 직접 찍은 화면(2026-12-05). img/<이름>.jpg(1600)와 <이름>-800.jpg 두 크기가 있어야 한다.
+// shots: 게임에서 직접 찍은 화면(2026-12-05). img/<이름>.webp(1600), <이름>-800.webp, <이름>-400.webp 세 크기가 있어야 한다.
+// 카드 그림은 img/card-<id>.webp(800)와 card-<id>-400.webp: 첫 그림에서 모드 창이 보이는 부분만 자른 것.
 // 버전·날짜·파일·바뀐 점·받은 횟수는 GitHub에서 그때그때 읽는다.
 window.OWNER = "wakoop";
 
@@ -7,11 +8,11 @@ window.OWNER = "wakoop";
 window.MODS = [
   {
     id: "playtime", repo: "fm27-playtime-chat-kr", asset: /PlaytimeChat.*\.zip$/i,
-    img: "playtime-1.jpg", imgAlt: "선수단 단톡방 화면",
+    img: "playtime-1", imgAlt: "선수단 단톡방 화면",
     shots: [
-      { f: "playtime-1.jpg", alt: "선수단 단톡방: 선수들이 떠드는 대화" },
-      { f: "playtime-2.jpg", alt: "설정: 점검 주기와 로테이션 도우미" },
-      { f: "playtime-3.jpg", alt: "메시지함 점검 카드: 먼저 챙길 선수" }
+      { f: "playtime-1", alt: "선수단 단톡방: 선수들이 떠드는 대화" },
+      { f: "playtime-2", alt: "설정: 점검 주기와 로테이션 도우미" },
+      { f: "playtime-3", alt: "메시지함 점검 카드: 먼저 챙길 선수" }
     ],
     name: "출전시간 알림 & 단톡방",
     line: "약속한 출전시간을 지키고 있는지 경기마다 챙겨 줍니다.",
@@ -25,11 +26,11 @@ window.MODS = [
   },
   {
     id: "chore", repo: "fm27-chore-butler-kr", asset: /ChoreButler.*\.zip$/i,
-    img: "chore-1.jpg", imgAlt: "훈련 기초 자동화 창",
+    img: "chore-1", imgAlt: "훈련 기초 자동화 창",
     shots: [
-      { f: "chore-1.jpg", alt: "개인 훈련: 전술 자리대로 역할을 정함" },
-      { f: "chore-2.jpg", alt: "멘토링: 유망주와 베테랑으로 그룹을 만듦" },
-      { f: "chore-3.jpg", alt: "스카우트: 기준보다 낮은 추천을 자동 폐기" }
+      { f: "chore-1", alt: "개인 훈련: 전술 자리대로 역할을 정함" },
+      { f: "chore-2", alt: "멘토링: 유망주와 베테랑으로 그룹을 만듦" },
+      { f: "chore-3", alt: "스카우트: 기준보다 낮은 추천을 자동 폐기" }
     ],
     name: "훈련 기초 자동화",
     line: "매번 손으로 누르던 반복 작업 세 가지를 대신 합니다.",
@@ -43,10 +44,10 @@ window.MODS = [
   },
   {
     id: "transfer", repo: "FM27TransferAlert", asset: /TransferAlert.*\.zip$/i,
-    img: "transfer-1.jpg", imgAlt: "이적 마감 알림 창",
+    img: "transfer-1", imgAlt: "이적 마감 알림 창",
     shots: [
-      { f: "transfer-1.jpg", alt: "알림 목록: 몸값이 떨어진 선수와 명단에 오른 선수" },
-      { f: "transfer-2.jpg", alt: "선수 카드: 능력치와 몸값 변화, 게임 선수 화면 열기" }
+      { f: "transfer-1", alt: "알림 목록: 몸값이 떨어진 선수와 명단에 오른 선수" },
+      { f: "transfer-2", alt: "선수 카드: 능력치와 몸값 변화, 게임 선수 화면 열기" }
     ],
     name: "이적시장 마감 알림",
     line: "마감 직전에 놓치기 쉬운 선수를 오른쪽 아래 알림으로 알려 줍니다.",
@@ -60,11 +61,11 @@ window.MODS = [
   },
   {
     id: "hotline", repo: "fm27-hotline-kr", asset: /Hotline.*\.zip$/i,
-    img: "hotline-1.jpg", imgAlt: "게임 화면 오른쪽에 뜬 구단주 핫라인 휴대폰",
+    img: "hotline-1", imgAlt: "게임 화면 오른쪽에 뜬 구단주 핫라인 휴대폰",
     shots: [
-      { f: "hotline-1.jpg", alt: "요구: 진행 중인 요구와 신뢰 등급" },
-      { f: "hotline-2.jpg", alt: "구단주 대화: 요구 내용과 내기 걸기" },
-      { f: "hotline-3.jpg", alt: "관리: 화면 모양, 말투, 난이도 설정" }
+      { f: "hotline-1", alt: "요구: 진행 중인 요구와 신뢰 등급" },
+      { f: "hotline-2", alt: "구단주 대화: 요구 내용과 내기 걸기" },
+      { f: "hotline-3", alt: "관리: 화면 모양, 말투, 난이도 설정" }
     ],
     name: "구단주 핫라인",
     line: "구단주, 스폰서, 재무 담당이 휴대폰으로 요구를 보냅니다.",
@@ -79,10 +80,10 @@ window.MODS = [
   },
   {
     id: "recap", repo: "fm27-season-recap-kr", asset: /season-recap.*\.zip$/i,
-    img: "recap-1.jpg", imgAlt: "시즌 결산 표지",
+    img: "recap-1", imgAlt: "시즌 결산 표지",
     shots: [
-      { f: "recap-1.jpg", alt: "표지: 순위, 승점, 이사회 기대" },
-      { f: "recap-2.jpg", alt: "명경기와 기자단, 월별 시즌 흐름" }
+      { f: "recap-1", alt: "표지: 순위, 승점, 이사회 기대" },
+      { f: "recap-2", alt: "명경기와 기자단, 월별 시즌 흐름" }
     ],
     name: "시즌 결산",
     line: "시즌이 끝나면 한 시즌을 열 장짜리 결산으로 정리합니다.",

@@ -1,17 +1,17 @@
 window.MOD_DATA = {
-  "updated": "2026-12-05T12:46:41.493Z",
-  "total": 4384,
+  "updated": "2026-12-05T13:02:08.902Z",
+  "total": 4415,
   "mods": {
     "playtime": {
-      "tag": "v0.43.3-beta",
-      "date": "2026-12-05T12:01:15Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.43.3-beta/MOTTA-FM27-PlaytimeChat-v0.43.3-beta.zip",
-      "size": 2064162,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.43.3-beta.zip",
+      "tag": "v0.43.4-beta",
+      "date": "2026-12-05T13:01:47Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.43.4-beta/MOTTA-FM27-PlaytimeChat-v0.43.4-beta.zip",
+      "size": 2064752,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.43.4-beta.zip",
       "notes": [
-        "폰을 열었을 때 구석의 단톡방 아이콘이 폰 위에 겹쳐 보이던 문제를 고쳤어요"
+        "설치 파일이 Steam판과 게임패스판을 둘 다 찾으면 번호로 골라 설치해요"
       ],
-      "downloads": 1153
+      "downloads": 1158
     },
     "chore": {
       "tag": "v0.6.8-beta",
@@ -23,7 +23,7 @@ window.MOD_DATA = {
         "맥(애플 실리콘 · Steam판과 Epic판)을 정식으로 지원해요 — 맥 사용자가 확인해 줬어요",
         "맥용 BepInEx(be.788)에서 뜨던 '오래됐다'는 잘못된 경고를 없앴어요"
       ],
-      "downloads": 2852
+      "downloads": 2870
     },
     "transfer": {
       "tag": "v1.0.11",
@@ -36,7 +36,7 @@ window.MOD_DATA = {
         "BepInEx가 아직 준비되지 않았으면 설치 창이 무엇을 하면 되는지 알려 줘요",
         "모드 기능은 1.0.10과 같아요"
       ],
-      "downloads": 50
+      "downloads": 52
     },
     "hotline": {
       "tag": "v0.2.2-beta",
@@ -49,7 +49,7 @@ window.MOD_DATA = {
         "옮긴 돈을 급료로 쓰면 어김 1번으로 세요",
         "재정 화면에서 예산을 되돌려도 어김으로 세지 않고 다시 옮겨요"
       ],
-      "downloads": 29
+      "downloads": 33
     },
     "recap": {
       "tag": "v0.6.18",
@@ -62,7 +62,7 @@ window.MOD_DATA = {
         "명경기·기사 화면에서 홈·원정 구단 로고와 함께 명경기를 보고, 오른쪽에서 월별 경기 흐름과 내가 뽑은 명경기 메모를 확인할 수 있습니다.",
         "지난 최종 결산에서 같은 구단의 직전 시즌 성적을 비교할 수 있습니다."
       ],
-      "downloads": 300
+      "downloads": 302
     }
   }
 };

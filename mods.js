@@ -93,6 +93,22 @@ window.MODS = [
     ],
     opens: "구단 화면에서 Ctrl + F6", needs: "설치 파일이 BepInEx까지 준비",
     compat: { steam: "ok", gamepass: "ok", mac: "wait", lang: "상관없음" }
+  },
+  {
+    id: "advice", repo: "fm27-staff-advice-mute-kr", asset: /StaffAdviceMute.*\.zip$/i,
+    img: "advice-1", imgAlt: "스탭 조언이 빠진 받은 편지함",
+    shots: [
+      { f: "advice-1", alt: "받은 편지함: 스탭 조언 줄이 빠지고 다른 메시지만 남음" }
+    ],
+    name: "스탭 조언 끄기",
+    line: "매일 쌓이는 스탭 조언 메시지를 받은 편지함에서 치워 줍니다.",
+    points: [
+      "영입 조언, 코치 조언, 전술 조언 같은 스탭 조언을 날짜가 넘어갈 때 저절로 읽음 처리합니다.",
+      "받은 편지함 목록에서 스탭 조언 줄을 안 보이게 합니다. 다른 메시지는 그대로 둡니다.",
+      "따로 누를 것이 없습니다. 메시지를 지우지 않으니 모드를 빼면 다시 보입니다."
+    ],
+    opens: "누를 것 없음(저절로 돎)", needs: "BepInEx be.788 이상, 게임 언어 한국어",
+    compat: { steam: "ok", gamepass: "wait", mac: "wait", lang: "한국어만" }
   }
 ];
 

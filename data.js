@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-05T12:22:17.255Z",
-  "total": 4352,
+  "updated": "2026-12-05T12:46:41.493Z",
+  "total": 4384,
   "mods": {
     "playtime": {
       "tag": "v0.43.3-beta",
@@ -11,7 +11,7 @@ window.MOD_DATA = {
       "notes": [
         "폰을 열었을 때 구석의 단톡방 아이콘이 폰 위에 겹쳐 보이던 문제를 고쳤어요"
       ],
-      "downloads": 1145
+      "downloads": 1153
     },
     "chore": {
       "tag": "v0.6.8-beta",
@@ -23,18 +23,18 @@ window.MOD_DATA = {
         "맥(애플 실리콘 · Steam판과 Epic판)을 정식으로 지원해요 — 맥 사용자가 확인해 줬어요",
         "맥용 BepInEx(be.788)에서 뜨던 '오래됐다'는 잘못된 경고를 없앴어요"
       ],
-      "downloads": 2829
+      "downloads": 2852
     },
     "transfer": {
-      "tag": "v1.0.10",
-      "date": "2026-12-05T05:53:22Z",
-      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.0.10/MOTTA-FM27TransferAlert-1.0.10.zip",
-      "size": 1531658,
-      "file": "MOTTA-FM27TransferAlert-1.0.10.zip",
+      "tag": "v1.0.11",
+      "date": "2026-12-05T12:45:59Z",
+      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.0.11/MOTTA-FM27TransferAlert-1.0.11.zip",
+      "size": 1540693,
+      "file": "MOTTA-FM27TransferAlert-1.0.11.zip",
       "notes": [
-        "선수 카드의 [게임에서 선수 화면 열기]로 게임의 선수 화면을 바로 열어요",
-        "줄 오른쪽의 ☆로 선수를 찜하고, 새 '★ 찜' 탭에서 모아 봐요",
-        "줄 오른쪽의 [숨기기]로 관심 없는 선수를 목록과 새 알림에서 빼요 (정렬 줄 오른쪽 [숨김]에서 되살리기)"
+        "ZIP을 푼 뒤 Install_FM27.cmd를 두 번 누르면 Steam판·게임패스판 게임 폴더를 알아서 찾아 설치해요",
+        "BepInEx가 아직 준비되지 않았으면 설치 창이 무엇을 하면 되는지 알려 줘요",
+        "모드 기능은 1.0.10과 같아요"
       ],
       "downloads": 50
     },
@@ -49,7 +49,7 @@ window.MOD_DATA = {
         "옮긴 돈을 급료로 쓰면 어김 1번으로 세요",
         "재정 화면에서 예산을 되돌려도 어김으로 세지 않고 다시 옮겨요"
       ],
-      "downloads": 28
+      "downloads": 29
     },
     "recap": {
       "tag": "v0.6.18",

@@ -77,7 +77,7 @@ a{color:var(--blue);text-underline-offset:3px}
 .panel > header h2{font-size:15px;font-weight:700}
 .panel > header span{font-size:13.5px;color:var(--faint)}
 
-/* 다섯 모드 한눈에 (게임 화면 작은 그림) */
+/* 모드 한눈에 (모드 창 부분만 자른 작은 그림) */
 .cards{margin-top:32px;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
 .card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;color:var(--text);text-decoration:none;transition:border-color .15s,transform .15s}
 .card:hover{border-color:var(--line-strong);transform:translateY(-2px)}
@@ -241,12 +241,12 @@ footer p+p{margin-top:4px}
         <div class="acts">
           <button class="btn btn-main" id="getAll">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-            다섯 개 모두 받기
+            모두 받기
           </button>
           <a class="btn btn-sub" href="#install">설치 순서 보기</a>
           <span class="count" id="count"></span>
         </div>
-        <nav class="cards" id="cards" aria-label="모드 다섯 개 한눈에"></nav>
+        <nav class="cards" id="cards" aria-label="모드 한눈에"></nav>
       </div>
 
       <section class="panel" id="modPanel" aria-live="polite">
@@ -268,11 +268,11 @@ footer p+p{margin-top:4px}
         <header><h2>처음 설치할 때</h2></header>
         <ol class="steps">
           <li><h3>BepInEx 6 넣기</h3>
-            <p>모드를 게임에 불러오는 프로그램입니다. <a href="https://builds.bepinex.dev/projects/bepinex_be" target="_blank" rel="noopener">BepInEx 빌드 목록</a>의 #793에서 <code>BepInEx-Unity.IL2CPP-win-x64</code> 파일을 받아 게임 폴더(fm.exe가 있는 곳)에 풀고, 게임을 한 번 켰다 끕니다. 이미 쓰고 있다면 넘어가세요.</p></li>
+            <p>모드를 게임에 불러오는 프로그램입니다. <a href="https://builds.bepinex.dev/projects/bepinex_be" target="_blank" rel="noopener">BepInEx 빌드 목록</a>의 #793에서 <code>BepInEx-Unity.IL2CPP-win-x64</code> 파일을 받아 게임 폴더(fm.exe가 있는 곳)에 풀고, 게임을 한 번 켰다 끕니다. 이미 쓰고 있다면 넘어가세요. <b>시즌 결산</b>은 설치 파일이 BepInEx까지 넣어 주니 이 단계가 필요 없습니다.</p></li>
           <li><h3>ZIP 받아 압축 풀기</h3>
             <p>받은 ZIP을 <b>모두 압축 풀기</b>로 풉니다. GitHub의 <i>Source code</i> 파일은 설치 파일이 아닙니다.</p></li>
           <li><h3>게임 끄고 설치 파일 실행</h3>
-            <p>FM27을 끈 뒤 ZIP 안의 <code>Install_FM27.cmd</code>를 실행합니다. Steam판과 PC 게임패스판 게임 폴더를 알아서 찾아 넣습니다.</p></li>
+            <p>FM27을 끈 뒤 ZIP 안의 <code>Install_FM27.cmd</code>를 실행합니다. Steam판과 PC 게임패스판 게임 폴더를 알아서 찾고, 둘 다 있으면 번호로 고릅니다. 맥은 ZIP에 <code>Install_Mac.command</code>가 든 모드만 됩니다.</p></li>
         </ol>
       </section>
 
@@ -310,6 +310,9 @@ document.getElementById("compatRows").innerHTML = MODS.map(m => `
 document.getElementById("faqList").innerHTML = FAQ.map(f => `<details><summary>${esc(f.q)}</summary><div class="a">${f.a}</div></details>`).join("");
 
 // 모드마다 보여 줄 그림: shots가 있으면 게임 화면 여러 장, 없으면 대표 그림 한 장
+// 바뀐 점은 기능 줄을 먼저 보인다. 설치·오류 고침 줄은 처음 온 사람에게 불안하게 읽히므로 뒤로
+const setupLine = t => /설치|오류|BepInEx|ZIP|경고/.test(t);
+const featureFirst = a => [...a.filter(t => !setupLine(t)), ...a.filter(setupLine)];
 const shotsOf = m => m.shots && m.shots.length ? m.shots : [{ f: m.img, alt: m.imgAlt, pos: m.imgPos }];
 const big = f => `${IMG}${f}.webp`;
 const tiny = f => `${IMG}${f}-400.webp`;
@@ -350,7 +353,7 @@ function show(i, scroll) {
       <p class="line">${esc(m.line)}</p>
       <ul>${m.points.map(p => `<li>${esc(p)}</li>`).join("")}</ul>
       ${m.caution ? `<p class="caution">${esc(m.caution)}</p>` : ""}
-      ${d && d.notes.length ? `<div class="news"><b>이번 판에서 바뀐 것</b><ul>${d.notes.slice(0, 2).map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
+      ${d && d.notes.length ? `<div class="news"><b>이번 판에서 바뀐 것</b><ul>${featureFirst(d.notes).slice(0, 2).map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
       <dl class="facts"><dt>여는 법</dt><dd>${esc(m.opens)}</dd><dt>필요한 것</dt><dd>${esc(m.needs)}</dd></dl>
       <div class="acts">
         <a class="btn btn-main" href="${dl}">${d && d.size ? `받기 (${fmt.mb(d.size)})` : "받기"}</a>

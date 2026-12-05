@@ -17,9 +17,9 @@ window.MODS = [
     name: "출전시간 알림 & 단톡방",
     line: "약속한 출전시간을 지키고 있는지 경기마다 챙겨 줍니다.",
     points: [
-      "출전시간을 약속받은 선수가 덜 뛰면 게임 메시지함으로 알려 줘요",
-      "로테이션 도우미가 몸 상태를 보고 쉬게 할 선수, 선발로 쓸 선수를 권해요",
-      "선수들이 떠드는 선수단 단톡방과, 불만이 생긴 선수의 DM이 와요"
+      "출전시간을 약속받은 선수가 덜 뛰면 게임 메시지함으로 알려 줍니다.",
+      "로테이션 도우미가 몸 상태를 보고 쉬게 할 선수와 선발로 쓸 선수를 권합니다.",
+      "선수단 단톡방에서 선수들이 떠들고, 불만이 생긴 선수는 따로 DM을 보냅니다."
     ],
     opens: "Ctrl + Shift + F4", needs: "BepInEx be.793 이상",
     compat: { steam: "ok", gamepass: "ok", mac: "no", lang: "상관없음" }
@@ -35,9 +35,9 @@ window.MODS = [
     name: "훈련 기초 자동화",
     line: "매번 손으로 누르던 반복 작업 세 가지를 대신 합니다.",
     points: [
-      "주 전술의 자리에 맞춰 개인 훈련 역할과 추가 집중을 정해 둬요",
-      "같은 포지션끼리 유망주 둘과 베테랑 멘토 하나로 멘토링 그룹을 만들어요",
-      "고른 등급보다 낮은 스카우트 추천은 날마다 알아서 폐기해요"
+      "개인 훈련: 주 전술의 자리에 맞춰 역할과 추가 집중을 정합니다.",
+      "멘토링: 같은 포지션끼리 유망주 둘과 베테랑 하나로 그룹을 만듭니다.",
+      "스카우트: 고른 등급보다 낮은 추천은 날마다 폐기합니다."
     ],
     opens: "오른쪽 아래 T 버튼, Ctrl + Shift + F8", needs: "BepInEx be.788 이상, 게임 언어 한국어",
     compat: { steam: "ok", gamepass: "ok", mac: "ok", lang: "한국어만" }
@@ -52,9 +52,8 @@ window.MODS = [
     name: "이적시장 마감 알림",
     line: "마감 직전에 놓치기 쉬운 선수를 오른쪽 아래 알림으로 알려 줍니다.",
     points: [
-      "5대 리그에서 이적 명단이나 임대 명단에 오른 선수를 알려 줘요",
-      "마감 전에 기록해 둔 몸값과 비교해 갑자기 떨어진 선수를 찾아요",
-      "선수 카드에서 바로 게임의 선수 화면을 열 수 있어요"
+      "5대 리그에서 이적·임대 명단에 오른 선수와, 마감 전보다 몸값이 갑자기 떨어진 선수를 찾습니다.",
+      "선수 카드에서 바로 게임의 선수 화면을 엽니다."
     ],
     opens: "F8", needs: "BepInEx be.793에서 확인",
     compat: { steam: "ok", gamepass: "ok", mac: "no", lang: "상관없음" }
@@ -70,9 +69,8 @@ window.MODS = [
     name: "구단주 핫라인",
     line: "구단주, 스폰서, 재무 담당이 휴대폰으로 요구를 보냅니다.",
     points: [
-      "\"다음 3경기에서 승점 4점\" 같은 요구가 메시지로 와요",
-      "경기 결과와 출전 시간을 읽어 지켰는지 저절로 판정해요",
-      "지키면 협상권과 신뢰가 쌓이고, 거듭 어기면 불이익이 와요"
+      "\"다음 3경기에서 승점 4점\" 같은 요구가 오고, 경기 결과와 출전 시간을 읽어 지켰는지 저절로 판정합니다.",
+      "지키면 협상권과 신뢰가 쌓이고, 거듭 어기면 불이익이 옵니다."
     ],
     caution: "이 모드는 실제 게임 값을 바꿀 수 있습니다. 요구를 거듭 어기면 이적 예산 일부를 급료 예산으로 옮기고, 마지막에는 감독을 내보냅니다. 둘 다 설정에서 끌 수 있으니 설치 안내를 먼저 읽어 주세요.",
     opens: "오른쪽 휴대폰 아이콘, Ctrl + Shift + ;", needs: "BepInEx be.791 이상, 게임 언어 한국어",
@@ -88,9 +86,10 @@ window.MODS = [
     name: "시즌 결산",
     line: "시즌이 끝나면 한 시즌을 열 장짜리 결산으로 정리합니다.",
     points: [
-      "명경기와 기자단 기사, 월별 시즌 흐름을 한 장에 모아요",
-      "대회, 출전 명단, 이적, 재정, 수상, 부상, 팬 평가까지 넘겨 봐요",
-      "지난 결산을 다시 열고, 전 시즌과 비교하고, HTML로 저장해요"
+      "명경기와 기자단 기사, 월별 시즌 흐름을 한 장에 모읍니다.",
+      "대회, 출전 명단, 이적, 재정, 수상, 부상, 팬 평가를 차례로 넘겨 봅니다.",
+      "지난 결산을 다시 열고 전 시즌과 비교합니다.",
+      "결산은 시즌 끝에 저절로, 또는 Ctrl + F11로 HTML 파일로 저장합니다."
     ],
     opens: "구단 화면에서 Ctrl + F6", needs: "설치 파일이 BepInEx까지 준비",
     compat: { steam: "ok", gamepass: "ok", mac: "wait", lang: "상관없음" }
@@ -170,9 +169,9 @@ window.downloadAll = async (onMsg) => {
 
 window.FAQ = [
   { q: "BepInEx는 무엇이고, 어떤 판을 받아야 하나요?",
-    a: "모드를 게임에 불러오는 프로그램입니다. Windows용 <b>BepInEx 6 IL2CPP</b>를 받으세요. 모드마다 필요한 최소 판이 조금씩 다른데, <b>be.793 이상</b>이면 다섯 개 모두 됩니다. 이미 다른 모드를 쓰고 있다면 따로 설치하지 않아도 됩니다. <a href=\"https://builds.bepinex.dev/projects/bepinex_be\" target=\"_blank\" rel=\"noopener\">BepInEx 빌드 목록</a>에서 <b>#793</b>의 <code>BepInEx-Unity.IL2CPP-win-x64</code>로 시작하는 파일을 받으세요. 이름에 <i>Mono</i>가 들어간 파일은 FM27에서 안 됩니다." },
+    a: "모드를 게임에 불러오는 프로그램입니다. Windows용 <b>BepInEx 6 IL2CPP</b>를 받으세요. 모드마다 필요한 최소 판이 조금씩 다른데, <b>be.793 이상</b>이면 모든 모드가 됩니다. 이미 다른 모드를 쓰고 있다면 따로 설치하지 않아도 됩니다. <a href=\"https://builds.bepinex.dev/projects/bepinex_be\" target=\"_blank\" rel=\"noopener\">BepInEx 빌드 목록</a>에서 <b>#793</b>의 <code>BepInEx-Unity.IL2CPP-win-x64</code>로 시작하는 파일을 받으세요. 이름에 <i>Mono</i>가 들어간 파일은 FM27에서 안 됩니다." },
   { q: "PC 게임패스(Xbox 앱)판에서도 되나요?",
-    a: "됩니다. 다섯 모드 모두 설치 파일이 게임패스 게임 폴더(보통 <code>C:\\XboxGames\\Football Manager 27\\Content</code>)를 찾아 설치합니다. Xbox 앱에서 게임을 업데이트하거나 [확인 및 복구]를 하면 BepInEx가 지워질 수 있으니, 모드가 안 뜨면 BepInEx와 모드를 다시 넣어 주세요. BepInEx를 넣은 뒤 오류 창이 뜨면 <a href=\"https://github.com/wakoop/fm27-chore-butler-kr#readme\" target=\"_blank\" rel=\"noopener\">훈련 기초 자동화 안내</a>에 고치는 법이 있습니다." },
+    a: "됩니다. 모든 모드의 설치 파일이 게임패스 게임 폴더(보통 <code>C:\\XboxGames\\Football Manager 27\\Content</code>)를 찾아 설치합니다. Xbox 앱에서 게임을 업데이트하거나 [확인 및 복구]를 하면 BepInEx가 지워질 수 있으니, 모드가 안 뜨면 BepInEx와 모드를 다시 넣어 주세요. BepInEx를 넣은 뒤 오류 창이 뜨면 <a href=\"https://github.com/wakoop/fm27-chore-butler-kr#readme\" target=\"_blank\" rel=\"noopener\">훈련 기초 자동화 안내</a>에 고치는 법이 있습니다." },
   { q: "맥에서도 되나요?",
     a: "<b>훈련 기초 자동화</b>는 됩니다. 애플 실리콘 맥(M1 이상)의 Steam판과 Epic판에서 확인했습니다. <b>시즌 결산</b>도 v0.6.19부터 ZIP에 맥 설치 파일(<code>Install_Mac.command</code>)이 들어 있지만, 맥에서 아직 다 확인하지는 못했습니다. 써 보시고 버그 제보로 알려 주세요. 나머지 세 모드는 아직 맥에서 안 됩니다. 맥에서는 커뮤니티의 <a href=\"https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified\" target=\"_blank\" rel=\"noopener\">맥용 BepInEx</a>가 필요하고, 인텔 맥은 안 됩니다." },
   { q: "세이브가 망가지지는 않나요?",

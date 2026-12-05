@@ -56,7 +56,7 @@ window.MODS = [
       "선수 카드에서 바로 게임의 선수 화면을 열 수 있어요"
     ],
     opens: "F8", needs: "BepInEx be.793에서 확인",
-    compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "상관없음" }
+    compat: { steam: "ok", gamepass: "ok", mac: "no", lang: "상관없음" }
   },
   {
     id: "hotline", repo: "fm27-hotline-kr", asset: /Hotline.*\.zip$/i,

@@ -1,42 +1,42 @@
 window.MOD_DATA = {
-  "updated": "2026-12-05T13:34:41.419Z",
-  "total": 4473,
+  "updated": "2026-12-05T14:04:36.703Z",
+  "total": 4520,
   "mods": {
     "playtime": {
-      "tag": "v0.43.4-beta",
-      "date": "2026-12-05T13:01:47Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.43.4-beta/MOTTA-FM27-PlaytimeChat-v0.43.4-beta.zip",
-      "size": 2064752,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.43.4-beta.zip",
+      "tag": "v0.43.5-beta",
+      "date": "2026-12-05T14:03:52Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.43.5-beta/MOTTA-FM27-PlaytimeChat-v0.43.5-beta.zip",
+      "size": 2069700,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.43.5-beta.zip",
       "notes": [
-        "설치 파일이 Steam판과 게임패스판을 둘 다 찾으면 번호로 골라 설치해요"
+        "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
+        "모드 기능은 0.43.4와 같아요"
       ],
-      "downloads": 1180
+      "downloads": 1192
     },
     "chore": {
-      "tag": "v0.6.8-beta",
-      "date": "2026-12-05T08:08:00Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.6.8-beta/MOTTA-FM27-ChoreButler-v0.6.8-beta.zip",
-      "size": 1427800,
-      "file": "MOTTA-FM27-ChoreButler-v0.6.8-beta.zip",
+      "tag": "v0.6.9-beta",
+      "date": "2026-12-05T14:03:47Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.6.9-beta/MOTTA-FM27-ChoreButler-v0.6.9-beta.zip",
+      "size": 1432807,
+      "file": "MOTTA-FM27-ChoreButler-v0.6.9-beta.zip",
       "notes": [
-        "맥(애플 실리콘 · Steam판과 Epic판)을 정식으로 지원해요 — 맥 사용자가 확인해 줬어요",
-        "맥용 BepInEx(be.788)에서 뜨던 '오래됐다'는 잘못된 경고를 없앴어요"
+        "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
+        "모드 기능은 0.6.8과 같아요"
       ],
-      "downloads": 2894
+      "downloads": 2917
     },
     "transfer": {
-      "tag": "v1.0.11",
-      "date": "2026-12-05T12:45:59Z",
-      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.0.11/MOTTA-FM27TransferAlert-1.0.11.zip",
-      "size": 1540693,
-      "file": "MOTTA-FM27TransferAlert-1.0.11.zip",
+      "tag": "v1.0.12",
+      "date": "2026-12-05T14:03:56Z",
+      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.0.12/MOTTA-FM27TransferAlert-1.0.12.zip",
+      "size": 1545795,
+      "file": "MOTTA-FM27TransferAlert-1.0.12.zip",
       "notes": [
-        "ZIP을 푼 뒤 Install_FM27.cmd를 두 번 누르면 Steam판·게임패스판 게임 폴더를 알아서 찾아 설치해요",
-        "BepInEx가 아직 준비되지 않았으면 설치 창이 무엇을 하면 되는지 알려 줘요",
-        "모드 기능은 1.0.10과 같아요"
+        "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
+        "모드 기능은 1.0.11과 같아요"
       ],
-      "downloads": 57
+      "downloads": 58
     },
     "hotline": {
       "tag": "v0.2.2-beta",
@@ -49,7 +49,7 @@ window.MOD_DATA = {
         "옮긴 돈을 급료로 쓰면 어김 1번으로 세요",
         "재정 화면에서 예산을 되돌려도 어김으로 세지 않고 다시 옮겨요"
       ],
-      "downloads": 36
+      "downloads": 37
     },
     "recap": {
       "tag": "v0.6.19",
@@ -62,7 +62,7 @@ window.MOD_DATA = {
         "설치가 빨라졌습니다: 이제 ZIP에 든 완성된 모드 파일을 복사만 합니다.",
         "결산 창 새 디자인: 게임 안 결산 창을 FM 화면처럼 새로 다듬었습니다."
       ],
-      "downloads": 306
+      "downloads": 316
     }
   }
 };

@@ -134,11 +134,13 @@ window.downloadAll = async (onMsg) => {
   for (const m of MODS) { try { const d = await latest(m); if (d.url) urls.push(d.url); } catch {} }
   if (!urls.length) { onMsg("GitHub에 연결되지 않아 받을 수 없습니다. 모드마다 있는 받기 버튼을 눌러 주세요."); return; }
   onMsg(`ZIP ${urls.length}개를 받습니다. 브라우저가 여러 파일 받기를 물으면 허용을 눌러 주세요.`);
+  // 숨은 틀(iframe)은 github.com이 막을 수 있어, 받기 링크를 1.2초 간격으로 하나씩 누릅니다.
+  // 응답이 첨부 파일이라 페이지는 그대로 있고 파일만 받아집니다.
   urls.forEach((u, i) => setTimeout(() => {
-    const f = document.createElement("iframe");
-    f.style.display = "none"; f.src = u; document.body.appendChild(f);
-    setTimeout(() => f.remove(), 60000);
-  }, i * 1000));
+    const a = document.createElement("a");
+    a.href = u; a.rel = "noopener"; a.style.display = "none";
+    document.body.appendChild(a); a.click(); a.remove();
+  }, i * 1200));
 };
 
 window.FAQ = [

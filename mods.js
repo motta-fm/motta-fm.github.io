@@ -92,7 +92,7 @@ window.MODS = [
       "지난 결산을 다시 열고, 전 시즌과 비교하고, HTML로 저장해요"
     ],
     opens: "구단 화면에서 Ctrl + F6", needs: "설치 파일이 BepInEx까지 준비",
-    compat: { steam: "ok", gamepass: "ok", mac: "no", lang: "상관없음" }
+    compat: { steam: "ok", gamepass: "ok", mac: "wait", lang: "상관없음" }
   }
 ];
 
@@ -169,11 +169,11 @@ window.downloadAll = async (onMsg) => {
 
 window.FAQ = [
   { q: "BepInEx는 무엇이고, 어떤 판을 받아야 하나요?",
-    a: "모드를 게임에 불러오는 프로그램입니다. Windows용 <b>BepInEx 6 IL2CPP</b>를 받으세요. 모드마다 필요한 최소 판이 조금씩 다른데, <b>be.793 이상</b>이면 다섯 개 모두 됩니다. 이미 다른 모드를 쓰고 있다면 따로 설치하지 않아도 됩니다. <a href=\"https://builds.bepinex.dev/projects/bepinex_be/793\" target=\"_blank\" rel=\"noopener\">BepInEx be.793 받는 곳</a>" },
+    a: "모드를 게임에 불러오는 프로그램입니다. Windows용 <b>BepInEx 6 IL2CPP</b>를 받으세요. 모드마다 필요한 최소 판이 조금씩 다른데, <b>be.793 이상</b>이면 다섯 개 모두 됩니다. 이미 다른 모드를 쓰고 있다면 따로 설치하지 않아도 됩니다. <a href=\"https://builds.bepinex.dev/projects/bepinex_be\" target=\"_blank\" rel=\"noopener\">BepInEx 빌드 목록</a>에서 <b>#793</b>의 <code>BepInEx-Unity.IL2CPP-win-x64</code>로 시작하는 파일을 받으세요. 이름에 <i>Mono</i>가 들어간 파일은 FM27에서 안 됩니다." },
   { q: "PC 게임패스(Xbox 앱)판에서도 되나요?",
     a: "됩니다. 다섯 모드 모두 설치 파일이 게임패스 게임 폴더(보통 <code>C:\\XboxGames\\Football Manager 27\\Content</code>)를 찾아 설치합니다. Xbox 앱에서 게임을 업데이트하거나 [확인 및 복구]를 하면 BepInEx가 지워질 수 있으니, 모드가 안 뜨면 BepInEx와 모드를 다시 넣어 주세요. BepInEx를 넣은 뒤 오류 창이 뜨면 <a href=\"https://github.com/wakoop/fm27-chore-butler-kr#readme\" target=\"_blank\" rel=\"noopener\">훈련 기초 자동화 안내</a>에 고치는 법이 있습니다." },
   { q: "맥에서도 되나요?",
-    a: "지금은 <b>훈련 기초 자동화</b>만 됩니다. 애플 실리콘 맥(M1 이상)의 Steam판과 Epic판에서 확인했고, 커뮤니티의 <a href=\"https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified\" target=\"_blank\" rel=\"noopener\">맥용 BepInEx</a>가 필요합니다. 인텔 맥은 안 됩니다." },
+    a: "<b>훈련 기초 자동화</b>는 됩니다. 애플 실리콘 맥(M1 이상)의 Steam판과 Epic판에서 확인했습니다. <b>시즌 결산</b>도 v0.6.19부터 ZIP에 맥 설치 파일(<code>Install_Mac.command</code>)이 들어 있지만, 맥에서 아직 다 확인하지는 못했습니다. 써 보시고 버그 제보로 알려 주세요. 나머지 세 모드는 아직 맥에서 안 됩니다. 맥에서는 커뮤니티의 <a href=\"https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified\" target=\"_blank\" rel=\"noopener\">맥용 BepInEx</a>가 필요하고, 인텔 맥은 안 됩니다." },
   { q: "세이브가 망가지지는 않나요?",
     a: "이적시장 마감 알림과 시즌 결산은 게임을 읽기만 합니다. 출전시간 알림은 게임 메시지함에 알림을 넣고, 훈련 기초 자동화는 게임에서 직접 누르던 설정을 대신 누릅니다. <b>구단주 핫라인</b>은 예산을 옮기거나 감독을 내보낼 수 있고, 둘 다 설정에서 끌 수 있습니다. 어떤 모드든 중요한 세이브는 미리 복사해 두세요." },
   { q: "자동 업데이트는 무엇을 보내나요?",

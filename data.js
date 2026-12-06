@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-06T04:15:11.826Z",
-  "total": 5225,
+  "updated": "2026-12-06T05:17:45.948Z",
+  "total": 5294,
   "mods": {
     "playtime": {
       "tag": "v0.43.5-beta",
@@ -12,12 +12,12 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 0.43.4와 같아요"
       ],
-      "downloads": 1323,
+      "downloads": 1337,
       "versions": [
         {
           "tag": "v0.43.5-beta",
           "date": "2026-12-05T14:03:52Z",
-          "downloads": 129
+          "downloads": 142
         },
         {
           "tag": "v0.43.4-beta",
@@ -132,7 +132,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.33.0-beta",
           "date": "2026-11-30T14:43:02Z",
-          "downloads": 6
+          "downloads": 7
         },
         {
           "tag": "v0.31.0-beta",
@@ -181,12 +181,12 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 0.6.8과 같아요"
       ],
-      "downloads": 3361,
+      "downloads": 3397,
       "versions": [
         {
           "tag": "v0.6.9-beta",
           "date": "2026-12-05T14:03:47Z",
-          "downloads": 433
+          "downloads": 467
         },
         {
           "tag": "v0.6.8-beta",
@@ -236,7 +236,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 154
+          "downloads": 156
         }
       ],
       "issues": {
@@ -255,12 +255,12 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 1.0.11과 같아요"
       ],
-      "downloads": 79,
+      "downloads": 82,
       "versions": [
         {
           "tag": "v1.0.12",
           "date": "2026-12-05T14:03:56Z",
-          "downloads": 19
+          "downloads": 22
         },
         {
           "tag": "v1.0.11",
@@ -320,22 +320,27 @@ window.MOD_DATA = {
       }
     },
     "hotline": {
-      "tag": "v0.2.2-beta",
-      "date": "2026-12-05T09:41:11Z",
-      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.2.2-beta/MOTTA-FM27-Hotline-v0.2.2-beta.zip",
-      "size": 1545236,
-      "file": "MOTTA-FM27-Hotline-v0.2.2-beta.zip",
+      "tag": "v0.3.0-beta",
+      "date": "2026-12-06T05:17:02Z",
+      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.3.0-beta/MOTTA-FM27-Hotline-v0.3.0-beta.zip",
+      "size": 1592533,
+      "file": "MOTTA-FM27-Hotline-v0.3.0-beta.zip",
       "notes": [
-        "예산 불이익이 이적시장이 닫힐 때까지 이어져요",
-        "옮긴 돈을 급료로 쓰면 어김 1번으로 세요",
-        "재정 화면에서 예산을 되돌려도 어김으로 세지 않고 다시 옮겨요"
+        "새 난이도 '지옥': 악덕 구단주가 와요(관리 화면에서 고름)",
+        "어려움·매우 어려움이 더 어려워졌어요: 요구를 2·3번 지켜야 어김 1번이 지워져요",
+        "구단주가 외국인이면 구단주 나라 선수를 데려오라는 시즌 조건이 생겨요"
       ],
-      "downloads": 60,
+      "downloads": 64,
       "versions": [
+        {
+          "tag": "v0.3.0-beta",
+          "date": "2026-12-06T05:17:02Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.2.2-beta",
           "date": "2026-12-05T09:41:11Z",
-          "downloads": 53
+          "downloads": 57
         },
         {
           "tag": "v0.2.1-beta",
@@ -365,12 +370,12 @@ window.MOD_DATA = {
         "설치가 빨라졌습니다: 이제 ZIP에 든 완성된 모드 파일을 복사만 합니다.",
         "결산 창 새 디자인: 게임 안 결산 창을 FM 화면처럼 새로 다듬었습니다."
       ],
-      "downloads": 385,
+      "downloads": 394,
       "versions": [
         {
           "tag": "v0.6.19",
           "date": "2026-12-05T13:34:20Z",
-          "downloads": 78
+          "downloads": 87
         },
         {
           "tag": "v0.6.18",
@@ -425,12 +430,12 @@ window.MOD_DATA = {
         "받은 편지함 목록(메시지 화면, 홈의 메시지 칸)에서 스탭 조언 줄을 안 보이게 해요",
         "새 판이 나오면 게임을 켤 때 저절로 받아요(맥 포함)"
       ],
-      "downloads": 17,
+      "downloads": 20,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-05T15:34:03Z",
-          "downloads": 17
+          "downloads": 20
         }
       ],
       "issues": {

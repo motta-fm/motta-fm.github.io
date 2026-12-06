@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>받은 횟수와 버그 제보 · MOTTA의 FM27 모드</title>
+<meta name="description" content="MOTTA의 FM27 모드마다 받은 횟수와 들어온 버그 제보.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0F0F0F">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css" media="print" onload="this.media='all'">
+<style>
+/* 색과 글꼴은 index.html과 같다. 상자를 줄이고 글자와 가는 선으로 나눈다 */
+@font-face{font-family:"WS Fallback";src:local("Malgun Gothic");size-adjust:86%}
+:root{
+  --page:#161616; --side:#0F0F0F; --panel:#1C1C1C; --cell:#262626;
+  --line:#2C2C2C; --line-strong:#3A3A3A;
+  --text:#F2F2F0; --dim:#B3B3AD; --faint:#8E8E89;
+  --blue:#73B3FF; --ok:#7CCB93; --wait:#E3B661;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--page);color:var(--text);font-family:"Wanted Sans Variable","Wanted Sans","WS Fallback",-apple-system,"Malgun Gothic",sans-serif;
+  font-size:16px;line-height:1.6;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--line-strong)}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:3px}
+.num{font-variant-numeric:tabular-nums}
+.inner{max-width:1080px;margin:0 auto;padding:0 48px}
+
+.bar-top{background:var(--side);border-bottom:1px solid var(--line)}
+.bar-top .inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.bar-top b{font-size:17px;font-weight:700}
+.bar-top b a,.bar-top nav a{text-decoration:none}
+.bar-top nav a{color:var(--dim);font-size:15px}
+.bar-top nav a:hover{color:var(--text)}
+
+/* 머리: 큰 문장 하나 */
+.head{padding:56px 0 36px;border-bottom:1px solid var(--text)}
+.kicker{font-size:14px;color:var(--faint);letter-spacing:.02em}
+.lede{margin-top:14px;font-size:clamp(28px,3.8vw,44px);font-weight:650;line-height:1.3;letter-spacing:-.02em;max-width:20em}
+.lede b{font-weight:650;box-shadow:inset 0 -.14em 0 var(--blue)}
+.lede .q{color:var(--dim);font-weight:500}
+.asof{margin-top:16px;font-size:14px;color:var(--faint)}
+
+/* 구역 */
+.sec{margin-top:64px}
+.sec > h2{display:flex;align-items:baseline;justify-content:space-between;gap:16px;font-size:17px;font-weight:700;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.sec > h2 small{font-size:13.5px;font-weight:400;color:var(--faint)}
+
+/* 순위표 */
+.tablewrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th,td{padding:16px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle;white-space:nowrap}
+thead th{font-size:13px;font-weight:500;color:var(--faint);padding-top:12px;padding-bottom:12px}
+.r{text-align:right}
+td.rank{width:2.4em;padding-left:2px;font-size:22px;font-weight:300;color:var(--faint)}
+th.mod{font-weight:600;white-space:normal;min-width:9em}
+th.mod span{display:block;font-size:13px;font-weight:400;color:var(--faint)}
+tbody tr{cursor:pointer;transition:background .12s}
+tbody tr:hover{background:rgba(255,255,255,.03)}
+tbody tr[aria-selected="true"]{background:rgba(115,179,255,.06)}
+tbody tr[aria-selected="true"] td.rank{color:var(--blue)}
+.dl{display:flex;align-items:center;gap:14px;min-width:240px}
+.dl i{display:block;height:6px;border-radius:3px;background:var(--blue);flex:none}
+.dl b{font-weight:600}
+.muted{color:var(--faint)}
+.open{color:var(--wait);font-weight:600}
+
+/* 판마다 */
+.picks{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.picks button{font:inherit;font-size:14px;padding:7px 14px;border-radius:999px;border:1px solid var(--line-strong);background:transparent;color:var(--dim);cursor:pointer}
+.picks button:hover{color:var(--text)}
+.picks button[aria-pressed="true"]{background:var(--text);border-color:var(--text);color:var(--page);font-weight:600}
+.vsum{margin-top:16px;color:var(--dim)}
+.vsum b{color:var(--text);font-weight:600}
+.chart{position:relative;min-height:280px;margin-top:8px}
+.chart svg{display:block;width:100%;overflow:visible}
+.chart text{fill:var(--faint);font-size:12.5px;font-family:inherit}
+.chart text.v{fill:var(--dim);font-size:11.5px}
+.tip{position:absolute;pointer-events:none;background:#242424;border:1px solid var(--line-strong);border-radius:6px;padding:8px 11px;font-size:13px;white-space:nowrap;transform:translate(-50%,calc(-100% - 10px));box-shadow:0 6px 20px rgba(0,0,0,.45)}
+.tip b{display:block;font-size:15px;font-weight:600}
+.tip span{color:var(--faint)}
+
+/* 제보 */
+.issues{list-style:none}
+.issues li{display:grid;grid-template-columns:4.5em 1fr auto;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.st{font-size:13.5px;font-weight:600}
+.st.open{color:var(--wait)} .st.closed{color:var(--ok)}
+.it{font-weight:600;text-decoration:none}
+.it:hover{text-decoration:underline}
+.im{display:block;font-size:13.5px;color:var(--faint);margin-top:2px}
+.id{font-size:13.5px;color:var(--faint);text-align:right}
+.empty{padding:28px 0 8px;color:var(--dim)}
+.empty p+p{margin-top:6px;font-size:14.5px;color:var(--faint)}
+.golinks{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px;list-style:none;font-size:14px}
+.golinks a{color:var(--dim)}
+
+.notes{margin-top:64px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--faint)}
+.notes summary{cursor:pointer;color:var(--dim)}
+.notes ul{margin:10px 0 0 1.2em}
+.notes li+li{margin-top:4px}
+footer{padding:40px 0 56px;color:var(--faint);font-size:13.5px}
+
+@media (max-width:700px){
+  .inner{padding:0 18px}
+  .head{padding:32px 0 26px}
+  .sec{margin-top:44px}
+  .sec > h2{flex-direction:column;gap:2px}
+  .hide-s{display:none}
+  th,td{padding:13px 6px}
+  td.rank{font-size:18px;width:1.8em}
+  .dl{min-width:0}
+  .dl i{display:none}
+  .issues li{grid-template-columns:1fr;gap:2px}
+  .id{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){tbody tr{transition:none}}
+</style>
+</head>
+<body>
+<header class="bar-top">
+  <div class="inner">
+    <b><a href="./">MOTTA의 FM27 모드</a></b>
+    <nav><a href="./">← 모드 목록으로</a></nav>
+  </div>
+</header>
+
+<main class="inner">
+  <div class="head">
+    <p class="kicker">현황 · 모드 6개</p>
+    <p class="lede">지금까지 모두 <b class="num" id="total">–</b>번 받았습니다. <span class="q" id="openLine"></span></p>
+    <p class="asof" id="asof">GitHub에서 3시간마다 새로 모읍니다.</p>
+  </div>
+
+  <section class="sec" id="ranking">
+    <h2>모드 순위 <small>줄을 누르면 아래에 판마다 받은 횟수가 나옵니다</small></h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr>
+          <th></th><th>모드</th><th>모두 받음</th>
+          <th class="r hide-s">최신판 받음</th><th class="r">안 닫힌 제보</th><th class="r hide-s">닫은 제보</th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="sec" id="versions">
+    <h2>판마다 받은 횟수 <small>왼쪽이 처음 판, 오른쪽이 최신판</small></h2>
+    <div class="picks" id="picks" role="group" aria-label="모드 고르기"></div>
+    <p class="vsum" id="vsum"></p>
+    <div class="chart" id="chart"></div>
+  </section>
+
+  <section class="sec" id="issues">
+    <h2>버그 제보 <small id="icount"></small></h2>
+    <ul class="issues" id="ilist"></ul>
+    <div class="empty" id="iempty" hidden>
+      <p>아직 들어온 버그 제보가 없습니다.</p>
+      <p>제보는 모드마다 GitHub 저장소의 이슈로 들어옵니다. 들어오면 여기에 최근 것부터 뜹니다.</p>
+      <ul class="golinks" id="golinks"></ul>
+    </div>
+  </section>
+
+  <details class="notes">
+    <summary>숫자 읽는 법</summary>
+    <ul>
+      <li>받은 횟수는 GitHub 릴리스의 ZIP을 받은 횟수입니다. 게임 안 자동 업데이트로 받은 것도 들어가서, 쓰는 사람 수보다 많게 나옵니다.</li>
+      <li>버그 제보는 모드마다 GitHub 저장소의 이슈만 셉니다.</li>
+    </ul>
+  </details>
+
+  <footer>Football Manager는 Sports Interactive의 상표입니다. 이 모드들은 공식 제품이 아닙니다.</footer>
+</main>
+
+<script src="data.js"></script>
+<script src="mods.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const n = v => Number(v).toLocaleString("ko-KR");
+const day = iso => { const d = new Date(iso); return `${d.getFullYear()}. ${d.getMonth() + 1}. ${d.getDate()}.`; };
+const when = iso => { const d = new Date(iso), h = d.getHours(); return `${d.getMonth() + 1}월 ${d.getDate()}일 ${h < 12 ? "오전" : "오후"} ${h % 12 || 12}:${String(d.getMinutes()).padStart(2, "0")}`; };
+const short = t => String(t).replace(/^v/, "").replace(/-beta$/, "");
+const safe = u => /^https:\/\//.test(String(u)) ? String(u) : null;
+const base = m => `https://github.com/${OWNER}/${m.repo}`;
+
+const D = window.MOD_DATA;
+const list = D && D.mods ? MODS.filter(m => D.mods[m.id] && D.mods[m.id].versions && D.mods[m.id].issues)
+  .map(m => ({ m, d: D.mods[m.id] })).sort((a, b) => b.d.downloads - a.d.downloads) : [];
+let pick = list.length ? list[0].m.id : null;
+
+if (!list.length) {
+  $("rows").innerHTML = `<tr><td colspan="6" class="muted">자료를 아직 못 읽었습니다. 잠시 뒤 다시 열어 주세요.</td></tr>`;
+} else {
+  const open = list.reduce((s, x) => s + x.d.issues.open, 0);
+  $("total").textContent = n(D.total);
+  $("openLine").textContent = open ? `답하지 않은 버그 제보가 ${n(open)}건 있습니다.` : "답할 버그 제보는 없습니다.";
+  $("asof").textContent = `GitHub에서 3시간마다 새로 모읍니다. 마지막으로 모은 때: ${when(D.updated)}`;
+
+  // 순위표
+  const max = list[0].d.downloads || 1;
+  list.forEach(({ m, d }, i) => {
+    const tr = document.createElement("tr");
+    tr.dataset.id = m.id; tr.tabIndex = 0;
+    tr.append(el("td", "rank num", i + 1));
+    const th = el("th", "mod", m.name); th.scope = "row"; th.append(el("span", "", d.tag)); tr.append(th);
+    const td = el("td"); const box = el("div", "dl"); const bar = el("i");
+    bar.style.width = Math.max(3, 180 * d.downloads / max) + "px";
+    box.append(bar, el("b", "num", n(d.downloads))); td.append(box); tr.append(td);
+    const lat = (d.versions.find(v => v.tag === d.tag) || { downloads: 0 }).downloads;
+    tr.append(el("td", "r num hide-s", n(lat)));
+    tr.append(el("td", "r num " + (d.issues.open ? "open" : "muted"), n(d.issues.open)));
+    tr.append(el("td", "r num hide-s " + (d.issues.closed ? "" : "muted"), n(d.issues.closed)));
+    const go = () => { choose(m.id); $("versions").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); };
+    tr.onclick = go;
+    tr.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } };
+    $("rows").append(tr);
+  });
+
+  // 모드 고르기
+  list.forEach(({ m }) => {
+    const b = el("button", "", m.name); b.type = "button"; b.dataset.id = m.id;
+    b.onclick = () => choose(m.id);
+    $("picks").append(b);
+  });
+
+  // 버그 제보
+  const all = list.flatMap(({ m, d }) => d.issues.recent.map(x => ({ ...x, mod: m })))
+    .sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 30);
+  const tot = list.reduce((s, x) => s + x.d.issues.open + x.d.issues.closed, 0);
+  if (!all.length) {
+    $("iempty").hidden = false;
+    list.forEach(({ m }) => { const li = el("li"); const a = el("a", "", m.name + " 제보 칸"); a.href = base(m) + "/issues"; a.target = "_blank"; a.rel = "noopener"; li.append(a); $("golinks").append(li); });
+  } else {
+    $("icount").textContent = tot > all.length ? `모두 ${n(tot)}건 중 최근 ${all.length}건` : `모두 ${n(tot)}건, 최근 것부터`;
+    all.forEach(x => {
+      const li = el("li");
+      li.append(el("span", "st " + (x.state === "open" ? "open" : "closed"), x.state === "open" ? "열림" : "닫힘"));
+      const body = el("div"); const u = safe(x.url);
+      const t = el(u ? "a" : "span", "it", x.title); if (u) { t.href = u; t.target = "_blank"; t.rel = "noopener"; }
+      body.append(t, el("span", "im", `${x.mod.name} · #${x.n}${x.comments ? ` · 댓글 ${x.comments}` : ""}`));
+      li.append(body, el("span", "id", day(x.date) + " 올라옴" + (x.state === "closed" && x.closed ? ` · ${day(x.closed)} 닫음` : "")));
+      $("ilist").append(li);
+    });
+  }
+
+  choose(pick);
+  let rw; addEventListener("resize", () => { clearTimeout(rw); rw = setTimeout(drawChart, 120); });
+}
+
+function choose(id) {
+  pick = id;
+  document.querySelectorAll("#rows tr").forEach(tr => tr.setAttribute("aria-selected", tr.dataset.id === id));
+  document.querySelectorAll("#picks button").forEach(b => b.setAttribute("aria-pressed", b.dataset.id === id));
+  const vs = picked();
+  const top = vs.reduce((a, b) => (b.downloads > a.downloads ? b : a), vs[0]);
+  $("vsum").replaceChildren(`${day(vs[0].date)}부터 `, el("b", "", `${vs.length}개 판`), "을 올렸고, 가장 많이 받은 판은 ",
+    el("b", "", top.tag), " (", el("b", "num", n(top.downloads) + "번"), ")입니다.");
+  drawChart();
+}
+function picked() {
+  return [...D.mods[pick].versions].sort((a, b) => new Date(a.date) - new Date(b.date));
+}
+
+// 판마다 막대그래프 (라이브러리 없이 SVG로)
+function drawChart() {
+  const box = $("chart"); box.replaceChildren();
+  const vs = picked(); if (!vs.length) return;
+  const W = box.clientWidth || 600, H = 280, m = { t: 22, r: 4, b: 30, l: 44 };
+  const iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const raw = Math.max(...vs.map(v => v.downloads), 1);
+  const stepY = niceStep(raw / 4), top = Math.ceil(raw / stepY) * stepY;
+  const y = v => m.t + ih - ih * v / top;
+  const step = iw / vs.length, bw = Math.max(2, step * 0.72);
+  const NS = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(NS, "svg");
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("height", H);
+  svg.setAttribute("role", "img"); svg.setAttribute("aria-label", `판마다 받은 횟수, ${vs.length}개 판`);
+  const mk = (tag, a, text) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); if (text != null) e.textContent = text; svg.append(e); return e; };
+  for (let v = 0; v <= top; v += stepY) {
+    mk("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: v ? "#2C2C2C" : "#3A3A3A", "stroke-dasharray": v ? "2 4" : "" });
+    mk("text", { x: m.l - 8, y: y(v) + 4, "text-anchor": "end", class: "num" }, n(v));
+  }
+  const every = Math.max(1, Math.ceil(48 / step));
+  const bars = vs.map((v, i) => {
+    const x = m.l + step * i + (step - bw) / 2;
+    const r = mk("rect", { x, y: y(v.downloads), width: bw, height: Math.max(0, y(0) - y(v.downloads)), rx: Math.min(3, bw / 4),
+      fill: i === vs.length - 1 ? "#73B3FF" : "#4A4A47" });
+    if (i % every === 0 || i === vs.length - 1) mk("text", { x: x + bw / 2, y: H - 8, "text-anchor": "middle" }, short(v.tag));
+    if (bw >= 26) mk("text", { x: x + bw / 2, y: y(v.downloads) - 6, "text-anchor": "middle", class: "v num" }, n(v.downloads));
+    return r;
+  });
+  const tip = el("div", "tip"); tip.hidden = true;
+  vs.forEach((v, i) => {
+    const hit = mk("rect", { x: m.l + step * i, y: m.t, width: step, height: ih, fill: "transparent" });
+    hit.addEventListener("pointerenter", show); hit.addEventListener("pointermove", show);
+    hit.addEventListener("pointerleave", () => { tip.hidden = true; bars.forEach(b => b.style.opacity = 1); });
+    function show() {
+      tip.replaceChildren(el("b", "num", n(v.downloads) + "번"), el("span", "", `${v.tag} · ${day(v.date)}`));
+      tip.hidden = false;
+      tip.style.left = Math.min(Math.max(m.l + step * i + step / 2, 80), W - 80) + "px";
+      tip.style.top = y(v.downloads) + "px";
+      bars.forEach((b, k) => b.style.opacity = k === i ? 1 : .5);
+    }
+  });
+  box.append(svg, tip);
+}
+function niceStep(x) {
+  const p = Math.pow(10, Math.floor(Math.log10(Math.max(x, 1))));
+  const f = x / p;
+  return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * p;
+}
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-06T01:29:43.092Z",
-  "total": 5080,
+  "updated": "2026-12-06T01:39:30.161Z",
+  "total": 5085,
   "mods": {
     "playtime": {
       "tag": "v0.43.5-beta",
@@ -12,7 +12,164 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 0.43.4와 같아요"
       ],
-      "downloads": 1302
+      "downloads": 1302,
+      "versions": [
+        {
+          "tag": "v0.43.5-beta",
+          "date": "2026-12-05T14:03:52Z",
+          "downloads": 109
+        },
+        {
+          "tag": "v0.43.4-beta",
+          "date": "2026-12-05T13:01:47Z",
+          "downloads": 32
+        },
+        {
+          "tag": "v0.43.3-beta",
+          "date": "2026-12-05T12:01:15Z",
+          "downloads": 28
+        },
+        {
+          "tag": "v0.43.2-beta",
+          "date": "2026-12-05T10:52:22Z",
+          "downloads": 32
+        },
+        {
+          "tag": "v0.43.0-beta",
+          "date": "2026-12-05T08:11:51Z",
+          "downloads": 55
+        },
+        {
+          "tag": "v0.42.1-beta",
+          "date": "2026-12-05T06:51:02Z",
+          "downloads": 24
+        },
+        {
+          "tag": "v0.42.0-beta",
+          "date": "2026-12-05T01:48:51Z",
+          "downloads": 74
+        },
+        {
+          "tag": "v0.41.2-beta",
+          "date": "2026-12-04T03:18:20Z",
+          "downloads": 150
+        },
+        {
+          "tag": "v0.41.1-beta",
+          "date": "2026-12-04T02:08:57Z",
+          "downloads": 13
+        },
+        {
+          "tag": "v0.41.0-beta",
+          "date": "2026-12-04T01:21:39Z",
+          "downloads": 11
+        },
+        {
+          "tag": "v0.40.0-beta",
+          "date": "2026-12-04T00:38:42Z",
+          "downloads": 7
+        },
+        {
+          "tag": "v0.39.1-beta",
+          "date": "2026-12-03T15:08:34Z",
+          "downloads": 52
+        },
+        {
+          "tag": "v0.39.0-beta",
+          "date": "2026-12-03T09:02:55Z",
+          "downloads": 100
+        },
+        {
+          "tag": "v0.38.0-beta",
+          "date": "2026-12-03T03:00:48Z",
+          "downloads": 59
+        },
+        {
+          "tag": "v0.37.0-beta",
+          "date": "2026-12-02T13:53:18Z",
+          "downloads": 88
+        },
+        {
+          "tag": "v0.36.4-beta",
+          "date": "2026-12-02T04:45:51Z",
+          "downloads": 118
+        },
+        {
+          "tag": "v0.36.3-beta",
+          "date": "2026-12-02T02:34:18Z",
+          "downloads": 21
+        },
+        {
+          "tag": "v0.36.2-beta",
+          "date": "2026-12-02T01:06:10Z",
+          "downloads": 21
+        },
+        {
+          "tag": "v0.36.1-beta",
+          "date": "2026-12-02T00:33:35Z",
+          "downloads": 6
+        },
+        {
+          "tag": "v0.36.0-beta",
+          "date": "2026-12-01T16:14:08Z",
+          "downloads": 47
+        },
+        {
+          "tag": "v0.34.2-beta",
+          "date": "2026-12-01T04:30:56Z",
+          "downloads": 153
+        },
+        {
+          "tag": "v0.34.1-beta",
+          "date": "2026-12-01T03:44:07Z",
+          "downloads": 6
+        },
+        {
+          "tag": "v0.34.0-beta",
+          "date": "2026-11-30T16:03:11Z",
+          "downloads": 45
+        },
+        {
+          "tag": "v0.33.0-beta",
+          "date": "2026-11-30T14:43:02Z",
+          "downloads": 5
+        },
+        {
+          "tag": "v0.31.0-beta",
+          "date": "2026-11-30T11:59:32Z",
+          "downloads": 8
+        },
+        {
+          "tag": "v0.30.2-beta",
+          "date": "2026-11-30T11:00:22Z",
+          "downloads": 13
+        },
+        {
+          "tag": "v0.29.3-beta",
+          "date": "2026-11-30T09:32:58Z",
+          "downloads": 10
+        },
+        {
+          "tag": "v0.29.2-beta",
+          "date": "2026-11-30T09:27:55Z",
+          "downloads": 3
+        },
+        {
+          "tag": "v0.28.4-beta",
+          "date": "2026-11-30T07:35:48Z",
+          "downloads": 10
+        },
+        {
+          "tag": "v0.28.0-beta",
+          "date": "2026-11-30T06:51:51Z",
+          "downloads": 2
+        }
+      ],
+      "issues": {
+        "open": 0,
+        "closed": 0,
+        "recent": []
+      }
     },
     "chore": {
       "tag": "v0.6.9-beta",
@@ -24,7 +181,69 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 0.6.8과 같아요"
       ],
-      "downloads": 3266
+      "downloads": 3270,
+      "versions": [
+        {
+          "tag": "v0.6.9-beta",
+          "date": "2026-12-05T14:03:47Z",
+          "downloads": 343
+        },
+        {
+          "tag": "v0.6.8-beta",
+          "date": "2026-12-05T08:08:00Z",
+          "downloads": 334
+        },
+        {
+          "tag": "v0.6.7-beta",
+          "date": "2026-12-05T03:21:58Z",
+          "downloads": 245
+        },
+        {
+          "tag": "v0.6.6-beta",
+          "date": "2026-12-04T02:28:10Z",
+          "downloads": 596
+        },
+        {
+          "tag": "v0.6.5-beta",
+          "date": "2026-12-03T15:08:30Z",
+          "downloads": 223
+        },
+        {
+          "tag": "v0.6.4-beta",
+          "date": "2026-12-02T15:31:11Z",
+          "downloads": 587
+        },
+        {
+          "tag": "v0.6.3-beta",
+          "date": "2026-12-02T01:39:43Z",
+          "downloads": 505
+        },
+        {
+          "tag": "v0.6.2-beta",
+          "date": "2026-12-01T14:46:00Z",
+          "downloads": 232
+        },
+        {
+          "tag": "v0.6.1-beta",
+          "date": "2026-12-01T09:38:36Z",
+          "downloads": 26
+        },
+        {
+          "tag": "v0.5.9-beta",
+          "date": "2026-12-01T09:11:48Z",
+          "downloads": 26
+        },
+        {
+          "tag": "v0.5.8-beta",
+          "date": "2026-12-01T08:21:46Z",
+          "downloads": 153
+        }
+      ],
+      "issues": {
+        "open": 0,
+        "closed": 0,
+        "recent": []
+      }
     },
     "transfer": {
       "tag": "v1.0.12",
@@ -36,7 +255,69 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 1.0.11과 같아요"
       ],
-      "downloads": 77
+      "downloads": 77,
+      "versions": [
+        {
+          "tag": "v1.0.12",
+          "date": "2026-12-05T14:03:56Z",
+          "downloads": 17
+        },
+        {
+          "tag": "v1.0.11",
+          "date": "2026-12-05T12:45:59Z",
+          "downloads": 9
+        },
+        {
+          "tag": "v1.0.10",
+          "date": "2026-12-05T05:53:22Z",
+          "downloads": 8
+        },
+        {
+          "tag": "v1.0.9",
+          "date": "2026-12-05T02:21:18Z",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.0.8",
+          "date": "2026-12-04T00:06:51Z",
+          "downloads": 4
+        },
+        {
+          "tag": "v1.0.7",
+          "date": "2026-12-03T15:08:38Z",
+          "downloads": 4
+        },
+        {
+          "tag": "v1.0.6",
+          "date": "2026-12-03T07:21:56Z",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.0.5",
+          "date": "2026-11-29T15:47:55Z",
+          "downloads": 9
+        },
+        {
+          "tag": "v1.0.4",
+          "date": "2026-11-29T13:12:34Z",
+          "downloads": 3
+        },
+        {
+          "tag": "v1.0.3",
+          "date": "2026-11-29T01:05:15Z",
+          "downloads": 17
+        },
+        {
+          "tag": "v1.0.1",
+          "date": "2026-11-28T23:18:25Z",
+          "downloads": 2
+        }
+      ],
+      "issues": {
+        "open": 0,
+        "closed": 0,
+        "recent": []
+      }
     },
     "hotline": {
       "tag": "v0.2.2-beta",
@@ -49,7 +330,29 @@ window.MOD_DATA = {
         "옮긴 돈을 급료로 쓰면 어김 1번으로 세요",
         "재정 화면에서 예산을 되돌려도 어김으로 세지 않고 다시 옮겨요"
       ],
-      "downloads": 54
+      "downloads": 54,
+      "versions": [
+        {
+          "tag": "v0.2.2-beta",
+          "date": "2026-12-05T09:41:11Z",
+          "downloads": 47
+        },
+        {
+          "tag": "v0.2.1-beta",
+          "date": "2026-12-05T04:32:26Z",
+          "downloads": 4
+        },
+        {
+          "tag": "v0.2.0-beta",
+          "date": "2026-12-05T04:09:58Z",
+          "downloads": 3
+        }
+      ],
+      "issues": {
+        "open": 0,
+        "closed": 0,
+        "recent": []
+      }
     },
     "recap": {
       "tag": "v0.6.19",
@@ -62,7 +365,54 @@ window.MOD_DATA = {
         "설치가 빨라졌습니다: 이제 ZIP에 든 완성된 모드 파일을 복사만 합니다.",
         "결산 창 새 디자인: 게임 안 결산 창을 FM 화면처럼 새로 다듬었습니다."
       ],
-      "downloads": 367
+      "downloads": 368,
+      "versions": [
+        {
+          "tag": "v0.6.19",
+          "date": "2026-12-05T13:34:20Z",
+          "downloads": 61
+        },
+        {
+          "tag": "v0.6.18",
+          "date": "2026-12-01T23:51:21Z",
+          "downloads": 147
+        },
+        {
+          "tag": "v0.6.15",
+          "date": "2026-11-30T02:14:21Z",
+          "downloads": 133
+        },
+        {
+          "tag": "v0.6.9",
+          "date": "2026-11-29T23:31:00Z",
+          "downloads": 15
+        },
+        {
+          "tag": "v0.6.8",
+          "date": "2026-11-29T00:44:37Z",
+          "downloads": 2
+        },
+        {
+          "tag": "v0.6.4",
+          "date": "2026-11-28T23:50:53Z",
+          "downloads": 3
+        },
+        {
+          "tag": "v0.6.3",
+          "date": "2026-11-28T23:34:41Z",
+          "downloads": 4
+        },
+        {
+          "tag": "v0.6.2",
+          "date": "2026-11-28T23:29:45Z",
+          "downloads": 3
+        }
+      ],
+      "issues": {
+        "open": 0,
+        "closed": 0,
+        "recent": []
+      }
     },
     "advice": {
       "tag": "v0.1.0-beta",
@@ -75,7 +425,19 @@ window.MOD_DATA = {
         "받은 편지함 목록(메시지 화면, 홈의 메시지 칸)에서 스탭 조언 줄을 안 보이게 해요",
         "새 판이 나오면 게임을 켤 때 저절로 받아요(맥 포함)"
       ],
-      "downloads": 14
+      "downloads": 14,
+      "versions": [
+        {
+          "tag": "v0.1.0-beta",
+          "date": "2026-12-05T15:34:03Z",
+          "downloads": 14
+        }
+      ],
+      "issues": {
+        "open": 0,
+        "closed": 0,
+        "recent": []
+      }
     }
   }
 };

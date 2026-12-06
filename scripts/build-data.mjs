@@ -1,4 +1,4 @@
-// 모드 여섯 개의 최신 릴리스 정보를 data.json 하나로 모은다.
+// 모드 여섯 개의 최신 릴리스 정보, 판마다 받은 횟수, 버그 제보(이슈)를 data.json 하나로 모은다.
 // 홈페이지는 이 파일만 읽는다(방문자마다 GitHub에 묻지 않아서 호출 한도에 안 걸림).
 // 쓰는 법: node build-data.mjs <출력 경로>   (GITHUB_TOKEN이 있으면 씀)
 import { writeFileSync } from "node:fs";
@@ -50,12 +50,22 @@ for (const m of MODS) {
   if (!latest) throw new Error(`${m.repo}: 릴리스 없음`);
   const a = (latest.assets || []).find(x => m.asset.test(x.name));
   if (!a) throw new Error(`${m.repo}: 설치 ZIP 없음 (${latest.tag_name})`);
-  const downloads = rels.reduce((s, r) => s + (r.assets || []).filter(x => /\.zip$/i.test(x.name)).reduce((t, x) => t + x.download_count, 0), 0);
+  const zipCount = r => (r.assets || []).filter(x => /\.zip$/i.test(x.name)).reduce((t, x) => t + x.download_count, 0);
+  const downloads = rels.reduce((s, r) => s + zipCount(r), 0);
   total += downloads;
+  // 판마다 받은 횟수 (현황 페이지 stats.html이 씀)
+  const versions = rels.map(r => ({ tag: r.tag_name, date: r.published_at, downloads: zipCount(r) }));
+  // 버그 제보 = 그 저장소의 이슈(풀 리퀘스트는 뺌). 최근 것 100개까지
+  const iss = (await gh(`/repos/${OWNER}/${m.repo}/issues?state=all&per_page=100&sort=created&direction=desc`)).filter(x => !x.pull_request);
+  const issues = {
+    open: iss.filter(x => x.state === "open").length,
+    closed: iss.filter(x => x.state === "closed").length,
+    recent: iss.slice(0, 10).map(x => ({ n: x.number, title: x.title, state: x.state, date: x.created_at, closed: x.closed_at, comments: x.comments, url: x.html_url }))
+  };
   mods[m.id] = {
     tag: latest.tag_name, date: latest.published_at,
     url: a.browser_download_url, size: a.size, file: a.name,
-    notes: highlights(latest.body), downloads
+    notes: highlights(latest.body), downloads, versions, issues
   };
 }
 
@@ -64,4 +74,4 @@ const out = process.argv[2] || "data.js";
 const json = JSON.stringify({ updated: new Date().toISOString(), total, mods }, null, 2);
 writeFileSync(out, (out.endsWith(".js") ? `window.MOD_DATA = ${json};` : json) + "\n");
 console.log(`OK ${out}: 모드 ${Object.keys(mods).length}개, 모두 ${total}번 받음`);
-for (const [id, d] of Object.entries(mods)) console.log(`  ${id} ${d.tag} ${d.file} ${d.size}B 받음 ${d.downloads} 바뀐 점 ${d.notes.length}줄`);
+for (const [id, d] of Object.entries(mods)) console.log(`  ${id} ${d.tag} ${d.file} ${d.size}B 받음 ${d.downloads} 제보 ${d.issues.open}/${d.issues.open + d.issues.closed} 바뀐 점 ${d.notes.length}줄`);

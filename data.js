@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-06T15:06:07.622Z",
-  "total": 6134,
+  "updated": "2026-12-06T15:36:58.571Z",
+  "total": 6213,
   "mods": {
     "playtime": {
       "tag": "v0.44.3-beta",
@@ -13,17 +13,17 @@ window.MOD_DATA = {
         "토토 소문을 설정 창(단톡방)에서 끄고 켤 수 있어요",
         "맥에서도 쓸 수 있어요(시험 지원, AI 대화는 아직 윈도우만)"
       ],
-      "downloads": 1502,
+      "downloads": 1521,
       "versions": [
         {
           "tag": "v0.44.3-beta",
           "date": "2026-12-06T15:03:22Z",
-          "downloads": 0
+          "downloads": 16
         },
         {
           "tag": "v0.44.2-beta",
           "date": "2026-12-06T13:00:39Z",
-          "downloads": 60
+          "downloads": 63
         },
         {
           "tag": "v0.43.5-beta",
@@ -193,17 +193,17 @@ window.MOD_DATA = {
         "설명 줄은 할 일이 있을 때만 붙어요(골라 주세요, 직접 바꿈, 실패, 휴가·잠김)",
         "나머지 설명과 지금 훈련은 선수 이름에 마우스를 올리면 떠요"
       ],
-      "downloads": 3780,
+      "downloads": 3815,
       "versions": [
         {
           "tag": "v0.6.11-beta",
           "date": "2026-12-06T15:03:38Z",
-          "downloads": 0
+          "downloads": 29
         },
         {
           "tag": "v0.6.10-beta",
           "date": "2026-12-06T14:17:46Z",
-          "downloads": 58
+          "downloads": 64
         },
         {
           "tag": "v0.6.9-beta",
@@ -278,17 +278,17 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 135,
+      "downloads": 138,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 0
+          "downloads": 2
         },
         {
           "tag": "v1.0.13",
           "date": "2026-12-06T14:21:07Z",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "tag": "v1.0.12",
@@ -361,12 +361,12 @@ window.MOD_DATA = {
       "notes": [
         "휴대폰 관리 화면에서 토토 소문을 끄고 켤 수 있어요(게임 규칙 맨 아래)"
       ],
-      "downloads": 153,
+      "downloads": 159,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-06T14:40:52Z",
-          "downloads": 5
+          "downloads": 11
         },
         {
           "tag": "v0.3.1-beta",
@@ -409,17 +409,17 @@ window.MOD_DATA = {
       "notes": [
         "모드 켜고 끄기: 결산 창의 설정 메뉴에 \"시즌 결산: 켜짐 · 누르면 꺼요\" 줄이 생겼습니다."
       ],
-      "downloads": 491,
+      "downloads": 501,
       "versions": [
         {
           "tag": "v0.6.20",
           "date": "2026-12-06T14:21:12Z",
-          "downloads": 16
+          "downloads": 25
         },
         {
           "tag": "v0.6.19",
           "date": "2026-12-05T13:34:20Z",
-          "downloads": 168
+          "downloads": 169
         },
         {
           "tag": "v0.6.18",
@@ -474,12 +474,12 @@ window.MOD_DATA = {
         "받은 편지함 목록(메시지 화면, 홈의 메시지 칸)에서 스탭 조언 줄을 안 보이게 해요",
         "새 판이 나오면 게임을 켤 때 저절로 받아요(맥 포함)"
       ],
-      "downloads": 63,
+      "downloads": 64,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-05T15:34:03Z",
-          "downloads": 63
+          "downloads": 64
         }
       ],
       "issues": {
@@ -489,22 +489,26 @@ window.MOD_DATA = {
       }
     },
     "loan": {
-      "tag": "v0.1.0-beta",
-      "date": "2026-12-06T13:16:18Z",
-      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.1.0-beta/MOTTA-FM27-LoanFit-v0.1.0-beta.zip",
-      "size": 1346890,
-      "file": "MOTTA-FM27-LoanFit-v0.1.0-beta.zip",
+      "tag": "v0.1.1-beta",
+      "date": "2026-12-06T15:36:36Z",
+      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.1.1-beta/MOTTA-FM27-LoanFit-v0.1.1-beta.zip",
+      "size": 1348716,
+      "file": "MOTTA-FM27-LoanFit-v0.1.1-beta.zip",
       "notes": [
-        "처음 판: 다른 팀 화면에서 Ctrl+Shift+L을 누르면 우리 선수를 그 팀에 임대 보낼 때 주전으로 뛸지 보여 줘요",
-        "이적 활동 화면에서 우리 선수에게 온 제의를 연 채로 눌러도 그 팀으로 바로 봐요(임대 제의 먼저)",
-        "임대 제의에서 열면 그 선수만 크게 보이고 임대 조건도 함께 나와요(다른 선수 목록은 펼치고 접을 수 있어요)"
+        "임대 간 선수 화면과 안내 창에서도 '설정'을 열 수 있어요(전에는 다른 팀 화면에서만 열렸어요)",
+        "임대 제의의 옵션 속 내용을 하나씩 보여 줘요(전에는 '옵션 3개'처럼 개수만 나왔어요)"
       ],
-      "downloads": 10,
+      "downloads": 15,
       "versions": [
+        {
+          "tag": "v0.1.1-beta",
+          "date": "2026-12-06T15:36:36Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-06T13:16:18Z",
-          "downloads": 10
+          "downloads": 15
         }
       ],
       "issues": {

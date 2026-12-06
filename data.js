@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-06T13:01:06.530Z",
-  "total": 5890,
+  "updated": "2026-12-06T13:16:47.237Z",
+  "total": 5907,
   "mods": {
     "playtime": {
       "tag": "v0.44.2-beta",
@@ -13,17 +13,17 @@ window.MOD_DATA = {
         "버튼으로 답하거나, AI를 켰다면 직접 글을 써서 대화를 이어 갈 수 있어요",
         "단톡방에서 일정, 원정, 무실점, 판정, 이적 마감일, 훈련장 같은 축구 이야기가 더 다양해졌어요"
       ],
-      "downloads": 1438,
+      "downloads": 1449,
       "versions": [
         {
           "tag": "v0.44.2-beta",
           "date": "2026-12-06T13:00:39Z",
-          "downloads": 0
+          "downloads": 8
         },
         {
           "tag": "v0.43.5-beta",
           "date": "2026-12-05T14:03:52Z",
-          "downloads": 243
+          "downloads": 246
         },
         {
           "tag": "v0.43.4-beta",
@@ -187,12 +187,12 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 0.6.8과 같아요"
       ],
-      "downloads": 3680,
+      "downloads": 3683,
       "versions": [
         {
           "tag": "v0.6.9-beta",
           "date": "2026-12-05T14:03:47Z",
-          "downloads": 737
+          "downloads": 740
         },
         {
           "tag": "v0.6.8-beta",
@@ -336,12 +336,12 @@ window.MOD_DATA = {
         "어려움·매우 어려움이 더 어려워졌어요: 요구를 2·3번 지켜야 어김 1번이 지워져요",
         "구단주가 외국인이면 구단주 나라 선수를 데려오라는 시즌 조건이 생겨요"
       ],
-      "downloads": 129,
+      "downloads": 130,
       "versions": [
         {
           "tag": "v0.3.0-beta",
           "date": "2026-12-06T05:17:02Z",
-          "downloads": 65
+          "downloads": 66
         },
         {
           "tag": "v0.2.2-beta",
@@ -376,12 +376,12 @@ window.MOD_DATA = {
         "설치가 빨라졌습니다: 이제 ZIP에 든 완성된 모드 파일을 복사만 합니다.",
         "결산 창 새 디자인: 게임 안 결산 창을 FM 화면처럼 새로 다듬었습니다."
       ],
-      "downloads": 463,
+      "downloads": 464,
       "versions": [
         {
           "tag": "v0.6.19",
           "date": "2026-12-05T13:34:20Z",
-          "downloads": 156
+          "downloads": 157
         },
         {
           "tag": "v0.6.18",
@@ -436,12 +436,12 @@ window.MOD_DATA = {
         "받은 편지함 목록(메시지 화면, 홈의 메시지 칸)에서 스탭 조언 줄을 안 보이게 해요",
         "새 판이 나오면 게임을 켤 때 저절로 받아요(맥 포함)"
       ],
-      "downloads": 56,
+      "downloads": 57,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-05T15:34:03Z",
-          "downloads": 56
+          "downloads": 57
         }
       ],
       "issues": {

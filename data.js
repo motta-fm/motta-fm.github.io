@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-06T13:47:35.843Z",
-  "total": 5955,
+  "updated": "2026-12-06T14:18:12.060Z",
+  "total": 6015,
   "mods": {
     "playtime": {
       "tag": "v0.44.2-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "버튼으로 답하거나, AI를 켰다면 직접 글을 써서 대화를 이어 갈 수 있어요",
         "단톡방에서 일정, 원정, 무실점, 판정, 이적 마감일, 훈련장 같은 축구 이야기가 더 다양해졌어요"
       ],
-      "downloads": 1464,
+      "downloads": 1483,
       "versions": [
         {
           "tag": "v0.44.2-beta",
           "date": "2026-12-06T13:00:39Z",
-          "downloads": 22
+          "downloads": 41
         },
         {
           "tag": "v0.43.5-beta",
@@ -178,21 +178,27 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.6.9-beta",
-      "date": "2026-12-05T14:03:47Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.6.9-beta/MOTTA-FM27-ChoreButler-v0.6.9-beta.zip",
-      "size": 1432807,
-      "file": "MOTTA-FM27-ChoreButler-v0.6.9-beta.zip",
+      "tag": "v0.6.10-beta",
+      "date": "2026-12-06T14:17:46Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.6.10-beta/MOTTA-FM27-ChoreButler-v0.6.10-beta.zip",
+      "size": 1433655,
+      "file": "MOTTA-FM27-ChoreButler-v0.6.10-beta.zip",
       "notes": [
-        "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
-        "모드 기능은 0.6.8과 같아요"
+        "모드 전체를 끄고 켜는 스위치가 생겼어요(창의 설정 탭 맨 위)",
+        "끄면 날마다 하는 점검, 새 선수 알림, 스카우트 자동 폐기가 멈추고 화면 버튼도 숨겨져요",
+        "꺼져 있을 때는 창 단축키로 설정 탭을 열어 다시 켜요"
       ],
-      "downloads": 3701,
+      "downloads": 3718,
       "versions": [
+        {
+          "tag": "v0.6.10-beta",
+          "date": "2026-12-06T14:17:46Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.6.9-beta",
           "date": "2026-12-05T14:03:47Z",
-          "downloads": 758
+          "downloads": 774
         },
         {
           "tag": "v0.6.8-beta",
@@ -242,7 +248,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 168
+          "downloads": 169
         }
       ],
       "issues": {
@@ -261,12 +267,12 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 1.0.11과 같아요"
       ],
-      "downloads": 126,
+      "downloads": 129,
       "versions": [
         {
           "tag": "v1.0.12",
           "date": "2026-12-05T14:03:56Z",
-          "downloads": 66
+          "downloads": 69
         },
         {
           "tag": "v1.0.11",
@@ -336,17 +342,17 @@ window.MOD_DATA = {
         "끄면 게임 읽기, 새 요구·알림, 불이익이 멈추고 화면 아이콘도 숨겨져요",
         "꺼져 있을 때는 단축키 Ctrl+Shift+; 로 관리 화면을 열어 다시 켜요"
       ],
-      "downloads": 132,
+      "downloads": 142,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-06T13:46:13Z",
-          "downloads": 0
+          "downloads": 9
         },
         {
           "tag": "v0.3.0-beta",
           "date": "2026-12-06T05:17:02Z",
-          "downloads": 68
+          "downloads": 69
         },
         {
           "tag": "v0.2.2-beta",
@@ -381,12 +387,12 @@ window.MOD_DATA = {
         "설치가 빨라졌습니다: 이제 ZIP에 든 완성된 모드 파일을 복사만 합니다.",
         "결산 창 새 디자인: 게임 안 결산 창을 FM 화면처럼 새로 다듬었습니다."
       ],
-      "downloads": 470,
+      "downloads": 473,
       "versions": [
         {
           "tag": "v0.6.19",
           "date": "2026-12-05T13:34:20Z",
-          "downloads": 163
+          "downloads": 166
         },
         {
           "tag": "v0.6.18",
@@ -441,12 +447,12 @@ window.MOD_DATA = {
         "받은 편지함 목록(메시지 화면, 홈의 메시지 칸)에서 스탭 조언 줄을 안 보이게 해요",
         "새 판이 나오면 게임을 켤 때 저절로 받아요(맥 포함)"
       ],
-      "downloads": 59,
+      "downloads": 62,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-05T15:34:03Z",
-          "downloads": 59
+          "downloads": 62
         }
       ],
       "issues": {
@@ -466,12 +472,12 @@ window.MOD_DATA = {
         "이적 활동 화면에서 우리 선수에게 온 제의를 연 채로 눌러도 그 팀으로 바로 봐요(임대 제의 먼저)",
         "임대 제의에서 열면 그 선수만 크게 보이고 임대 조건도 함께 나와요(다른 선수 목록은 펼치고 접을 수 있어요)"
       ],
-      "downloads": 3,
+      "downloads": 8,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-06T13:16:18Z",
-          "downloads": 3
+          "downloads": 8
         }
       ],
       "issues": {

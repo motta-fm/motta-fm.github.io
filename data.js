@@ -1,5 +1,5 @@
 window.MOD_DATA = {
-  "updated": "2026-12-06T15:03:56.891Z",
+  "updated": "2026-12-06T15:06:07.622Z",
   "total": 6134,
   "mods": {
     "playtime": {
@@ -268,18 +268,23 @@ window.MOD_DATA = {
       }
     },
     "transfer": {
-      "tag": "v1.0.13",
-      "date": "2026-12-06T14:21:07Z",
-      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.0.13/MOTTA-FM27TransferAlert-1.0.13.zip",
-      "size": 1547117,
-      "file": "MOTTA-FM27TransferAlert-1.0.13.zip",
+      "tag": "v1.0.14",
+      "date": "2026-12-06T15:05:41Z",
+      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.0.14/MOTTA-FM27TransferAlert-1.0.14.zip",
+      "size": 1548012,
+      "file": "MOTTA-FM27TransferAlert-1.0.14.zip",
       "notes": [
-        "모드 전체를 끄고 켜는 스위치가 생겼어요(창의 설정 탭 맨 위)",
-        "끄면 게임 읽기, 새 알림, 알림 카드가 멈추고 화면의 작은 버튼도 숨겨져요",
-        "꺼져 있을 때는 창 열기 키로 설정 탭을 열어 다시 켜요"
+        "목록이 날짜별로 묶여요(최신순일 때). 날짜는 묶음 머리말로 올라가요",
+        "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
+        "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
       "downloads": 135,
       "versions": [
+        {
+          "tag": "v1.0.14",
+          "date": "2026-12-06T15:05:41Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.0.13",
           "date": "2026-12-06T14:21:07Z",

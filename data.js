@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-06T01:39:30.161Z",
-  "total": 5085,
+  "updated": "2026-12-06T01:41:38.616Z",
+  "total": 5103,
   "mods": {
     "playtime": {
       "tag": "v0.43.5-beta",
@@ -12,12 +12,12 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 0.43.4와 같아요"
       ],
-      "downloads": 1302,
+      "downloads": 1306,
       "versions": [
         {
           "tag": "v0.43.5-beta",
           "date": "2026-12-05T14:03:52Z",
-          "downloads": 109
+          "downloads": 113
         },
         {
           "tag": "v0.43.4-beta",
@@ -181,12 +181,12 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 0.6.8과 같아요"
       ],
-      "downloads": 3270,
+      "downloads": 3277,
       "versions": [
         {
           "tag": "v0.6.9-beta",
           "date": "2026-12-05T14:03:47Z",
-          "downloads": 343
+          "downloads": 350
         },
         {
           "tag": "v0.6.8-beta",
@@ -365,12 +365,12 @@ window.MOD_DATA = {
         "설치가 빨라졌습니다: 이제 ZIP에 든 완성된 모드 파일을 복사만 합니다.",
         "결산 창 새 디자인: 게임 안 결산 창을 FM 화면처럼 새로 다듬었습니다."
       ],
-      "downloads": 368,
+      "downloads": 374,
       "versions": [
         {
           "tag": "v0.6.19",
           "date": "2026-12-05T13:34:20Z",
-          "downloads": 61
+          "downloads": 67
         },
         {
           "tag": "v0.6.18",
@@ -425,12 +425,12 @@ window.MOD_DATA = {
         "받은 편지함 목록(메시지 화면, 홈의 메시지 칸)에서 스탭 조언 줄을 안 보이게 해요",
         "새 판이 나오면 게임을 켤 때 저절로 받아요(맥 포함)"
       ],
-      "downloads": 14,
+      "downloads": 15,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-05T15:34:03Z",
-          "downloads": 14
+          "downloads": 15
         }
       ],
       "issues": {

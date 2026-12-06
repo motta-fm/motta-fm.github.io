@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-06T05:17:45.948Z",
-  "total": 5294,
+  "updated": "2026-12-06T07:29:50.477Z",
+  "total": 5407,
   "mods": {
     "playtime": {
       "tag": "v0.43.5-beta",
@@ -12,12 +12,12 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 0.43.4와 같아요"
       ],
-      "downloads": 1337,
+      "downloads": 1352,
       "versions": [
         {
           "tag": "v0.43.5-beta",
           "date": "2026-12-05T14:03:52Z",
-          "downloads": 142
+          "downloads": 157
         },
         {
           "tag": "v0.43.4-beta",
@@ -181,12 +181,12 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 0.6.8과 같아요"
       ],
-      "downloads": 3397,
+      "downloads": 3469,
       "versions": [
         {
           "tag": "v0.6.9-beta",
           "date": "2026-12-05T14:03:47Z",
-          "downloads": 467
+          "downloads": 536
         },
         {
           "tag": "v0.6.8-beta",
@@ -236,7 +236,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 156
+          "downloads": 159
         }
       ],
       "issues": {
@@ -255,12 +255,12 @@ window.MOD_DATA = {
         "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
         "모드 기능은 1.0.11과 같아요"
       ],
-      "downloads": 82,
+      "downloads": 86,
       "versions": [
         {
           "tag": "v1.0.12",
           "date": "2026-12-05T14:03:56Z",
-          "downloads": 22
+          "downloads": 26
         },
         {
           "tag": "v1.0.11",
@@ -330,12 +330,12 @@ window.MOD_DATA = {
         "어려움·매우 어려움이 더 어려워졌어요: 요구를 2·3번 지켜야 어김 1번이 지워져요",
         "구단주가 외국인이면 구단주 나라 선수를 데려오라는 시즌 조건이 생겨요"
       ],
-      "downloads": 64,
+      "downloads": 77,
       "versions": [
         {
           "tag": "v0.3.0-beta",
           "date": "2026-12-06T05:17:02Z",
-          "downloads": 0
+          "downloads": 13
         },
         {
           "tag": "v0.2.2-beta",
@@ -370,12 +370,12 @@ window.MOD_DATA = {
         "설치가 빨라졌습니다: 이제 ZIP에 든 완성된 모드 파일을 복사만 합니다.",
         "결산 창 새 디자인: 게임 안 결산 창을 FM 화면처럼 새로 다듬었습니다."
       ],
-      "downloads": 394,
+      "downloads": 401,
       "versions": [
         {
           "tag": "v0.6.19",
           "date": "2026-12-05T13:34:20Z",
-          "downloads": 87
+          "downloads": 94
         },
         {
           "tag": "v0.6.18",
@@ -430,12 +430,12 @@ window.MOD_DATA = {
         "받은 편지함 목록(메시지 화면, 홈의 메시지 칸)에서 스탭 조언 줄을 안 보이게 해요",
         "새 판이 나오면 게임을 켤 때 저절로 받아요(맥 포함)"
       ],
-      "downloads": 20,
+      "downloads": 22,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-05T15:34:03Z",
-          "downloads": 20
+          "downloads": 22
         }
       ],
       "issues": {

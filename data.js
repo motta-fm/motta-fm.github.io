@@ -1,24 +1,29 @@
 window.MOD_DATA = {
-  "updated": "2026-12-06T14:41:17.418Z",
-  "total": 6087,
+  "updated": "2026-12-06T15:03:56.891Z",
+  "total": 6134,
   "mods": {
     "playtime": {
-      "tag": "v0.44.2-beta",
-      "date": "2026-12-06T13:00:39Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.44.2-beta/MOTTA-FM27-PlaytimeChat-v0.44.2-beta.zip",
-      "size": 2132960,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.44.2-beta.zip",
+      "tag": "v0.44.3-beta",
+      "date": "2026-12-06T15:03:22Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.44.3-beta/MOTTA-FM27-PlaytimeChat-v0.44.3-beta.zip",
+      "size": 2140741,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.44.3-beta.zip",
       "notes": [
-        "선수가 가끔 감독님께 먼저 말을 걸어요(경기 뒤, 경기 전날, 적응, 재활, 훈련, 일상, 명절 인사)",
-        "버튼으로 답하거나, AI를 켰다면 직접 글을 써서 대화를 이어 갈 수 있어요",
-        "단톡방에서 일정, 원정, 무실점, 판정, 이적 마감일, 훈련장 같은 축구 이야기가 더 다양해졌어요"
+        "모드를 꺼 두면 설정 창 아래 칸이 더 흐려져서 꺼진 것이 잘 보여요",
+        "토토 소문을 설정 창(단톡방)에서 끄고 켤 수 있어요",
+        "맥에서도 쓸 수 있어요(시험 지원, AI 대화는 아직 윈도우만)"
       ],
-      "downloads": 1497,
+      "downloads": 1502,
       "versions": [
+        {
+          "tag": "v0.44.3-beta",
+          "date": "2026-12-06T15:03:22Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.44.2-beta",
           "date": "2026-12-06T13:00:39Z",
-          "downloads": 55
+          "downloads": 60
         },
         {
           "tag": "v0.43.5-beta",
@@ -178,22 +183,27 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.6.10-beta",
-      "date": "2026-12-06T14:17:46Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.6.10-beta/MOTTA-FM27-ChoreButler-v0.6.10-beta.zip",
-      "size": 1433655,
-      "file": "MOTTA-FM27-ChoreButler-v0.6.10-beta.zip",
+      "tag": "v0.6.11-beta",
+      "date": "2026-12-06T15:03:38Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.6.11-beta/MOTTA-FM27-ChoreButler-v0.6.11-beta.zip",
+      "size": 1434559,
+      "file": "MOTTA-FM27-ChoreButler-v0.6.11-beta.zip",
       "notes": [
-        "모드 전체를 끄고 켜는 스위치가 생겼어요(창의 설정 탭 맨 위)",
-        "끄면 날마다 하는 점검, 새 선수 알림, 스카우트 자동 폐기가 멈추고 화면 버튼도 숨겨져요",
-        "꺼져 있을 때는 창 단축키로 설정 탭을 열어 다시 켜요"
+        "개인 훈련 표의 줄이 낮아져 한 화면에 더 많은 선수가 보여요",
+        "설명 줄은 할 일이 있을 때만 붙어요(골라 주세요, 직접 바꿈, 실패, 휴가·잠김)",
+        "나머지 설명과 지금 훈련은 선수 이름에 마우스를 올리면 떠요"
       ],
-      "downloads": 3757,
+      "downloads": 3780,
       "versions": [
+        {
+          "tag": "v0.6.11-beta",
+          "date": "2026-12-06T15:03:38Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.6.10-beta",
           "date": "2026-12-06T14:17:46Z",
-          "downloads": 35
+          "downloads": 58
         },
         {
           "tag": "v0.6.9-beta",
@@ -268,12 +278,12 @@ window.MOD_DATA = {
         "끄면 게임 읽기, 새 알림, 알림 카드가 멈추고 화면의 작은 버튼도 숨겨져요",
         "꺼져 있을 때는 창 열기 키로 설정 탭을 열어 다시 켜요"
       ],
-      "downloads": 133,
+      "downloads": 135,
       "versions": [
         {
           "tag": "v1.0.13",
           "date": "2026-12-06T14:21:07Z",
-          "downloads": 3
+          "downloads": 5
         },
         {
           "tag": "v1.0.12",
@@ -346,12 +356,12 @@ window.MOD_DATA = {
       "notes": [
         "휴대폰 관리 화면에서 토토 소문을 끄고 켤 수 있어요(게임 규칙 맨 아래)"
       ],
-      "downloads": 148,
+      "downloads": 153,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-06T14:40:52Z",
-          "downloads": 0
+          "downloads": 5
         },
         {
           "tag": "v0.3.1-beta",
@@ -394,12 +404,12 @@ window.MOD_DATA = {
       "notes": [
         "모드 켜고 끄기: 결산 창의 설정 메뉴에 \"시즌 결산: 켜짐 · 누르면 꺼요\" 줄이 생겼습니다."
       ],
-      "downloads": 480,
+      "downloads": 491,
       "versions": [
         {
           "tag": "v0.6.20",
           "date": "2026-12-06T14:21:12Z",
-          "downloads": 5
+          "downloads": 16
         },
         {
           "tag": "v0.6.19",
@@ -484,12 +494,12 @@ window.MOD_DATA = {
         "이적 활동 화면에서 우리 선수에게 온 제의를 연 채로 눌러도 그 팀으로 바로 봐요(임대 제의 먼저)",
         "임대 제의에서 열면 그 선수만 크게 보이고 임대 조건도 함께 나와요(다른 선수 목록은 펼치고 접을 수 있어요)"
       ],
-      "downloads": 9,
+      "downloads": 10,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-06T13:16:18Z",
-          "downloads": 9
+          "downloads": 10
         }
       ],
       "issues": {

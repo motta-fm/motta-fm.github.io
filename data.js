@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-06T14:21:42.938Z",
-  "total": 6019,
+  "updated": "2026-12-06T14:41:17.418Z",
+  "total": 6087,
   "mods": {
     "playtime": {
       "tag": "v0.44.2-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "버튼으로 답하거나, AI를 켰다면 직접 글을 써서 대화를 이어 갈 수 있어요",
         "단톡방에서 일정, 원정, 무실점, 판정, 이적 마감일, 훈련장 같은 축구 이야기가 더 다양해졌어요"
       ],
-      "downloads": 1483,
+      "downloads": 1497,
       "versions": [
         {
           "tag": "v0.44.2-beta",
           "date": "2026-12-06T13:00:39Z",
-          "downloads": 41
+          "downloads": 55
         },
         {
           "tag": "v0.43.5-beta",
@@ -188,12 +188,12 @@ window.MOD_DATA = {
         "끄면 날마다 하는 점검, 새 선수 알림, 스카우트 자동 폐기가 멈추고 화면 버튼도 숨겨져요",
         "꺼져 있을 때는 창 단축키로 설정 탭을 열어 다시 켜요"
       ],
-      "downloads": 3722,
+      "downloads": 3757,
       "versions": [
         {
           "tag": "v0.6.10-beta",
           "date": "2026-12-06T14:17:46Z",
-          "downloads": 0
+          "downloads": 35
         },
         {
           "tag": "v0.6.9-beta",
@@ -268,17 +268,17 @@ window.MOD_DATA = {
         "끄면 게임 읽기, 새 알림, 알림 카드가 멈추고 화면의 작은 버튼도 숨겨져요",
         "꺼져 있을 때는 창 열기 키로 설정 탭을 열어 다시 켜요"
       ],
-      "downloads": 129,
+      "downloads": 133,
       "versions": [
         {
           "tag": "v1.0.13",
           "date": "2026-12-06T14:21:07Z",
-          "downloads": 0
+          "downloads": 3
         },
         {
           "tag": "v1.0.12",
           "date": "2026-12-05T14:03:56Z",
-          "downloads": 69
+          "downloads": 70
         },
         {
           "tag": "v1.0.11",
@@ -338,22 +338,25 @@ window.MOD_DATA = {
       }
     },
     "hotline": {
-      "tag": "v0.3.1-beta",
-      "date": "2026-12-06T13:46:13Z",
-      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.3.1-beta/MOTTA-FM27-Hotline-v0.3.1-beta.zip",
-      "size": 1600695,
-      "file": "MOTTA-FM27-Hotline-v0.3.1-beta.zip",
+      "tag": "v0.3.2-beta",
+      "date": "2026-12-06T14:40:52Z",
+      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.3.2-beta/MOTTA-FM27-Hotline-v0.3.2-beta.zip",
+      "size": 1600905,
+      "file": "MOTTA-FM27-Hotline-v0.3.2-beta.zip",
       "notes": [
-        "모드 전체를 끄고 켜는 스위치가 생겼어요(휴대폰 관리 화면 맨 위)",
-        "끄면 게임 읽기, 새 요구·알림, 불이익이 멈추고 화면 아이콘도 숨겨져요",
-        "꺼져 있을 때는 단축키 Ctrl+Shift+; 로 관리 화면을 열어 다시 켜요"
+        "휴대폰 관리 화면에서 토토 소문을 끄고 켤 수 있어요(게임 규칙 맨 아래)"
       ],
-      "downloads": 142,
+      "downloads": 148,
       "versions": [
+        {
+          "tag": "v0.3.2-beta",
+          "date": "2026-12-06T14:40:52Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-06T13:46:13Z",
-          "downloads": 9
+          "downloads": 15
         },
         {
           "tag": "v0.3.0-beta",
@@ -391,17 +394,17 @@ window.MOD_DATA = {
       "notes": [
         "모드 켜고 끄기: 결산 창의 설정 메뉴에 \"시즌 결산: 켜짐 · 누르면 꺼요\" 줄이 생겼습니다."
       ],
-      "downloads": 473,
+      "downloads": 480,
       "versions": [
         {
           "tag": "v0.6.20",
           "date": "2026-12-06T14:21:12Z",
-          "downloads": 0
+          "downloads": 5
         },
         {
           "tag": "v0.6.19",
           "date": "2026-12-05T13:34:20Z",
-          "downloads": 166
+          "downloads": 168
         },
         {
           "tag": "v0.6.18",
@@ -456,12 +459,12 @@ window.MOD_DATA = {
         "받은 편지함 목록(메시지 화면, 홈의 메시지 칸)에서 스탭 조언 줄을 안 보이게 해요",
         "새 판이 나오면 게임을 켤 때 저절로 받아요(맥 포함)"
       ],
-      "downloads": 62,
+      "downloads": 63,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-05T15:34:03Z",
-          "downloads": 62
+          "downloads": 63
         }
       ],
       "issues": {
@@ -481,12 +484,12 @@ window.MOD_DATA = {
         "이적 활동 화면에서 우리 선수에게 온 제의를 연 채로 눌러도 그 팀으로 바로 봐요(임대 제의 먼저)",
         "임대 제의에서 열면 그 선수만 크게 보이고 임대 조건도 함께 나와요(다른 선수 목록은 펼치고 접을 수 있어요)"
       ],
-      "downloads": 8,
+      "downloads": 9,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-06T13:16:18Z",
-          "downloads": 8
+          "downloads": 9
         }
       ],
       "issues": {

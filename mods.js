@@ -109,6 +109,24 @@ window.MODS = [
     ],
     opens: "누를 것 없음(저절로 돎)", needs: "BepInEx be.788 이상, 게임 언어 한국어",
     compat: { steam: "ok", gamepass: "wait", mac: "wait", lang: "한국어만" }
+  },
+  {
+    id: "loan", repo: "fm27-loan-fit-kr", asset: /LoanFit.*\.zip$/i,
+    img: "loan-1", imgAlt: "임대 주전 경쟁 창",
+    shots: [
+      { f: "loan-1", alt: "임대 제의에서 열기: 제의 받은 선수, 임대 조건, 그 자리 순위" },
+      { f: "loan-2", alt: "임대 간 선수: 약속한 출전과 지금 출전 비교" },
+      { f: "loan-3", alt: "우리 선수 목록을 펼쳐 한 명씩 판정 보기" }
+    ],
+    name: "임대 주전 경쟁",
+    line: "선수를 임대 보내면 그 팀에서 주전으로 뛸지 미리 보여 줍니다.",
+    points: [
+      "그 팀 그 자리의 주전·벤치 순위와 함께 주전 유력, 경쟁, 벤치 위험 가운데 하나로 답합니다.",
+      "임대 제의를 연 채로 누르면 제의 받은 선수와 임대 조건이 함께 나옵니다.",
+      "임대 간 선수가 약속한 만큼 뛰고 있는지 덜 뛰는 선수부터 보여 줍니다."
+    ],
+    opens: "Ctrl + Shift + L", needs: "BepInEx be.788 이상, 게임 언어 한국어",
+    compat: { steam: "ok", gamepass: "wait", mac: "wait", lang: "한국어에서 확인" }
   }
 ];
 
@@ -189,9 +207,9 @@ window.FAQ = [
   { q: "PC 게임패스(Xbox 앱)판에서도 되나요?",
     a: "됩니다. 모든 모드의 설치 파일이 게임패스 게임 폴더(보통 <code>C:\\XboxGames\\Football Manager 27\\Content</code>)를 찾아 설치합니다. Xbox 앱에서 게임을 업데이트하거나 [확인 및 복구]를 하면 BepInEx가 지워질 수 있으니, 모드가 안 뜨면 BepInEx와 모드를 다시 넣어 주세요. BepInEx를 넣은 뒤 오류 창이 뜨면 <a href=\"https://github.com/wakoop/fm27-chore-butler-kr#readme\" target=\"_blank\" rel=\"noopener\">훈련 기초 자동화 안내</a>에 고치는 법이 있습니다." },
   { q: "맥에서도 되나요?",
-    a: "<b>훈련 기초 자동화</b>는 됩니다. 애플 실리콘 맥(M1 이상)의 Steam판과 Epic판에서 확인했습니다. <b>시즌 결산</b>도 v0.6.19부터 ZIP에 맥 설치 파일(<code>Install_Mac.command</code>)이 들어 있지만, 맥에서 아직 다 확인하지는 못했습니다. 써 보시고 버그 제보로 알려 주세요. 나머지 세 모드는 아직 맥에서 안 됩니다. 맥에서는 커뮤니티의 <a href=\"https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified\" target=\"_blank\" rel=\"noopener\">맥용 BepInEx</a>가 필요하고, 인텔 맥은 안 됩니다." },
+    a: "<b>훈련 기초 자동화</b>는 됩니다. 애플 실리콘 맥(M1 이상)의 Steam판과 Epic판에서 확인했습니다. <b>시즌 결산</b>도 v0.6.19부터 ZIP에 맥 설치 파일(<code>Install_Mac.command</code>)이 들어 있지만, 맥에서 아직 다 확인하지는 못했습니다. <b>임대 주전 경쟁</b>과 <b>스탭 조언 끄기</b>도 맥 설치 파일이 들어 있지만 아직 확인하지 못했습니다. 써 보시고 버그 제보로 알려 주세요. 나머지 세 모드는 아직 맥에서 안 됩니다. 맥에서는 커뮤니티의 <a href=\"https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified\" target=\"_blank\" rel=\"noopener\">맥용 BepInEx</a>가 필요하고, 인텔 맥은 안 됩니다." },
   { q: "세이브가 망가지지는 않나요?",
-    a: "이적시장 마감 알림과 시즌 결산은 게임을 읽기만 합니다. 출전시간 알림은 게임 메시지함에 알림을 넣고, 훈련 기초 자동화는 게임에서 직접 누르던 설정을 대신 누릅니다. <b>구단주 핫라인</b>은 예산을 옮기거나 감독을 내보낼 수 있고, 둘 다 설정에서 끌 수 있습니다. 어떤 모드든 중요한 세이브는 미리 복사해 두세요." },
+    a: "이적시장 마감 알림, 시즌 결산, 임대 주전 경쟁은 게임을 읽기만 합니다. 출전시간 알림은 게임 메시지함에 알림을 넣고, 훈련 기초 자동화는 게임에서 직접 누르던 설정을 대신 누릅니다. <b>구단주 핫라인</b>은 예산을 옮기거나 감독을 내보낼 수 있고, 둘 다 설정에서 끌 수 있습니다. 어떤 모드든 중요한 세이브는 미리 복사해 두세요." },
   { q: "자동 업데이트는 무엇을 보내나요?",
     a: "보내는 정보는 없습니다. 게임을 켜면 GitHub에 새 판이 있는지 한 번 보고, 있으면 받아 두었다가 다음에 켤 때 적용합니다. 끄는 법은 모드마다 설치 안내에 있습니다." },
   { q: "지우려면 어떻게 하나요?",

@@ -1,5 +1,5 @@
 window.MOD_DATA = {
-  "updated": "2026-12-06T13:16:47.237Z",
+  "updated": "2026-12-06T13:19:10.734Z",
   "total": 5907,
   "mods": {
     "playtime": {
@@ -442,6 +442,31 @@ window.MOD_DATA = {
           "tag": "v0.1.0-beta",
           "date": "2026-12-05T15:34:03Z",
           "downloads": 57
+        }
+      ],
+      "issues": {
+        "open": 0,
+        "closed": 0,
+        "recent": []
+      }
+    },
+    "loan": {
+      "tag": "v0.1.0-beta",
+      "date": "2026-12-06T13:16:18Z",
+      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.1.0-beta/MOTTA-FM27-LoanFit-v0.1.0-beta.zip",
+      "size": 1346890,
+      "file": "MOTTA-FM27-LoanFit-v0.1.0-beta.zip",
+      "notes": [
+        "처음 판: 다른 팀 화면에서 Ctrl+Shift+L을 누르면 우리 선수를 그 팀에 임대 보낼 때 주전으로 뛸지 보여 줘요",
+        "이적 활동 화면에서 우리 선수에게 온 제의를 연 채로 눌러도 그 팀으로 바로 봐요(임대 제의 먼저)",
+        "임대 제의에서 열면 그 선수만 크게 보이고 임대 조건도 함께 나와요(다른 선수 목록은 펼치고 접을 수 있어요)"
+      ],
+      "downloads": 0,
+      "versions": [
+        {
+          "tag": "v0.1.0-beta",
+          "date": "2026-12-06T13:16:18Z",
+          "downloads": 0
         }
       ],
       "issues": {

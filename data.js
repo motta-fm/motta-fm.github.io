@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-06T14:18:12.060Z",
-  "total": 6015,
+  "updated": "2026-12-06T14:21:42.938Z",
+  "total": 6019,
   "mods": {
     "playtime": {
       "tag": "v0.44.2-beta",
@@ -188,7 +188,7 @@ window.MOD_DATA = {
         "끄면 날마다 하는 점검, 새 선수 알림, 스카우트 자동 폐기가 멈추고 화면 버튼도 숨겨져요",
         "꺼져 있을 때는 창 단축키로 설정 탭을 열어 다시 켜요"
       ],
-      "downloads": 3718,
+      "downloads": 3722,
       "versions": [
         {
           "tag": "v0.6.10-beta",
@@ -198,7 +198,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.6.9-beta",
           "date": "2026-12-05T14:03:47Z",
-          "downloads": 774
+          "downloads": 778
         },
         {
           "tag": "v0.6.8-beta",
@@ -258,17 +258,23 @@ window.MOD_DATA = {
       }
     },
     "transfer": {
-      "tag": "v1.0.12",
-      "date": "2026-12-05T14:03:56Z",
-      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.0.12/MOTTA-FM27TransferAlert-1.0.12.zip",
-      "size": 1545795,
-      "file": "MOTTA-FM27TransferAlert-1.0.12.zip",
+      "tag": "v1.0.13",
+      "date": "2026-12-06T14:21:07Z",
+      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.0.13/MOTTA-FM27TransferAlert-1.0.13.zip",
+      "size": 1547117,
+      "file": "MOTTA-FM27TransferAlert-1.0.13.zip",
       "notes": [
-        "설치 파일 개선(새로 설치하는 분만 해당): BepInEx가 없으면 설치 파일이 알아서 깔아 줘요",
-        "모드 기능은 1.0.11과 같아요"
+        "모드 전체를 끄고 켜는 스위치가 생겼어요(창의 설정 탭 맨 위)",
+        "끄면 게임 읽기, 새 알림, 알림 카드가 멈추고 화면의 작은 버튼도 숨겨져요",
+        "꺼져 있을 때는 창 열기 키로 설정 탭을 열어 다시 켜요"
       ],
       "downloads": 129,
       "versions": [
+        {
+          "tag": "v1.0.13",
+          "date": "2026-12-06T14:21:07Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.0.12",
           "date": "2026-12-05T14:03:56Z",
@@ -377,18 +383,21 @@ window.MOD_DATA = {
       }
     },
     "recap": {
-      "tag": "v0.6.19",
-      "date": "2026-12-05T13:34:20Z",
-      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v0.6.19/fm27-season-recap-kr-v0.6.19-release.zip",
-      "size": 2467572,
-      "file": "fm27-season-recap-kr-v0.6.19-release.zip",
+      "tag": "v0.6.20",
+      "date": "2026-12-06T14:21:12Z",
+      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v0.6.20/fm27-season-recap-kr-v0.6.20-release.zip",
+      "size": 2469337,
+      "file": "fm27-season-recap-kr-v0.6.20-release.zip",
       "notes": [
-        "설치 오류 고침: 한국어 윈도우 PC에서 Install_FM27.cmd가 \"형식 이름이 없습니다\" 같은 오류로 바로 멈추던 문제를 고쳤습니다.",
-        "설치가 빨라졌습니다: 이제 ZIP에 든 완성된 모드 파일을 복사만 합니다.",
-        "결산 창 새 디자인: 게임 안 결산 창을 FM 화면처럼 새로 다듬었습니다."
+        "모드 켜고 끄기: 결산 창의 설정 메뉴에 \"시즌 결산: 켜짐 · 누르면 꺼요\" 줄이 생겼습니다."
       ],
       "downloads": 473,
       "versions": [
+        {
+          "tag": "v0.6.20",
+          "date": "2026-12-06T14:21:12Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.6.19",
           "date": "2026-12-05T13:34:20Z",

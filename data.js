@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-07T13:34:33.635Z",
-  "total": 7405,
+  "updated": "2026-12-07T13:39:36.687Z",
+  "total": 7411,
   "mods": {
     "playtime": {
       "tag": "v0.45.0-beta",
@@ -376,12 +376,12 @@ window.MOD_DATA = {
       "notes": [
         "휴대폰 관리 화면에서 토토 소문을 끄고 켤 수 있어요(게임 규칙 맨 아래)"
       ],
-      "downloads": 209,
+      "downloads": 212,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-06T14:40:52Z",
-          "downloads": 60
+          "downloads": 63
         },
         {
           "tag": "v0.3.1-beta",
@@ -424,12 +424,12 @@ window.MOD_DATA = {
       "notes": [
         "모드 켜고 끄기: 결산 창의 설정 메뉴에 \"시즌 결산: 켜짐 · 누르면 꺼요\" 줄이 생겼습니다."
       ],
-      "downloads": 607,
+      "downloads": 609,
       "versions": [
         {
           "tag": "v0.6.20",
           "date": "2026-12-06T14:21:12Z",
-          "downloads": 131
+          "downloads": 133
         },
         {
           "tag": "v0.6.19",
@@ -489,12 +489,12 @@ window.MOD_DATA = {
         "받은 편지함 목록(메시지 화면, 홈의 메시지 칸)에서 스탭 조언 줄을 안 보이게 해요",
         "새 판이 나오면 게임을 켤 때 저절로 받아요(맥 포함)"
       ],
-      "downloads": 77,
+      "downloads": 78,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-05T15:34:03Z",
-          "downloads": 77
+          "downloads": 78
         }
       ],
       "issues": {

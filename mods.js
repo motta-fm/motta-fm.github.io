@@ -131,6 +131,24 @@ window.MODS = [
     ],
     opens: "Ctrl + Shift + L", needs: "BepInEx be.788 이상, 게임 언어 한국어",
     compat: { steam: "ok", gamepass: "wait", mac: "wait", lang: "한국어에서 확인" }
+  },
+  {
+    id: "complaint", repo: "fm27-complaint-tuner-kr", asset: /ComplaintTuner.*\.zip$/i,
+    img: "complaint-1", imgAlt: "Complaint Tuner 설정 창",
+    shots: [
+      { f: "complaint-1", alt: "설정 창: 기능 넷과 부상 복귀 봐주기 화면" },
+      { f: "complaint-2", alt: "컵 경기와 재계약 화면: 숫자를 직접 정함" },
+      { f: "complaint-3", alt: "모드를 끄고 한 번, 켜고 한 번 돌린 결과" }
+    ],
+    name: "Complaint Tuner",
+    line: "컵 로테이션, 부상 복귀, 훈련 휴식으로 쉬게 한 선수가 출전 시간 불만을 품지 않게 합니다.",
+    points: [
+      "리그컵·FA컵·커뮤니티 실드에서 못 뛴 선수는 출전 점수가 깎이지 않습니다. 시험 세이브에서 깎인 선수가 40명에서 0명이 됐습니다.",
+      "부상에서 돌아온 선수와 훈련에서 휴식을 준 선수는 한동안 벤치여도 봐줍니다.",
+      "에이전트가 재계약을 다시 조르러 오는 간격을 늘립니다(효과 확인 중). 봐주는 날수와 정도는 모두 설정 창에서 바꿀 수 있습니다."
+    ],
+    opens: "Ctrl + Shift + B", needs: "BepInEx be.788 이상, 윈도우판",
+    compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "상관없음" }
   }
 ];
 

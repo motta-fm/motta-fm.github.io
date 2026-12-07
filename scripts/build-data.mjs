@@ -1,4 +1,4 @@
-// 모드 일곱 개의 최신 릴리스 정보, 판마다 받은 횟수, 버그 제보(이슈)를 data.json 하나로 모은다.
+// 모드 여덟 개의 최신 릴리스 정보, 판마다 받은 횟수, 버그 제보(이슈)를 data.json 하나로 모은다.
 // 홈페이지는 이 파일만 읽는다(방문자마다 GitHub에 묻지 않아서 호출 한도에 안 걸림).
 // 쓰는 법: node build-data.mjs <출력 경로>   (GITHUB_TOKEN이 있으면 씀)
 import { writeFileSync } from "node:fs";
@@ -12,6 +12,7 @@ const MODS = [
   { id: "recap",    repo: "fm27-season-recap-kr",  asset: /season-recap.*\.zip$/i },
   { id: "advice",   repo: "fm27-staff-advice-mute-kr", asset: /StaffAdviceMute.*\.zip$/i },
   { id: "loan",     repo: "fm27-loan-fit-kr",      asset: /LoanFit.*\.zip$/i },
+  { id: "complaint", repo: "fm27-complaint-tuner-kr", asset: /ComplaintTuner.*\.zip$/i },
 ];
 
 const headers = { Accept: "application/vnd.github+json", "User-Agent": "motta-fm27-site" };

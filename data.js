@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-07T01:36:04.870Z",
-  "total": 6577,
+  "updated": "2026-12-07T04:33:42.156Z",
+  "total": 6692,
   "mods": {
     "playtime": {
       "tag": "v0.44.5-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "출전시간 경고에 최근 선발 수(예: 10경기 중 1경기)와 다음 경기들에 할 일(예: 3경기 선발)이 나와요",
         "선수가 게임에서 이미 출전 시간 불만을 말했으면 이름 아래에 빨간 글씨로 보여요"
       ],
-      "downloads": 1580,
+      "downloads": 1604,
       "versions": [
         {
           "tag": "v0.44.5-beta",
           "date": "2026-12-07T01:07:17Z",
-          "downloads": 6
+          "downloads": 30
         },
         {
           "tag": "v0.44.3-beta",
@@ -198,12 +198,12 @@ window.MOD_DATA = {
         "설명 줄은 할 일이 있을 때만 붙어요(골라 주세요, 직접 바꿈, 실패, 휴가·잠김)",
         "나머지 설명과 지금 훈련은 선수 이름에 마우스를 올리면 떠요"
       ],
-      "downloads": 4018,
+      "downloads": 4079,
       "versions": [
         {
           "tag": "v0.6.11-beta",
           "date": "2026-12-06T15:03:38Z",
-          "downloads": 230
+          "downloads": 290
         },
         {
           "tag": "v0.6.10-beta",
@@ -263,7 +263,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 171
+          "downloads": 172
         }
       ],
       "issues": {
@@ -283,12 +283,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 141,
+      "downloads": 144,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 5
+          "downloads": 8
         },
         {
           "tag": "v1.0.13",
@@ -366,12 +366,12 @@ window.MOD_DATA = {
       "notes": [
         "휴대폰 관리 화면에서 토토 소문을 끄고 켤 수 있어요(게임 규칙 맨 아래)"
       ],
-      "downloads": 175,
+      "downloads": 178,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-06T14:40:52Z",
-          "downloads": 26
+          "downloads": 29
         },
         {
           "tag": "v0.3.1-beta",
@@ -414,12 +414,12 @@ window.MOD_DATA = {
       "notes": [
         "모드 켜고 끄기: 결산 창의 설정 메뉴에 \"시즌 결산: 켜짐 · 누르면 꺼요\" 줄이 생겼습니다."
       ],
-      "downloads": 536,
+      "downloads": 544,
       "versions": [
         {
           "tag": "v0.6.20",
           "date": "2026-12-06T14:21:12Z",
-          "downloads": 60
+          "downloads": 68
         },
         {
           "tag": "v0.6.19",
@@ -503,12 +503,12 @@ window.MOD_DATA = {
         "주전 판정 순위표 오른쪽 위 '베스트 11'을 누르면 우리 선수가 들어간 그 팀의 예상 베스트 11을 경기장 그림으로 보여 줘요",
         "우리 선수가 들어가면 누가 벤치로 밀려나는지도 함께 알려 줘요"
       ],
-      "downloads": 60,
+      "downloads": 76,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-06T16:08:43Z",
-          "downloads": 37
+          "downloads": 53
         },
         {
           "tag": "v0.1.1-beta",

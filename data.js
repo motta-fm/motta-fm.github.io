@@ -1,24 +1,29 @@
 window.MOD_DATA = {
-  "updated": "2026-12-07T10:37:04.477Z",
-  "total": 7027,
+  "updated": "2026-12-07T10:51:17.630Z",
+  "total": 7051,
   "mods": {
     "playtime": {
-      "tag": "v0.44.5-beta",
-      "date": "2026-12-07T01:07:17Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.44.5-beta/MOTTA-FM27-PlaytimeChat-v0.44.5-beta.zip",
-      "size": 2266634,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.44.5-beta.zip",
+      "tag": "v0.45.0-beta",
+      "date": "2026-12-07T10:50:45Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.45.0-beta/MOTTA-FM27-PlaytimeChat-v0.45.0-beta.zip",
+      "size": 2283767,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.45.0-beta.zip",
       "notes": [
-        "출전시간·재계약 경고 메시지가 표로 바뀌었어요: 모든 선수가 같은 칸에 나란히 놓여 비교하기 쉬워요",
-        "출전시간 경고에 최근 선발 수(예: 10경기 중 1경기)와 다음 경기들에 할 일(예: 3경기 선발)이 나와요",
-        "선수가 게임에서 이미 출전 시간 불만을 말했으면 이름 아래에 빨간 글씨로 보여요"
+        "출전시간 점검 표에 '약속 아래까지' 열: 몇 경기 더 못 뛰면 게임이 약속보다 적게 뛴다고 보는지 알려 줘요",
+        "명단에 들고도 4경기 연속 못 뛴 선수는 '다음 경기도 빼면 사기가 깎일 수 있어요'라고 경기 전에 알려 줘요",
+        "재계약 메시지 맨 위에 '곧 재계약을 요구할 선수'가 생겼어요(게임 속 숨은 기록으로 본 예고, 아직 확인 중)"
       ],
-      "downloads": 1674,
+      "downloads": 1680,
       "versions": [
+        {
+          "tag": "v0.45.0-beta",
+          "date": "2026-12-07T10:50:45Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.44.5-beta",
           "date": "2026-12-07T01:07:17Z",
-          "downloads": 100
+          "downloads": 106
         },
         {
           "tag": "v0.44.3-beta",
@@ -198,12 +203,12 @@ window.MOD_DATA = {
         "설명 줄은 할 일이 있을 때만 붙어요(골라 주세요, 직접 바꿈, 실패, 휴가·잠김)",
         "나머지 설명과 지금 훈련은 선수 이름에 마우스를 올리면 떠요"
       ],
-      "downloads": 4256,
+      "downloads": 4266,
       "versions": [
         {
           "tag": "v0.6.11-beta",
           "date": "2026-12-06T15:03:38Z",
-          "downloads": 465
+          "downloads": 475
         },
         {
           "tag": "v0.6.10-beta",
@@ -283,12 +288,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 149,
+      "downloads": 151,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 13
+          "downloads": 15
         },
         {
           "tag": "v1.0.13",
@@ -366,12 +371,12 @@ window.MOD_DATA = {
       "notes": [
         "휴대폰 관리 화면에서 토토 소문을 끄고 켤 수 있어요(게임 규칙 맨 아래)"
       ],
-      "downloads": 190,
+      "downloads": 192,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-06T14:40:52Z",
-          "downloads": 41
+          "downloads": 43
         },
         {
           "tag": "v0.3.1-beta",
@@ -414,12 +419,12 @@ window.MOD_DATA = {
       "notes": [
         "모드 켜고 끄기: 결산 창의 설정 메뉴에 \"시즌 결산: 켜짐 · 누르면 꺼요\" 줄이 생겼습니다."
       ],
-      "downloads": 572,
+      "downloads": 573,
       "versions": [
         {
           "tag": "v0.6.20",
           "date": "2026-12-06T14:21:12Z",
-          "downloads": 96
+          "downloads": 97
         },
         {
           "tag": "v0.6.19",
@@ -503,12 +508,12 @@ window.MOD_DATA = {
         "주전 판정 순위표 오른쪽 위 '베스트 11'을 누르면 우리 선수가 들어간 그 팀의 예상 베스트 11을 경기장 그림으로 보여 줘요",
         "우리 선수가 들어가면 누가 벤치로 밀려나는지도 함께 알려 줘요"
       ],
-      "downloads": 114,
+      "downloads": 117,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-06T16:08:43Z",
-          "downloads": 91
+          "downloads": 94
         },
         {
           "tag": "v0.1.1-beta",

@@ -1,24 +1,29 @@
 window.MOD_DATA = {
-  "updated": "2026-12-06T22:01:42.470Z",
-  "total": 6465,
+  "updated": "2026-12-07T01:07:49.841Z",
+  "total": 6555,
   "mods": {
     "playtime": {
-      "tag": "v0.44.3-beta",
-      "date": "2026-12-06T15:03:22Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.44.3-beta/MOTTA-FM27-PlaytimeChat-v0.44.3-beta.zip",
-      "size": 2140741,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.44.3-beta.zip",
+      "tag": "v0.44.5-beta",
+      "date": "2026-12-07T01:07:17Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.44.5-beta/MOTTA-FM27-PlaytimeChat-v0.44.5-beta.zip",
+      "size": 2266634,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.44.5-beta.zip",
       "notes": [
-        "모드를 꺼 두면 설정 창 아래 칸이 더 흐려져서 꺼진 것이 잘 보여요",
-        "토토 소문을 설정 창(단톡방)에서 끄고 켤 수 있어요",
-        "맥에서도 쓸 수 있어요(시험 지원, AI 대화는 아직 윈도우만)"
+        "출전시간·재계약 경고 메시지가 표로 바뀌었어요: 모든 선수가 같은 칸에 나란히 놓여 비교하기 쉬워요",
+        "출전시간 경고에 최근 선발 수(예: 10경기 중 1경기)와 다음 경기들에 할 일(예: 3경기 선발)이 나와요",
+        "선수가 게임에서 이미 출전 시간 불만을 말했으면 이름 아래에 빨간 글씨로 보여요"
       ],
-      "downloads": 1556,
+      "downloads": 1574,
       "versions": [
+        {
+          "tag": "v0.44.5-beta",
+          "date": "2026-12-07T01:07:17Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.44.3-beta",
           "date": "2026-12-06T15:03:22Z",
-          "downloads": 51
+          "downloads": 69
         },
         {
           "tag": "v0.44.2-beta",
@@ -193,12 +198,12 @@ window.MOD_DATA = {
         "설명 줄은 할 일이 있을 때만 붙어요(골라 주세요, 직접 바꿈, 실패, 휴가·잠김)",
         "나머지 설명과 지금 훈련은 선수 이름에 마우스를 올리면 떠요"
       ],
-      "downloads": 3951,
+      "downloads": 4005,
       "versions": [
         {
           "tag": "v0.6.11-beta",
           "date": "2026-12-06T15:03:38Z",
-          "downloads": 164
+          "downloads": 217
         },
         {
           "tag": "v0.6.10-beta",
@@ -258,7 +263,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 170
+          "downloads": 171
         }
       ],
       "issues": {
@@ -361,12 +366,12 @@ window.MOD_DATA = {
       "notes": [
         "휴대폰 관리 화면에서 토토 소문을 끄고 켤 수 있어요(게임 규칙 맨 아래)"
       ],
-      "downloads": 172,
+      "downloads": 175,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-06T14:40:52Z",
-          "downloads": 24
+          "downloads": 26
         },
         {
           "tag": "v0.3.1-beta",
@@ -376,7 +381,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.3.0-beta",
           "date": "2026-12-06T05:17:02Z",
-          "downloads": 69
+          "downloads": 70
         },
         {
           "tag": "v0.2.2-beta",
@@ -409,12 +414,12 @@ window.MOD_DATA = {
       "notes": [
         "모드 켜고 끄기: 결산 창의 설정 메뉴에 \"시즌 결산: 켜짐 · 누르면 꺼요\" 줄이 생겼습니다."
       ],
-      "downloads": 525,
+      "downloads": 535,
       "versions": [
         {
           "tag": "v0.6.20",
           "date": "2026-12-06T14:21:12Z",
-          "downloads": 49
+          "downloads": 59
         },
         {
           "tag": "v0.6.19",
@@ -498,12 +503,12 @@ window.MOD_DATA = {
         "주전 판정 순위표 오른쪽 위 '베스트 11'을 누르면 우리 선수가 들어간 그 팀의 예상 베스트 11을 경기장 그림으로 보여 줘요",
         "우리 선수가 들어가면 누가 벤치로 밀려나는지도 함께 알려 줘요"
       ],
-      "downloads": 53,
+      "downloads": 58,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-06T16:08:43Z",
-          "downloads": 30
+          "downloads": 35
         },
         {
           "tag": "v0.1.1-beta",

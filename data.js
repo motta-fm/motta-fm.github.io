@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-07T12:18:37.502Z",
-  "total": 7217,
+  "updated": "2026-12-07T13:34:33.635Z",
+  "total": 7405,
   "mods": {
     "playtime": {
       "tag": "v0.45.0-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "명단에 들고도 4경기 연속 못 뛴 선수는 '다음 경기도 빼면 사기가 깎일 수 있어요'라고 경기 전에 알려 줘요",
         "재계약 메시지 맨 위에 '곧 재계약을 요구할 선수'가 생겼어요(게임 속 숨은 기록으로 본 예고, 아직 확인 중)"
       ],
-      "downloads": 1731,
+      "downloads": 1768,
       "versions": [
         {
           "tag": "v0.45.0-beta",
           "date": "2026-12-07T10:50:45Z",
-          "downloads": 51
+          "downloads": 88
         },
         {
           "tag": "v0.44.5-beta",
@@ -193,22 +193,27 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.6.11-beta",
-      "date": "2026-12-06T15:03:38Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.6.11-beta/MOTTA-FM27-ChoreButler-v0.6.11-beta.zip",
-      "size": 1434559,
-      "file": "MOTTA-FM27-ChoreButler-v0.6.11-beta.zip",
+      "tag": "v0.6.12-beta",
+      "date": "2026-12-07T13:34:01Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.6.12-beta/MOTTA-FM27-ChoreButler-v0.6.12-beta.zip",
+      "size": 1473449,
+      "file": "MOTTA-FM27-ChoreButler-v0.6.12-beta.zip",
       "notes": [
-        "개인 훈련 표의 줄이 낮아져 한 화면에 더 많은 선수가 보여요",
-        "설명 줄은 할 일이 있을 때만 붙어요(골라 주세요, 직접 바꿈, 실패, 휴가·잠김)",
-        "나머지 설명과 지금 훈련은 선수 이름에 마우스를 올리면 떠요"
+        "멘토 짝을 고를 때 성격을 봐요: 나쁜 성격(결단력 부족, 게으름 등)인 선수는 멘토로 안 써요",
+        "새 '강도' 탭: 경기 일정과 의료진 부상 위험을 보고 선수별 훈련 강도(쉬기 포함)를 추천해요(기본은 추천만)",
+        "새 '진행' 탭: 새 포지션·약한 발·특성 훈련이 얼마나 됐는지 주마다 적고, 끝나거나 멈추면 알려 줘요"
       ],
-      "downloads": 4346,
+      "downloads": 4411,
       "versions": [
+        {
+          "tag": "v0.6.12-beta",
+          "date": "2026-12-07T13:34:01Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.6.11-beta",
           "date": "2026-12-06T15:03:38Z",
-          "downloads": 554
+          "downloads": 618
         },
         {
           "tag": "v0.6.10-beta",
@@ -268,7 +273,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 175
+          "downloads": 176
         }
       ],
       "issues": {
@@ -288,12 +293,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 152,
+      "downloads": 162,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 16
+          "downloads": 26
         },
         {
           "tag": "v1.0.13",
@@ -371,12 +376,12 @@ window.MOD_DATA = {
       "notes": [
         "휴대폰 관리 화면에서 토토 소문을 끄고 켤 수 있어요(게임 규칙 맨 아래)"
       ],
-      "downloads": 199,
+      "downloads": 209,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-06T14:40:52Z",
-          "downloads": 50
+          "downloads": 60
         },
         {
           "tag": "v0.3.1-beta",
@@ -419,12 +424,12 @@ window.MOD_DATA = {
       "notes": [
         "모드 켜고 끄기: 결산 창의 설정 메뉴에 \"시즌 결산: 켜짐 · 누르면 꺼요\" 줄이 생겼습니다."
       ],
-      "downloads": 589,
+      "downloads": 607,
       "versions": [
         {
           "tag": "v0.6.20",
           "date": "2026-12-06T14:21:12Z",
-          "downloads": 113
+          "downloads": 131
         },
         {
           "tag": "v0.6.19",
@@ -484,12 +489,12 @@ window.MOD_DATA = {
         "받은 편지함 목록(메시지 화면, 홈의 메시지 칸)에서 스탭 조언 줄을 안 보이게 해요",
         "새 판이 나오면 게임을 켤 때 저절로 받아요(맥 포함)"
       ],
-      "downloads": 72,
+      "downloads": 77,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-05T15:34:03Z",
-          "downloads": 72
+          "downloads": 77
         }
       ],
       "issues": {
@@ -508,12 +513,12 @@ window.MOD_DATA = {
         "주전 판정 순위표 오른쪽 위 '베스트 11'을 누르면 우리 선수가 들어간 그 팀의 예상 베스트 11을 경기장 그림으로 보여 줘요",
         "우리 선수가 들어가면 누가 벤치로 밀려나는지도 함께 알려 줘요"
       ],
-      "downloads": 128,
+      "downloads": 152,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-06T16:08:43Z",
-          "downloads": 105
+          "downloads": 129
         },
         {
           "tag": "v0.1.1-beta",
@@ -543,12 +548,12 @@ window.MOD_DATA = {
         "부상에서 돌아온 선수는 쉰 날만큼(최대 28일) 못 뛴 경기를 봐줘요",
         "훈련에서 휴식을 준 선수는 그동안 벤치여도 봐줘요"
       ],
-      "downloads": 0,
+      "downloads": 19,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-07T12:15:37Z",
-          "downloads": 0
+          "downloads": 19
         }
       ],
       "issues": {

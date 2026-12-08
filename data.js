@@ -1,24 +1,28 @@
 window.MOD_DATA = {
-  "updated": "2026-12-08T01:35:51.979Z",
-  "total": 8016,
+  "updated": "2026-12-08T02:09:59.053Z",
+  "total": 8033,
   "mods": {
     "playtime": {
-      "tag": "v0.45.0-beta",
-      "date": "2026-12-07T10:50:45Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.45.0-beta/MOTTA-FM27-PlaytimeChat-v0.45.0-beta.zip",
-      "size": 2283767,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.45.0-beta.zip",
+      "tag": "v0.45.1-beta",
+      "date": "2026-12-08T02:09:30Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.45.1-beta/MOTTA-FM27-PlaytimeChat-v0.45.1-beta.zip",
+      "size": 2284412,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.45.1-beta.zip",
       "notes": [
-        "출전시간 점검 표에 '약속 아래까지' 열: 몇 경기 더 못 뛰면 게임이 약속보다 적게 뛴다고 보는지 알려 줘요",
-        "명단에 들고도 4경기 연속 못 뛴 선수는 '다음 경기도 빼면 사기가 깎일 수 있어요'라고 경기 전에 알려 줘요",
-        "재계약 메시지 맨 위에 '곧 재계약을 요구할 선수'가 생겼어요(게임 속 숨은 기록으로 본 예고, 아직 확인 중)"
+        "다친 선수가 단톡방에서 출전·벤치·훈련 이야기를 꺼내거나 맞장구치지 않아요(대표팀에 간 선수도 같아요)",
+        "다쳐 있는 동안에는 답 못 받은 DM 뒷담도, 모드를 처음 켠 뒤 첫 경기의 출전 불평 DM도 하지 않아요"
       ],
-      "downloads": 1844,
+      "downloads": 1845,
       "versions": [
+        {
+          "tag": "v0.45.1-beta",
+          "date": "2026-12-08T02:09:30Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.45.0-beta",
           "date": "2026-12-07T10:50:45Z",
-          "downloads": 164
+          "downloads": 165
         },
         {
           "tag": "v0.44.5-beta",
@@ -203,12 +207,12 @@ window.MOD_DATA = {
         "새 '강도' 탭: 경기 일정과 의료진 부상 위험을 보고 선수별 훈련 강도(쉬기 포함)를 추천해요(기본은 추천만)",
         "새 '진행' 탭: 새 포지션·약한 발·특성 훈련이 얼마나 됐는지 주마다 적고, 끝나거나 멈추면 알려 줘요"
       ],
-      "downloads": 4707,
+      "downloads": 4711,
       "versions": [
         {
           "tag": "v0.6.12-beta",
           "date": "2026-12-07T13:34:01Z",
-          "downloads": 292
+          "downloads": 296
         },
         {
           "tag": "v0.6.11-beta",
@@ -376,12 +380,12 @@ window.MOD_DATA = {
       "notes": [
         "휴대폰 관리 화면에서 토토 소문을 끄고 켤 수 있어요(게임 규칙 맨 아래)"
       ],
-      "downloads": 225,
+      "downloads": 226,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-06T14:40:52Z",
-          "downloads": 76
+          "downloads": 77
         },
         {
           "tag": "v0.3.1-beta",
@@ -513,12 +517,12 @@ window.MOD_DATA = {
         "주전 판정 순위표 오른쪽 위 '베스트 11'을 누르면 우리 선수가 들어간 그 팀의 예상 베스트 11을 경기장 그림으로 보여 줘요",
         "우리 선수가 들어가면 누가 벤치로 밀려나는지도 함께 알려 줘요"
       ],
-      "downloads": 184,
+      "downloads": 186,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-06T16:08:43Z",
-          "downloads": 161
+          "downloads": 163
         },
         {
           "tag": "v0.1.1-beta",
@@ -547,12 +551,12 @@ window.MOD_DATA = {
         "게임이 업데이트돼 엔진 속 칸이 바뀌면 그 기능만 알아서 꺼져요(선수 기록을 잘못 고치지 않게 확인을 더했어요)",
         "업데이트되면 게임 안에 이 카드로 바뀐 점을 알려 줘요"
       ],
-      "downloads": 169,
+      "downloads": 178,
       "versions": [
         {
           "tag": "v0.1.1-beta",
           "date": "2026-12-07T14:18:45Z",
-          "downloads": 143
+          "downloads": 152
         },
         {
           "tag": "v0.1.0-beta",

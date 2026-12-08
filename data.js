@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-08T09:36:37.191Z",
-  "total": 8471,
+  "updated": "2026-12-08T10:24:14.355Z",
+  "total": 8564,
   "mods": {
     "playtime": {
       "tag": "v0.45.1-beta",
@@ -12,12 +12,12 @@ window.MOD_DATA = {
         "다친 선수가 단톡방에서 출전·벤치·훈련 이야기를 꺼내거나 맞장구치지 않아요(대표팀에 간 선수도 같아요)",
         "다쳐 있는 동안에는 답 못 받은 DM 뒷담도, 모드를 처음 켠 뒤 첫 경기의 출전 불평 DM도 하지 않아요"
       ],
-      "downloads": 1938,
+      "downloads": 1953,
       "versions": [
         {
           "tag": "v0.45.1-beta",
           "date": "2026-12-08T02:09:30Z",
-          "downloads": 92
+          "downloads": 107
         },
         {
           "tag": "v0.45.0-beta",
@@ -207,12 +207,12 @@ window.MOD_DATA = {
         "새 '강도' 탭: 경기 일정과 의료진 부상 위험을 보고 선수별 훈련 강도(쉬기 포함)를 추천해요(기본은 추천만)",
         "새 '진행' 탭: 새 포지션·약한 발·특성 훈련이 얼마나 됐는지 주마다 적고, 끝나거나 멈추면 알려 줘요"
       ],
-      "downloads": 4870,
+      "downloads": 4906,
       "versions": [
         {
           "tag": "v0.6.12-beta",
           "date": "2026-12-07T13:34:01Z",
-          "downloads": 454
+          "downloads": 490
         },
         {
           "tag": "v0.6.11-beta",
@@ -297,12 +297,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 179,
+      "downloads": 180,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 43
+          "downloads": 44
         },
         {
           "tag": "v1.0.13",
@@ -380,12 +380,12 @@ window.MOD_DATA = {
       "notes": [
         "휴대폰 관리 화면에서 토토 소문을 끄고 켤 수 있어요(게임 규칙 맨 아래)"
       ],
-      "downloads": 233,
+      "downloads": 235,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-06T14:40:52Z",
-          "downloads": 84
+          "downloads": 86
         },
         {
           "tag": "v0.3.1-beta",
@@ -428,12 +428,12 @@ window.MOD_DATA = {
       "notes": [
         "모드 켜고 끄기: 결산 창의 설정 메뉴에 \"시즌 결산: 켜짐 · 누르면 꺼요\" 줄이 생겼습니다."
       ],
-      "downloads": 640,
+      "downloads": 642,
       "versions": [
         {
           "tag": "v0.6.20",
           "date": "2026-12-06T14:21:12Z",
-          "downloads": 164
+          "downloads": 166
         },
         {
           "tag": "v0.6.19",
@@ -493,12 +493,12 @@ window.MOD_DATA = {
         "받은 편지함 목록(메시지 화면, 홈의 메시지 칸)에서 스탭 조언 줄을 안 보이게 해요",
         "새 판이 나오면 게임을 켤 때 저절로 받아요(맥 포함)"
       ],
-      "downloads": 91,
+      "downloads": 92,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-05T15:34:03Z",
-          "downloads": 91
+          "downloads": 92
         }
       ],
       "issues": {
@@ -517,12 +517,12 @@ window.MOD_DATA = {
         "주전 판정 순위표 오른쪽 위 '베스트 11'을 누르면 우리 선수가 들어간 그 팀의 예상 베스트 11을 경기장 그림으로 보여 줘요",
         "우리 선수가 들어가면 누가 벤치로 밀려나는지도 함께 알려 줘요"
       ],
-      "downloads": 207,
+      "downloads": 211,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-06T16:08:43Z",
-          "downloads": 184
+          "downloads": 188
         },
         {
           "tag": "v0.1.1-beta",
@@ -550,12 +550,12 @@ window.MOD_DATA = {
       "notes": [
         "게임패스 대응을 이어 가요: 찾는 자리를 하나라도 못 찾으면 문서 폴더에 ComplaintTuner-엔진진단.zip을 한 번 만들어요. 이 파일을 보내 주시면 고칠 수 있어요"
       ],
-      "downloads": 313,
+      "downloads": 345,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-08T09:36:17Z",
-          "downloads": 0
+          "downloads": 32
         },
         {
           "tag": "v0.1.3-beta",

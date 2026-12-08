@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-08T22:11:47.226Z",
-  "total": 9211,
+  "updated": "2026-12-08T23:36:03.652Z",
+  "total": 9230,
   "mods": {
     "playtime": {
       "tag": "v0.45.1-beta",
@@ -207,12 +207,12 @@ window.MOD_DATA = {
         "새 '강도' 탭: 경기 일정과 의료진 부상 위험을 보고 선수별 훈련 강도(쉬기 포함)를 추천해요(기본은 추천만)",
         "새 '진행' 탭: 새 포지션·약한 발·특성 훈련이 얼마나 됐는지 주마다 적고, 끝나거나 멈추면 알려 줘요"
       ],
-      "downloads": 5129,
+      "downloads": 5133,
       "versions": [
         {
           "tag": "v0.6.12-beta",
           "date": "2026-12-07T13:34:01Z",
-          "downloads": 709
+          "downloads": 713
         },
         {
           "tag": "v0.6.11-beta",
@@ -372,16 +372,23 @@ window.MOD_DATA = {
       }
     },
     "hotline": {
-      "tag": "v0.3.2-beta",
-      "date": "2026-12-06T14:40:52Z",
-      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.3.2-beta/MOTTA-FM27-Hotline-v0.3.2-beta.zip",
-      "size": 1600905,
-      "file": "MOTTA-FM27-Hotline-v0.3.2-beta.zip",
+      "tag": "v0.3.3-beta",
+      "date": "2026-12-08T23:35:36Z",
+      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.3.3-beta/MOTTA-FM27-Hotline-v0.3.3-beta.zip",
+      "size": 1612626,
+      "file": "MOTTA-FM27-Hotline-v0.3.3-beta.zip",
       "notes": [
-        "휴대폰 관리 화면에서 토토 소문을 끄고 켤 수 있어요(게임 규칙 맨 아래)"
+        "새 시즌에 휴대폰을 처음 열면 지난 시즌 구단주 평가(지킨·어긴 요구, 신뢰 등급 변화)가 떠요",
+        "지난 시즌 평가는 휴대폰 관리 화면의 '다시 보기'로 다시 볼 수 있어요",
+        "세이브를 새 이름으로 저장하면 이전 기록을 이어 받을지 구단주 대화방에서 물어요"
       ],
       "downloads": 249,
       "versions": [
+        {
+          "tag": "v0.3.3-beta",
+          "date": "2026-12-08T23:35:36Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-06T14:40:52Z",
@@ -428,12 +435,12 @@ window.MOD_DATA = {
       "notes": [
         "모드 켜고 끄기: 결산 창의 설정 메뉴에 \"시즌 결산: 켜짐 · 누르면 꺼요\" 줄이 생겼습니다."
       ],
-      "downloads": 665,
+      "downloads": 666,
       "versions": [
         {
           "tag": "v0.6.20",
           "date": "2026-12-06T14:21:12Z",
-          "downloads": 189
+          "downloads": 190
         },
         {
           "tag": "v0.6.19",
@@ -517,12 +524,12 @@ window.MOD_DATA = {
         "주전 판정 순위표 오른쪽 위 '베스트 11'을 누르면 우리 선수가 들어간 그 팀의 예상 베스트 11을 경기장 그림으로 보여 줘요",
         "우리 선수가 들어가면 누가 벤치로 밀려나는지도 함께 알려 줘요"
       ],
-      "downloads": 247,
+      "downloads": 248,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-06T16:08:43Z",
-          "downloads": 224
+          "downloads": 225
         },
         {
           "tag": "v0.1.1-beta",
@@ -550,12 +557,12 @@ window.MOD_DATA = {
       "notes": [
         "게임패스 대응을 이어 가요: 찾는 자리를 하나라도 못 찾으면 문서 폴더에 ComplaintTuner-엔진진단.zip을 한 번 만들어요. 이 파일을 보내 주시면 고칠 수 있어요"
       ],
-      "downloads": 576,
+      "downloads": 589,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-08T09:36:17Z",
-          "downloads": 263
+          "downloads": 276
         },
         {
           "tag": "v0.1.3-beta",

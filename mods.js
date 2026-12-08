@@ -148,7 +148,7 @@ window.MODS = [
       "에이전트가 재계약을 다시 조르러 오는 간격을 늘립니다(효과 확인 중). 봐주는 날수와 정도는 모두 설정 창에서 바꿀 수 있습니다."
     ],
     opens: "Ctrl + Shift + B", needs: "BepInEx be.788 이상, 윈도우판",
-    compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "상관없음" }
+    compat: { steam: "ok", gamepass: "no", mac: "no", lang: "상관없음" }
   }
 ];
 

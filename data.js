@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-08T23:36:03.652Z",
-  "total": 9230,
+  "updated": "2026-12-09T00:33:48.641Z",
+  "total": 9254,
   "mods": {
     "playtime": {
       "tag": "v0.45.1-beta",
@@ -12,12 +12,12 @@ window.MOD_DATA = {
         "다친 선수가 단톡방에서 출전·벤치·훈련 이야기를 꺼내거나 맞장구치지 않아요(대표팀에 간 선수도 같아요)",
         "다쳐 있는 동안에는 답 못 받은 DM 뒷담도, 모드를 처음 켠 뒤 첫 경기의 출전 불평 DM도 하지 않아요"
       ],
-      "downloads": 2053,
+      "downloads": 2055,
       "versions": [
         {
           "tag": "v0.45.1-beta",
           "date": "2026-12-08T02:09:30Z",
-          "downloads": 206
+          "downloads": 208
         },
         {
           "tag": "v0.45.0-beta",
@@ -197,22 +197,27 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.6.12-beta",
-      "date": "2026-12-07T13:34:01Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.6.12-beta/MOTTA-FM27-ChoreButler-v0.6.12-beta.zip",
-      "size": 1473449,
-      "file": "MOTTA-FM27-ChoreButler-v0.6.12-beta.zip",
+      "tag": "v0.6.13-beta",
+      "date": "2026-12-09T00:32:44Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.6.13-beta/MOTTA-FM27-ChoreButler-v0.6.13-beta.zip",
+      "size": 1503956,
+      "file": "MOTTA-FM27-ChoreButler-v0.6.13-beta.zip",
       "notes": [
-        "멘토 짝을 고를 때 성격을 봐요: 나쁜 성격(결단력 부족, 게으름 등)인 선수는 멘토로 안 써요",
-        "새 '강도' 탭: 경기 일정과 의료진 부상 위험을 보고 선수별 훈련 강도(쉬기 포함)를 추천해요(기본은 추천만)",
-        "새 '진행' 탭: 새 포지션·약한 발·특성 훈련이 얼마나 됐는지 주마다 적고, 끝나거나 멈추면 알려 줘요"
+        "개인 훈련 탭에 '추가 집중 규칙' 카드: 나이·포지션별로 추가 집중을 고르고, 역할 약점을 알아서 골라 줘요",
+        "'20세 이하 추가 집중' 칸은 규칙 카드 첫 줄로 옮겨졌어요 · 능력치 이름을 한국어판 게임 표기에 맞췄어요",
+        "스카우트 폐기 조건이 늘었어요: 나이, 포지션, 예상 몸값으로도 폐기할 수 있어요(기본은 꺼짐)"
       ],
-      "downloads": 5133,
+      "downloads": 5139,
       "versions": [
+        {
+          "tag": "v0.6.13-beta",
+          "date": "2026-12-09T00:32:44Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.6.12-beta",
           "date": "2026-12-07T13:34:01Z",
-          "downloads": 713
+          "downloads": 719
         },
         {
           "tag": "v0.6.11-beta",
@@ -297,12 +302,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 191,
+      "downloads": 193,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 55
+          "downloads": 57
         },
         {
           "tag": "v1.0.13",
@@ -382,12 +387,12 @@ window.MOD_DATA = {
         "지난 시즌 평가는 휴대폰 관리 화면의 '다시 보기'로 다시 볼 수 있어요",
         "세이브를 새 이름으로 저장하면 이전 기록을 이어 받을지 구단주 대화방에서 물어요"
       ],
-      "downloads": 249,
+      "downloads": 256,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-08T23:35:36Z",
-          "downloads": 0
+          "downloads": 7
         },
         {
           "tag": "v0.3.2-beta",
@@ -524,12 +529,12 @@ window.MOD_DATA = {
         "주전 판정 순위표 오른쪽 위 '베스트 11'을 누르면 우리 선수가 들어간 그 팀의 예상 베스트 11을 경기장 그림으로 보여 줘요",
         "우리 선수가 들어가면 누가 벤치로 밀려나는지도 함께 알려 줘요"
       ],
-      "downloads": 248,
+      "downloads": 249,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-06T16:08:43Z",
-          "downloads": 225
+          "downloads": 226
         },
         {
           "tag": "v0.1.1-beta",
@@ -557,12 +562,12 @@ window.MOD_DATA = {
       "notes": [
         "게임패스 대응을 이어 가요: 찾는 자리를 하나라도 못 찾으면 문서 폴더에 ComplaintTuner-엔진진단.zip을 한 번 만들어요. 이 파일을 보내 주시면 고칠 수 있어요"
       ],
-      "downloads": 589,
+      "downloads": 595,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-08T09:36:17Z",
-          "downloads": 276
+          "downloads": 282
         },
         {
           "tag": "v0.1.3-beta",

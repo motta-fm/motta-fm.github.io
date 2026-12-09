@@ -199,6 +199,12 @@ code{font-family:inherit;background:var(--cell);border:1px solid var(--line);pad
 .faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .faq .a{padding:0 20px 18px;color:var(--dim);max-width:52em;font-size:15px}
 
+/* 후원 */
+.support .body{padding:20px 20px 22px}
+.support .body p{color:var(--dim);font-size:15px;max-width:52em}
+.support .acts{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.support .ways{margin-top:12px;font-size:13.5px;color:var(--faint)}
+
 footer{padding:40px 0 56px;color:var(--faint);font-size:13.5px}
 footer p+p{margin-top:4px}
 footer p.why{color:var(--dim);margin-bottom:10px}
@@ -262,6 +268,7 @@ footer p.why{color:var(--dim);margin-bottom:10px}
         <a href="#compat">내 게임에서 되나요</a>
         <a href="#install">처음 설치할 때</a>
         <a href="#faq">자주 묻는 것</a>
+        <a href="#support">후원하기</a>
         <a href="stats.html">받은 횟수 · 버그 제보</a>
         <a href="https://github.com/wakoop" target="_blank" rel="noopener">GitHub</a>
       </nav>
@@ -317,6 +324,19 @@ footer p.why{color:var(--dim);margin-bottom:10px}
       <section class="panel faq" id="faq">
         <header><h2>자주 묻는 것</h2></header>
         <div id="faqList"></div>
+      </section>
+
+      <!-- 후원 링크: 아래 두 href의 "아이디"만 본인 것으로 바꾸면 된다 -->
+      <section class="panel support" id="support">
+        <header><h2>후원하기</h2><span>안 해도 모든 모드는 무료입니다</span></header>
+        <div class="body">
+          <p>모드가 쓸 만했다면 커피 한 잔 값으로 응원해 주세요. 후원은 다음 업데이트를 만드는 데 큰 힘이 됩니다.</p>
+          <div class="acts">
+            <a class="btn btn-main" href="https://toon.at/donate/아이디" target="_blank" rel="noopener">투네이션으로 후원</a>
+            <a class="btn btn-sub" href="https://toss.me/아이디" target="_blank" rel="noopener">토스로 송금</a>
+          </div>
+          <p class="ways">투네이션: 카드 · 문화상품권 등 &nbsp;·&nbsp; 토스: 계좌 송금, 수수료 없음</p>
+        </div>
       </section>
 
       <footer>

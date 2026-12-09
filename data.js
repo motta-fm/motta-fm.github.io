@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-09T00:33:48.641Z",
-  "total": 9254,
+  "updated": "2026-12-09T00:59:12.638Z",
+  "total": 9278,
   "mods": {
     "playtime": {
       "tag": "v0.45.1-beta",
@@ -12,12 +12,12 @@ window.MOD_DATA = {
         "다친 선수가 단톡방에서 출전·벤치·훈련 이야기를 꺼내거나 맞장구치지 않아요(대표팀에 간 선수도 같아요)",
         "다쳐 있는 동안에는 답 못 받은 DM 뒷담도, 모드를 처음 켠 뒤 첫 경기의 출전 불평 DM도 하지 않아요"
       ],
-      "downloads": 2055,
+      "downloads": 2056,
       "versions": [
         {
           "tag": "v0.45.1-beta",
           "date": "2026-12-08T02:09:30Z",
-          "downloads": 208
+          "downloads": 209
         },
         {
           "tag": "v0.45.0-beta",
@@ -207,12 +207,12 @@ window.MOD_DATA = {
         "'20세 이하 추가 집중' 칸은 규칙 카드 첫 줄로 옮겨졌어요 · 능력치 이름을 한국어판 게임 표기에 맞췄어요",
         "스카우트 폐기 조건이 늘었어요: 나이, 포지션, 예상 몸값으로도 폐기할 수 있어요(기본은 꺼짐)"
       ],
-      "downloads": 5139,
+      "downloads": 5156,
       "versions": [
         {
           "tag": "v0.6.13-beta",
           "date": "2026-12-09T00:32:44Z",
-          "downloads": 0
+          "downloads": 16
         },
         {
           "tag": "v0.6.12-beta",
@@ -282,7 +282,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 183
+          "downloads": 184
         }
       ],
       "issues": {
@@ -302,7 +302,7 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 193,
+      "downloads": 194,
       "versions": [
         {
           "tag": "v1.0.14",
@@ -362,7 +362,7 @@ window.MOD_DATA = {
         {
           "tag": "v1.0.3",
           "date": "2026-11-29T01:05:15Z",
-          "downloads": 17
+          "downloads": 18
         },
         {
           "tag": "v1.0.1",
@@ -432,16 +432,23 @@ window.MOD_DATA = {
       }
     },
     "recap": {
-      "tag": "v0.6.20",
-      "date": "2026-12-06T14:21:12Z",
-      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v0.6.20/fm27-season-recap-kr-v0.6.20-release.zip",
-      "size": 2469337,
-      "file": "fm27-season-recap-kr-v0.6.20-release.zip",
+      "tag": "v0.6.24",
+      "date": "2026-12-09T00:58:42Z",
+      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v0.6.24/fm27-season-recap-kr-v0.6.24-release.zip",
+      "size": 2496246,
+      "file": "fm27-season-recap-kr-v0.6.24-release.zip",
       "notes": [
-        "모드 켜고 끄기: 결산 창의 설정 메뉴에 \"시즌 결산: 켜짐 · 누르면 꺼요\" 줄이 생겼습니다."
+        "커리어 연대기: 결산 창 위쪽 지난 결산 목록에 \"커리어 연대기\" 버튼이 생겼습니다.",
+        "맨 위 요약: 거쳐 온 구단을 엠블럼과 함께 보여 주고, 시즌 수, 구단 수, 우승 수, 최고 리그 순위, 리그 승점 합계를 나란히 적습니다.",
+        "트로피 진열장: 그동안 딴 트로피를 큰 그림과 \"대회 이름 ×횟수\"로 모아 보여 줍니다."
       ],
       "downloads": 666,
       "versions": [
+        {
+          "tag": "v0.6.24",
+          "date": "2026-12-09T00:58:42Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.6.20",
           "date": "2026-12-06T14:21:12Z",
@@ -529,12 +536,12 @@ window.MOD_DATA = {
         "주전 판정 순위표 오른쪽 위 '베스트 11'을 누르면 우리 선수가 들어간 그 팀의 예상 베스트 11을 경기장 그림으로 보여 줘요",
         "우리 선수가 들어가면 누가 벤치로 밀려나는지도 함께 알려 줘요"
       ],
-      "downloads": 249,
+      "downloads": 251,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-06T16:08:43Z",
-          "downloads": 226
+          "downloads": 228
         },
         {
           "tag": "v0.1.1-beta",
@@ -562,12 +569,12 @@ window.MOD_DATA = {
       "notes": [
         "게임패스 대응을 이어 가요: 찾는 자리를 하나라도 못 찾으면 문서 폴더에 ComplaintTuner-엔진진단.zip을 한 번 만들어요. 이 파일을 보내 주시면 고칠 수 있어요"
       ],
-      "downloads": 595,
+      "downloads": 598,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-08T09:36:17Z",
-          "downloads": 282
+          "downloads": 285
         },
         {
           "tag": "v0.1.3-beta",

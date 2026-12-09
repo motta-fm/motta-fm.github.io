@@ -1,19 +1,23 @@
 window.MOD_DATA = {
-  "updated": "2026-12-09T22:27:25.190Z",
-  "total": 10579,
+  "updated": "2026-12-09T22:52:05.442Z",
+  "total": 10588,
   "mods": {
     "playtime": {
-      "tag": "v0.45.1-beta",
-      "date": "2026-12-08T02:09:30Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.45.1-beta/MOTTA-FM27-PlaytimeChat-v0.45.1-beta.zip",
-      "size": 2284412,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.45.1-beta.zip",
+      "tag": "v0.45.2-beta",
+      "date": "2026-12-09T22:51:21Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.45.2-beta/MOTTA-FM27-PlaytimeChat-v0.45.2-beta.zip",
+      "size": 2285235,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.45.2-beta.zip",
       "notes": [
-        "다친 선수가 단톡방에서 출전·벤치·훈련 이야기를 꺼내거나 맞장구치지 않아요(대표팀에 간 선수도 같아요)",
-        "다쳐 있는 동안에는 답 못 받은 DM 뒷담도, 모드를 처음 켠 뒤 첫 경기의 출전 불평 DM도 하지 않아요"
+        "27.2.0 패치 대응: 게임 업데이트로 바뀐 엔진 자리를 새로 찾아 숨은 값(출전 점수·연속 결장·재계약 예고)을 다시 읽어요"
       ],
       "downloads": 2112,
       "versions": [
+        {
+          "tag": "v0.45.2-beta",
+          "date": "2026-12-09T22:51:21Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.45.1-beta",
           "date": "2026-12-08T02:09:30Z",
@@ -447,12 +451,12 @@ window.MOD_DATA = {
         "맨 위 요약: 거쳐 온 구단을 엠블럼과 함께 보여 주고, 시즌 수, 구단 수, 우승 수, 최고 리그 순위, 리그 승점 합계를 나란히 적습니다.",
         "트로피 진열장: 그동안 딴 트로피를 큰 그림과 \"대회 이름 ×횟수\"로 모아 보여 줍니다."
       ],
-      "downloads": 800,
+      "downloads": 802,
       "versions": [
         {
           "tag": "v0.6.24",
           "date": "2026-12-09T00:58:42Z",
-          "downloads": 131
+          "downloads": 133
         },
         {
           "tag": "v0.6.20",
@@ -574,12 +578,12 @@ window.MOD_DATA = {
       "notes": [
         "PC에 없는 드라이브(예: 빼 둔 D 드라이브)가 스팀 목록에 남아 있으면 설치가 처음부터 멈추던 문제를 고쳤어요"
       ],
-      "downloads": 958,
+      "downloads": 965,
       "versions": [
         {
           "tag": "v0.1.5-beta",
           "date": "2026-12-09T09:01:19Z",
-          "downloads": 280
+          "downloads": 287
         },
         {
           "tag": "v0.1.4-beta",

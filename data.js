@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-09T02:15:26.623Z",
-  "total": 9356,
+  "updated": "2026-12-09T04:48:34.479Z",
+  "total": 9501,
   "mods": {
     "playtime": {
       "tag": "v0.45.1-beta",
@@ -12,12 +12,12 @@ window.MOD_DATA = {
         "다친 선수가 단톡방에서 출전·벤치·훈련 이야기를 꺼내거나 맞장구치지 않아요(대표팀에 간 선수도 같아요)",
         "다쳐 있는 동안에는 답 못 받은 DM 뒷담도, 모드를 처음 켠 뒤 첫 경기의 출전 불평 DM도 하지 않아요"
       ],
-      "downloads": 2058,
+      "downloads": 2063,
       "versions": [
         {
           "tag": "v0.45.1-beta",
           "date": "2026-12-08T02:09:30Z",
-          "downloads": 211
+          "downloads": 216
         },
         {
           "tag": "v0.45.0-beta",
@@ -207,17 +207,17 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 5201,
+      "downloads": 5285,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 0
+          "downloads": 80
         },
         {
           "tag": "v0.6.13-beta",
           "date": "2026-12-09T00:32:44Z",
-          "downloads": 61
+          "downloads": 64
         },
         {
           "tag": "v0.6.12-beta",
@@ -287,7 +287,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 184
+          "downloads": 185
         }
       ],
       "issues": {
@@ -307,12 +307,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 194,
+      "downloads": 195,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 57
+          "downloads": 58
         },
         {
           "tag": "v1.0.13",
@@ -392,12 +392,12 @@ window.MOD_DATA = {
         "지난 시즌 평가는 휴대폰 관리 화면의 '다시 보기'로 다시 볼 수 있어요",
         "세이브를 새 이름으로 저장하면 이전 기록을 이어 받을지 구단주 대화방에서 물어요"
       ],
-      "downloads": 258,
+      "downloads": 269,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-08T23:35:36Z",
-          "downloads": 9
+          "downloads": 20
         },
         {
           "tag": "v0.3.2-beta",
@@ -447,12 +447,12 @@ window.MOD_DATA = {
         "맨 위 요약: 거쳐 온 구단을 엠블럼과 함께 보여 주고, 시즌 수, 구단 수, 우승 수, 최고 리그 순위, 리그 승점 합계를 나란히 적습니다.",
         "트로피 진열장: 그동안 딴 트로피를 큰 그림과 \"대회 이름 ×횟수\"로 모아 보여 줍니다."
       ],
-      "downloads": 677,
+      "downloads": 694,
       "versions": [
         {
           "tag": "v0.6.24",
           "date": "2026-12-09T00:58:42Z",
-          "downloads": 8
+          "downloads": 25
         },
         {
           "tag": "v0.6.20",
@@ -517,12 +517,12 @@ window.MOD_DATA = {
         "받은 편지함 목록(메시지 화면, 홈의 메시지 칸)에서 스탭 조언 줄을 안 보이게 해요",
         "새 판이 나오면 게임을 켤 때 저절로 받아요(맥 포함)"
       ],
-      "downloads": 101,
+      "downloads": 102,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-05T15:34:03Z",
-          "downloads": 101
+          "downloads": 102
         }
       ],
       "issues": {
@@ -541,12 +541,12 @@ window.MOD_DATA = {
         "주전 판정 순위표 오른쪽 위 '베스트 11'을 누르면 우리 선수가 들어간 그 팀의 예상 베스트 11을 경기장 그림으로 보여 줘요",
         "우리 선수가 들어가면 누가 벤치로 밀려나는지도 함께 알려 줘요"
       ],
-      "downloads": 252,
+      "downloads": 255,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-06T16:08:43Z",
-          "downloads": 229
+          "downloads": 232
         },
         {
           "tag": "v0.1.1-beta",
@@ -574,12 +574,12 @@ window.MOD_DATA = {
       "notes": [
         "게임패스 대응을 이어 가요: 찾는 자리를 하나라도 못 찾으면 문서 폴더에 ComplaintTuner-엔진진단.zip을 한 번 만들어요. 이 파일을 보내 주시면 고칠 수 있어요"
       ],
-      "downloads": 615,
+      "downloads": 638,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-08T09:36:17Z",
-          "downloads": 302
+          "downloads": 325
         },
         {
           "tag": "v0.1.3-beta",

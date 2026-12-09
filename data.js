@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-09T00:59:12.638Z",
-  "total": 9278,
+  "updated": "2026-12-09T01:37:44.458Z",
+  "total": 9315,
   "mods": {
     "playtime": {
       "tag": "v0.45.1-beta",
@@ -207,12 +207,12 @@ window.MOD_DATA = {
         "'20세 이하 추가 집중' 칸은 규칙 카드 첫 줄로 옮겨졌어요 · 능력치 이름을 한국어판 게임 표기에 맞췄어요",
         "스카우트 폐기 조건이 늘었어요: 나이, 포지션, 예상 몸값으로도 폐기할 수 있어요(기본은 꺼짐)"
       ],
-      "downloads": 5156,
+      "downloads": 5178,
       "versions": [
         {
           "tag": "v0.6.13-beta",
           "date": "2026-12-09T00:32:44Z",
-          "downloads": 16
+          "downloads": 38
         },
         {
           "tag": "v0.6.12-beta",
@@ -442,22 +442,22 @@ window.MOD_DATA = {
         "맨 위 요약: 거쳐 온 구단을 엠블럼과 함께 보여 주고, 시즌 수, 구단 수, 우승 수, 최고 리그 순위, 리그 승점 합계를 나란히 적습니다.",
         "트로피 진열장: 그동안 딴 트로피를 큰 그림과 \"대회 이름 ×횟수\"로 모아 보여 줍니다."
       ],
-      "downloads": 666,
+      "downloads": 673,
       "versions": [
         {
           "tag": "v0.6.24",
           "date": "2026-12-09T00:58:42Z",
-          "downloads": 0
+          "downloads": 4
         },
         {
           "tag": "v0.6.20",
           "date": "2026-12-06T14:21:12Z",
-          "downloads": 190
+          "downloads": 192
         },
         {
           "tag": "v0.6.19",
           "date": "2026-12-05T13:34:20Z",
-          "downloads": 169
+          "downloads": 170
         },
         {
           "tag": "v0.6.18",
@@ -536,12 +536,12 @@ window.MOD_DATA = {
         "주전 판정 순위표 오른쪽 위 '베스트 11'을 누르면 우리 선수가 들어간 그 팀의 예상 베스트 11을 경기장 그림으로 보여 줘요",
         "우리 선수가 들어가면 누가 벤치로 밀려나는지도 함께 알려 줘요"
       ],
-      "downloads": 251,
+      "downloads": 252,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-06T16:08:43Z",
-          "downloads": 228
+          "downloads": 229
         },
         {
           "tag": "v0.1.1-beta",
@@ -569,12 +569,12 @@ window.MOD_DATA = {
       "notes": [
         "게임패스 대응을 이어 가요: 찾는 자리를 하나라도 못 찾으면 문서 폴더에 ComplaintTuner-엔진진단.zip을 한 번 만들어요. 이 파일을 보내 주시면 고칠 수 있어요"
       ],
-      "downloads": 598,
+      "downloads": 605,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-08T09:36:17Z",
-          "downloads": 285
+          "downloads": 292
         },
         {
           "tag": "v0.1.3-beta",

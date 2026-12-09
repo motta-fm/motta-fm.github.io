@@ -58,17 +58,26 @@ a{color:var(--blue);text-underline-offset:3px}
 /* 오른쪽 */
 .main{min-width:0}
 .inner{max-width:1240px;padding:0 48px}
-.top{padding:48px 0 40px;border-bottom:1px solid var(--line)}
-.top h1{font-size:42px;font-weight:700;line-height:1.25;letter-spacing:-.015em}
-.top p{margin-top:12px;color:var(--dim);font-size:17px;max-width:40em}
-.top p.why{margin-top:8px;color:var(--faint);font-size:15px;max-width:none}
-.top p.why span{white-space:nowrap}
-.top .acts{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.top{padding:56px 0 44px;border-bottom:1px solid var(--line)}
+/* 3초 테스트: 처음 보이는 것은 큰 제목 한 줄 → 짧은 설명 한 줄 → 버튼. 나머지는 그 아래로 */
+.top .eyebrow{font-size:14.5px;font-weight:600;color:var(--blue);letter-spacing:.02em}
+.top h1{margin-top:10px;font-size:54px;font-weight:800;line-height:1.18;letter-spacing:-.025em}
+.top p.sub{margin-top:16px;color:var(--dim);font-size:18.5px;max-width:36em}
+.top p.sub b{color:var(--text);font-weight:600}
+.top .acts{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .top .count{margin-left:8px;color:var(--faint);font-size:15px}
+.top .count a{color:var(--dim)}
+.top .count a:hover{color:var(--blue)}
+.cards-h{margin-top:40px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.cards-h h2{font-size:15px;font-weight:700}
+.cards-h span{font-size:13.5px;color:var(--faint)}
 
 .btn{display:inline-flex;align-items:center;gap:9px;font:inherit;font-size:15px;font-weight:600;line-height:1;padding:13px 18px;border-radius:6px;border:1px solid transparent;cursor:pointer;text-decoration:none}
 .btn-main{background:var(--blue-chip);color:#D6E8FF;border-color:rgba(115,179,255,.35)}
 .btn-main:hover{background:var(--blue-chip-on)}
+/* 첫 화면의 큰 버튼 하나만 꽉 찬 파랑: 눈이 가장 먼저 가는 버튼 */
+.btn-hero{background:var(--blue);color:#0B1A2C;border-color:var(--blue);font-size:16.5px;font-weight:700;padding:16px 24px}
+.btn-hero:hover{background:#8FC2FF}
 .btn-sub{background:var(--cell);color:var(--text);border-color:var(--line-strong)}
 .btn-sub:hover{background:#2E2E2E}
 .btn svg{width:16px;height:16px}
@@ -80,14 +89,15 @@ a{color:var(--blue);text-underline-offset:3px}
 .panel > header span{font-size:13.5px;color:var(--faint)}
 
 /* 모드 한눈에 (모드 창 부분만 자른 작은 그림) */
-.cards{margin-top:32px;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.cards{margin-top:12px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;color:var(--text);text-decoration:none;transition:border-color .15s,transform .15s}
 .card:hover{border-color:var(--line-strong);transform:translateY(-2px)}
 .card[aria-current="true"]{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue) inset}
 .card .th{aspect-ratio:16/10;background:#121212;overflow:hidden;border-bottom:1px solid var(--line)}
 .card img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
-.card b{padding:10px 12px 0;font-size:14.5px;font-weight:600;line-height:1.35}
-.card small{padding:2px 12px 11px;color:var(--faint);font-size:12.5px;font-variant-numeric:tabular-nums}
+.card b{padding:11px 14px 0;font-size:15px;font-weight:700;line-height:1.35}
+.card .tag{padding:3px 14px 0;color:var(--dim);font-size:13.5px;line-height:1.45}
+.card small{margin-top:auto;padding:6px 14px 12px;color:var(--faint);font-size:12.5px;font-variant-numeric:tabular-nums}
 @media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 
 /* 모드 자세히 */
@@ -133,6 +143,21 @@ dialog.zoom .bar button:hover{background:#2E2E2E}
 .facts dt{color:var(--faint)} .facts dd{color:var(--dim)}
 .detail .acts{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
 .file{margin-top:8px;font-size:13.5px;color:var(--faint)}
+.also{border-top:1px solid var(--line);padding:18px 20px 20px;background:#191919}
+.also-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.also-h h4{font-size:15px;font-weight:700}
+.also-h span{font-size:13.5px;color:var(--faint)}
+.also ul{margin-top:12px;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.also li{display:flex;align-items:center;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px 10px 10px}
+.also li:hover{border-color:var(--line-strong)}
+.also .go{display:flex;align-items:center;gap:14px;flex:1;min-width:0;color:var(--text);text-decoration:none}
+.also .go img{flex:none;width:112px;aspect-ratio:16/10;object-fit:cover;border-radius:5px;border:1px solid var(--line);background:#121212}
+.also .go b{display:block;font-size:15px;font-weight:700}
+.also .go span span{display:block;font-size:13.5px;color:var(--dim);line-height:1.45}
+.also .go:hover b{color:var(--blue)}
+.also .btn{flex:none;padding:10px 14px;font-size:14px}
+.also .all{margin-top:12px;font-size:14px;color:var(--faint);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.also .all button{background:none;border:0;padding:0;font:inherit;color:var(--blue);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .pager{display:flex;justify-content:space-between;border-top:1px solid var(--line);font-size:14.5px}
 .pager button{flex:1;background:none;border:0;color:var(--dim);font:inherit;padding:12px 20px;cursor:pointer;text-align:left}
 .pager button + button{text-align:right;border-left:1px solid var(--line)}
@@ -176,6 +201,7 @@ code{font-family:inherit;background:var(--cell);border:1px solid var(--line);pad
 
 footer{padding:40px 0 56px;color:var(--faint);font-size:13.5px}
 footer p+p{margin-top:4px}
+footer p.why{color:var(--dim);margin-bottom:10px}
 
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#2A2A2A;border:1px solid var(--line-strong);color:var(--text);padding:12px 16px;border-radius:6px;font-size:15px;max-width:92vw;opacity:0;pointer-events:none;transition:opacity .2s}
 .toast.on{opacity:1}
@@ -194,9 +220,12 @@ footer p+p{margin-top:4px}
   .inner{padding:0 18px}
   .panel{scroll-margin-top:124px}
   .top{padding:30px 0 28px}
-  .top h1{font-size:31px}
+  .top h1{font-size:32px}
+  .top p.sub{font-size:16px}
+  .btn-hero{width:100%;justify-content:center}
   .top .count{margin:6px 0 0;width:100%}
-  .cards{grid-template-columns:repeat(5,58%);overflow-x:auto;scroll-snap-type:x mandatory;margin:24px -18px 0;padding:0 18px 4px;scroll-padding:0 18px;scrollbar-width:none}
+  .cards-h{margin-top:28px}
+  .cards{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x mandatory;margin:12px -18px 0;padding:0 18px 4px;scroll-padding:0 18px;scrollbar-width:none}
   .card{scroll-snap-align:start}
   .detail{grid-template-columns:1fr}
   .shot{border-right:0;border-bottom:1px solid var(--line)}
@@ -204,6 +233,8 @@ footer p+p{margin-top:4px}
   .thumbs button{width:88px}
   .detail .info{padding:22px 18px}
   .detail h3{font-size:24px}
+  .also ul{grid-template-columns:1fr}
+  .also .go img{width:84px}
   .steps{grid-template-columns:1fr}
   .steps li{border-right:0;border-bottom:1px solid var(--line)}
   th,td{padding:11px 10px;font-size:14px}
@@ -240,23 +271,25 @@ footer p+p{margin-top:4px}
   <main class="main">
     <div class="inner">
       <div class="top">
-        <h1>MOTTA의 FM27 모드</h1>
-        <p>Football Manager 27에 넣어 쓰는 한국어 모드 여덟 개입니다. 받기 버튼은 언제나 가장 최신판을 받고, 설치한 뒤에는 게임을 켤 때 스스로 업데이트됩니다.</p>
-        <p class="why">에펨하다가 "이거 있으면 좋겠다" 싶어서 AI한테 "해 줘" 하며 만들기 시작한 모드 모음입니다. <span>— MOTTA</span></p>
+        <p class="eyebrow">MOTTA의 FM27 모드</p>
+        <h1>FM27을 더 편하게 만드는<br>한국어 모드 8개</h1>
+        <p class="sub">하나만 깔아 봤다면 나머지도 똑같습니다. <b>압축 풀고 설치 파일 한 번</b>, 그다음부터는 게임을 켤 때 알아서 최신판이 됩니다.</p>
         <div class="acts">
-          <button class="btn btn-main" id="getAll">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-            모두 받기
+          <button class="btn btn-hero" id="getAll">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+            8개 모두 받기
           </button>
           <a class="btn btn-sub" href="#install">설치 순서 보기</a>
           <span class="count" id="count"></span>
         </div>
+        <div class="cards-h"><h2>하나씩 골라 보기</h2><span>누르면 아래에서 화면과 설명을 봅니다</span></div>
         <nav class="cards" id="cards" aria-label="모드 한눈에"></nav>
       </div>
 
       <section class="panel" id="modPanel" aria-live="polite">
         <header><h2 id="panelTitle">모드</h2><span id="panelPos"></span></header>
         <div class="detail" id="detail"></div>
+        <div class="also" id="also"></div>
         <div class="pager"><button id="prev"></button><button id="next"></button></div>
       </section>
 
@@ -287,6 +320,7 @@ footer p+p{margin-top:4px}
       </section>
 
       <footer>
+        <p class="why">에펨하다가 "이거 있으면 좋겠다" 싶어서 AI한테 "해 줘" 하며 만들기 시작한 모드 모음입니다.</p>
         <p>만든 사람 MOTTA. 문제가 생기면 모드마다 있는 버그 제보로 알려 주세요.</p>
         <p>Football Manager는 Sports Interactive의 상표입니다. 이 모드들은 공식 제품이 아닙니다.</p>
       </footer>
@@ -323,9 +357,14 @@ const big = f => `${IMG}${f}.webp`;
 const tiny = f => `${IMG}${f}-400.webp`;
 const imgTag = (s, extra = "") => `<img src="${big(s.f)}" srcset="${tiny(s.f)} 400w, ${IMG}${s.f}-800.webp 800w, ${big(s.f)} 1600w" sizes="(max-width:900px) 100vw, 720px" alt="${esc(s.alt)}"${s.pos ? ` style="object-position:${s.pos}"` : ""}${extra}>`;
 
+// 카드: 이름, 무엇을 해 주는지 한 줄, 받은 횟수(다른 사람도 받았다는 신호)
+const dlOf = id => window.MOD_DATA && MOD_DATA.mods && MOD_DATA.mods[id] && MOD_DATA.mods[id].downloads;
 document.getElementById("cards").innerHTML = MODS.map(m => {
-  return `<a class="card" href="#${m.id}" data-id="${m.id}"><span class="th"><img src="${IMG}card-${m.id}-400.webp" srcset="${IMG}card-${m.id}-400.webp 400w, ${IMG}card-${m.id}.webp 800w" sizes="(max-width:900px) 58vw, 220px" alt="" loading="lazy"></span><b>${esc(m.name)}</b><small data-v>${esc(m.opens.split(",")[0])}</small></a>`;
+  const n = dlOf(m.id);
+  return `<a class="card" href="#${m.id}" data-id="${m.id}"><span class="th"><img src="${IMG}card-${m.id}-400.webp" srcset="${IMG}card-${m.id}-400.webp 400w, ${IMG}card-${m.id}.webp 800w" sizes="(max-width:900px) 62vw, 290px" alt="" loading="lazy"></span><b>${esc(m.name)}</b><span class="tag">${esc(m.tag || m.line)}</span><small>${n ? `${fmt.num(n)}번 받음` : "&nbsp;"}</small></a>`;
 }).join("");
+const byId = id => MODS.find(x => x.id === id);
+const dlUrl = m => (info[m.id] && info[m.id].url) || `${base(m)}/releases/latest`;
 
 let cur = 0, shot = 0;
 function setShot(j) {
@@ -361,12 +400,20 @@ function show(i, scroll) {
       ${d && d.notes.length ? `<div class="news"><b>이번 판에서 바뀐 것</b><ul>${featureFirst(d.notes).slice(0, 2).map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
       <dl class="facts"><dt>여는 법</dt><dd>${esc(m.opens)}</dd><dt>필요한 것</dt><dd>${esc(m.needs)}</dd></dl>
       <div class="acts">
-        <a class="btn btn-main" href="${dl}">${d && d.size ? `받기 (${fmt.mb(d.size)})` : "받기"}</a>
+        <a class="btn btn-main" href="${dl}" data-get="${m.id}">${d && d.size ? `받기 (${fmt.mb(d.size)})` : "받기"}</a>
         <a class="btn btn-sub" href="${base(m)}#readme" target="_blank" rel="noopener">설치 안내</a>
         <a class="btn btn-sub" href="${base(m)}/issues/new/choose" target="_blank" rel="noopener">버그 제보</a>
       </div>
       ${d && d.file ? `<p class="file">${esc(d.file)}</p>` : ""}
     </div>`;
+  // 같이 쓰면 좋은 모드 둘: 이 모드를 보러 온 사람이 다른 모드도 받게
+  const al = (m.also || []).map(a => ({ m: byId(a.id), why: a.why })).filter(a => a.m);
+  document.getElementById("also").hidden = !al.length;
+  document.getElementById("also").innerHTML = al.length ? `
+    <div class="also-h"><h4>이 모드와 같이 쓰면 좋은 모드</h4><span>설치 방법이 같아서 한 번에 넣을 수 있습니다</span></div>
+    <ul>${al.map(a => `<li><a class="go" href="#${a.m.id}"><img src="${IMG}card-${a.m.id}-400.webp" alt="" loading="lazy"><span><b>${esc(a.m.name)}</b><span>${esc(a.why)}</span></span></a><a class="btn btn-sub" href="${dlUrl(a.m)}" data-get="${a.m.id}">받기</a></li>`).join("")}</ul>
+    <p class="all">나머지 ${MODS.length - 1}개도 필요하면 <button type="button" class="getAll2">8개 모두 받기</button></p>` : "";
+  const g2 = document.querySelector("#also .getAll2"); if (g2) g2.onclick = () => downloadAll(toast);
   const p = MODS[(cur - 1 + MODS.length) % MODS.length], n = MODS[(cur + 1) % MODS.length];
   document.getElementById("prev").textContent = "‹ " + p.name;
   document.getElementById("next").textContent = n.name + " ›";
@@ -394,6 +441,13 @@ MODS.forEach(async m => {
 Promise.all(MODS.map(m => totalDownloads(m).catch(() => null))).then(a => {
   if (a.some(x => x === null)) return;
   document.getElementById("count").innerHTML = `<a href="stats.html">지금까지 모두 ${fmt.num(a.reduce((s, x) => s + x, 0))}번 받았습니다</a>`;
+});
+// 모드 하나를 받으면: 받는 중이라고 알리고, 같이 쓰면 좋은 모드로 눈을 돌리게 한다(화면은 움직이지 않음)
+document.addEventListener("click", e => {
+  const a = e.target.closest && e.target.closest("a[data-get]");
+  if (!a) return;
+  const m = byId(a.dataset.get);
+  toast(`${m.name} 받는 중입니다. 다른 모드도 같은 방법으로 설치됩니다.`);
 });
 const toast = t => { const e = document.getElementById("toast"); e.textContent = t; e.classList.add("on"); clearTimeout(e._t); e._t = setTimeout(() => e.classList.remove("on"), 5000); };
 document.getElementById("getAll").addEventListener("click", () => downloadAll(toast));

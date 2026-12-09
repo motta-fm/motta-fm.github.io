@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-09T22:52:05.442Z",
-  "total": 10588,
+  "updated": "2026-12-09T23:00:08.470Z",
+  "total": 10592,
   "mods": {
     "playtime": {
       "tag": "v0.45.2-beta",
@@ -211,12 +211,12 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 5791,
+      "downloads": 5793,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 584
+          "downloads": 586
         },
         {
           "tag": "v0.6.13-beta",
@@ -311,12 +311,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 206,
+      "downloads": 207,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 69
+          "downloads": 70
         },
         {
           "tag": "v1.0.13",
@@ -396,12 +396,12 @@ window.MOD_DATA = {
         "지난 시즌 평가는 휴대폰 관리 화면의 '다시 보기'로 다시 볼 수 있어요",
         "세이브를 새 이름으로 저장하면 이전 기록을 이어 받을지 구단주 대화방에서 물어요"
       ],
-      "downloads": 318,
+      "downloads": 319,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-08T23:35:36Z",
-          "downloads": 69
+          "downloads": 70
         },
         {
           "tag": "v0.3.2-beta",
@@ -570,16 +570,22 @@ window.MOD_DATA = {
       }
     },
     "complaint": {
-      "tag": "v0.1.5-beta",
-      "date": "2026-12-09T09:01:19Z",
-      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.1.5-beta/MOTTA-FM27-ComplaintTuner-v0.1.5-beta.zip",
-      "size": 1340247,
-      "file": "MOTTA-FM27-ComplaintTuner-v0.1.5-beta.zip",
+      "tag": "v0.2.0-beta",
+      "date": "2026-12-09T22:59:19Z",
+      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.2.0-beta/MOTTA-FM27-ComplaintTuner-v0.2.0-beta.zip",
+      "size": 1350033,
+      "file": "MOTTA-FM27-ComplaintTuner-v0.2.0-beta.zip",
       "notes": [
-        "PC에 없는 드라이브(예: 빼 둔 D 드라이브)가 스팀 목록에 남아 있으면 설치가 처음부터 멈추던 문제를 고쳤어요"
+        "27.2.0 패치 대응: 게임 업데이트로 바뀐 엔진 자리를 새로 찾아 모든 기능이 다시 동작해요",
+        "새 기능 '징계 복귀 봐주기': 출장 정지가 끝나고 돌아온 선수는 7일 동안 벤치여도 불만이 안 쌓여요(설정에서 1~28일, 우리 구단만)"
       ],
       "downloads": 965,
       "versions": [
+        {
+          "tag": "v0.2.0-beta",
+          "date": "2026-12-09T22:59:19Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.1.5-beta",
           "date": "2026-12-09T09:01:19Z",

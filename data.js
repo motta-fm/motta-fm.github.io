@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-09T23:00:08.470Z",
-  "total": 10592,
+  "updated": "2026-12-09T23:06:11.099Z",
+  "total": 10599,
   "mods": {
     "playtime": {
       "tag": "v0.45.2-beta",
@@ -11,12 +11,12 @@ window.MOD_DATA = {
       "notes": [
         "27.2.0 패치 대응: 게임 업데이트로 바뀐 엔진 자리를 새로 찾아 숨은 값(출전 점수·연속 결장·재계약 예고)을 다시 읽어요"
       ],
-      "downloads": 2112,
+      "downloads": 2115,
       "versions": [
         {
           "tag": "v0.45.2-beta",
           "date": "2026-12-09T22:51:21Z",
-          "downloads": 0
+          "downloads": 3
         },
         {
           "tag": "v0.45.1-beta",
@@ -211,12 +211,12 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 5793,
+      "downloads": 5795,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 586
+          "downloads": 588
         },
         {
           "tag": "v0.6.13-beta",
@@ -451,12 +451,12 @@ window.MOD_DATA = {
         "맨 위 요약: 거쳐 온 구단을 엠블럼과 함께 보여 주고, 시즌 수, 구단 수, 우승 수, 최고 리그 순위, 리그 승점 합계를 나란히 적습니다.",
         "트로피 진열장: 그동안 딴 트로피를 큰 그림과 \"대회 이름 ×횟수\"로 모아 보여 줍니다."
       ],
-      "downloads": 802,
+      "downloads": 803,
       "versions": [
         {
           "tag": "v0.6.24",
           "date": "2026-12-09T00:58:42Z",
-          "downloads": 133
+          "downloads": 134
         },
         {
           "tag": "v0.6.20",
@@ -536,17 +536,21 @@ window.MOD_DATA = {
       }
     },
     "loan": {
-      "tag": "v0.2.0-beta",
-      "date": "2026-12-06T16:08:43Z",
-      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.2.0-beta/MOTTA-FM27-LoanFit-v0.2.0-beta.zip",
-      "size": 1351753,
-      "file": "MOTTA-FM27-LoanFit-v0.2.0-beta.zip",
+      "tag": "v0.3.1-beta",
+      "date": "2026-12-09T23:05:39Z",
+      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.3.1-beta/MOTTA-FM27-LoanFit-v0.3.1-beta.zip",
+      "size": 1353672,
+      "file": "MOTTA-FM27-LoanFit-v0.3.1-beta.zip",
       "notes": [
-        "주전 판정 순위표 오른쪽 위 '베스트 11'을 누르면 우리 선수가 들어간 그 팀의 예상 베스트 11을 경기장 그림으로 보여 줘요",
-        "우리 선수가 들어가면 누가 벤치로 밀려나는지도 함께 알려 줘요"
+        "게임 27.2.0에 맞춤: 임대 제의에 새로 보이는 추가 이적료 줄을 출전 약속으로 잘못 읽지 않아요"
       ],
       "downloads": 284,
       "versions": [
+        {
+          "tag": "v0.3.1-beta",
+          "date": "2026-12-09T23:05:39Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-06T16:08:43Z",
@@ -579,7 +583,7 @@ window.MOD_DATA = {
         "27.2.0 패치 대응: 게임 업데이트로 바뀐 엔진 자리를 새로 찾아 모든 기능이 다시 동작해요",
         "새 기능 '징계 복귀 봐주기': 출장 정지가 끝나고 돌아온 선수는 7일 동안 벤치여도 불만이 안 쌓여요(설정에서 1~28일, 우리 구단만)"
       ],
-      "downloads": 965,
+      "downloads": 966,
       "versions": [
         {
           "tag": "v0.2.0-beta",
@@ -589,7 +593,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.1.5-beta",
           "date": "2026-12-09T09:01:19Z",
-          "downloads": 287
+          "downloads": 288
         },
         {
           "tag": "v0.1.4-beta",

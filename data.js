@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-09T19:23:49.163Z",
-  "total": 10546,
+  "updated": "2026-12-09T22:27:25.190Z",
+  "total": 10579,
   "mods": {
     "playtime": {
       "tag": "v0.45.1-beta",
@@ -207,17 +207,17 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 5778,
+      "downloads": 5791,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 572
+          "downloads": 584
         },
         {
           "tag": "v0.6.13-beta",
           "date": "2026-12-09T00:32:44Z",
-          "downloads": 64
+          "downloads": 65
         },
         {
           "tag": "v0.6.12-beta",
@@ -447,12 +447,12 @@ window.MOD_DATA = {
         "맨 위 요약: 거쳐 온 구단을 엠블럼과 함께 보여 주고, 시즌 수, 구단 수, 우승 수, 최고 리그 순위, 리그 승점 합계를 나란히 적습니다.",
         "트로피 진열장: 그동안 딴 트로피를 큰 그림과 \"대회 이름 ×횟수\"로 모아 보여 줍니다."
       ],
-      "downloads": 794,
+      "downloads": 800,
       "versions": [
         {
           "tag": "v0.6.24",
           "date": "2026-12-09T00:58:42Z",
-          "downloads": 125
+          "downloads": 131
         },
         {
           "tag": "v0.6.20",
@@ -574,12 +574,12 @@ window.MOD_DATA = {
       "notes": [
         "PC에 없는 드라이브(예: 빼 둔 D 드라이브)가 스팀 목록에 남아 있으면 설치가 처음부터 멈추던 문제를 고쳤어요"
       ],
-      "downloads": 944,
+      "downloads": 958,
       "versions": [
         {
           "tag": "v0.1.5-beta",
           "date": "2026-12-09T09:01:19Z",
-          "downloads": 266
+          "downloads": 280
         },
         {
           "tag": "v0.1.4-beta",

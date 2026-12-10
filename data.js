@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-10T01:59:36.798Z",
-  "total": 10846,
+  "updated": "2026-12-10T02:03:52.565Z",
+  "total": 10860,
   "mods": {
     "playtime": {
       "tag": "v0.45.3-beta",
@@ -216,12 +216,12 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 5833,
+      "downloads": 5834,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 624
+          "downloads": 625
         },
         {
           "tag": "v0.6.13-beta",
@@ -456,12 +456,12 @@ window.MOD_DATA = {
         "새 표지: 구단 로고와 이름이 커지고, 이번 시즌 트로피가 큰 그림으로 한 줄에 나옵니다.",
         "우승한 트로피 구별: 시즌이 끝난 결산에서 우승하지 못한 대회의 트로피는 회색 그림자로 나옵니다."
       ],
-      "downloads": 830,
+      "downloads": 833,
       "versions": [
         {
           "tag": "v0.6.25",
           "date": "2026-12-10T00:28:51Z",
-          "downloads": 24
+          "downloads": 27
         },
         {
           "tag": "v0.6.24",
@@ -557,12 +557,12 @@ window.MOD_DATA = {
       "notes": [
         "게임 27.2.0에 맞춤: 임대 제의에 새로 보이는 추가 이적료 줄을 출전 약속으로 잘못 읽지 않아요"
       ],
-      "downloads": 319,
+      "downloads": 321,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-09T23:05:39Z",
-          "downloads": 35
+          "downloads": 37
         },
         {
           "tag": "v0.2.0-beta",
@@ -595,17 +595,17 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1040,
+      "downloads": 1048,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 0
+          "downloads": 7
         },
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-09T22:59:19Z",
-          "downloads": 74
+          "downloads": 75
         },
         {
           "tag": "v0.1.5-beta",

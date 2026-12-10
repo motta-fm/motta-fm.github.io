@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-10T01:53:44.782Z",
-  "total": 10840,
+  "updated": "2026-12-10T01:59:36.798Z",
+  "total": 10846,
   "mods": {
     "playtime": {
       "tag": "v0.45.3-beta",
@@ -11,12 +11,12 @@ window.MOD_DATA = {
       "notes": [
         "게임 27.2.0에서 메시지 목록 맨 위의 출전시간·재계약 줄이 안 나오던 것을 고쳤어요"
       ],
-      "downloads": 2156,
+      "downloads": 2158,
       "versions": [
         {
           "tag": "v0.45.3-beta",
           "date": "2026-12-10T00:09:33Z",
-          "downloads": 27
+          "downloads": 29
         },
         {
           "tag": "v0.45.2-beta",
@@ -216,12 +216,12 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 5832,
+      "downloads": 5833,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 623
+          "downloads": 624
         },
         {
           "tag": "v0.6.13-beta",
@@ -595,7 +595,7 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1037,
+      "downloads": 1040,
       "versions": [
         {
           "tag": "v0.2.1-beta",
@@ -605,7 +605,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-09T22:59:19Z",
-          "downloads": 71
+          "downloads": 74
         },
         {
           "tag": "v0.1.5-beta",

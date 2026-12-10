@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-10T00:10:16.421Z",
-  "total": 10664,
+  "updated": "2026-12-10T00:29:18.401Z",
+  "total": 10685,
   "mods": {
     "playtime": {
       "tag": "v0.45.3-beta",
@@ -11,17 +11,17 @@ window.MOD_DATA = {
       "notes": [
         "게임 27.2.0에서 메시지 목록 맨 위의 출전시간·재계약 줄이 안 나오던 것을 고쳤어요"
       ],
-      "downloads": 2127,
+      "downloads": 2133,
       "versions": [
         {
           "tag": "v0.45.3-beta",
           "date": "2026-12-10T00:09:33Z",
-          "downloads": 0
+          "downloads": 4
         },
         {
           "tag": "v0.45.2-beta",
           "date": "2026-12-09T22:51:21Z",
-          "downloads": 15
+          "downloads": 17
         },
         {
           "tag": "v0.45.1-beta",
@@ -216,12 +216,12 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 5804,
+      "downloads": 5806,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 597
+          "downloads": 599
         },
         {
           "tag": "v0.6.13-beta",
@@ -316,12 +316,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 208,
+      "downloads": 209,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 71
+          "downloads": 72
         },
         {
           "tag": "v1.0.13",
@@ -446,18 +446,23 @@ window.MOD_DATA = {
       }
     },
     "recap": {
-      "tag": "v0.6.24",
-      "date": "2026-12-09T00:58:42Z",
-      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v0.6.24/fm27-season-recap-kr-v0.6.24-release.zip",
-      "size": 2496246,
-      "file": "fm27-season-recap-kr-v0.6.24-release.zip",
+      "tag": "v0.6.25",
+      "date": "2026-12-10T00:28:51Z",
+      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v0.6.25/fm27-season-recap-kr-v0.6.25-release.zip",
+      "size": 2562551,
+      "file": "fm27-season-recap-kr-v0.6.25-release.zip",
       "notes": [
-        "커리어 연대기: 결산 창 위쪽 지난 결산 목록에 \"커리어 연대기\" 버튼이 생겼습니다.",
-        "맨 위 요약: 거쳐 온 구단을 엠블럼과 함께 보여 주고, 시즌 수, 구단 수, 우승 수, 최고 리그 순위, 리그 승점 합계를 나란히 적습니다.",
-        "트로피 진열장: 그동안 딴 트로피를 큰 그림과 \"대회 이름 ×횟수\"로 모아 보여 줍니다."
+        "한눈에 보이는 결산 화면: 모든 페이지가 가장 중요한 내용부터 크게 보여 주도록 바뀌었습니다.",
+        "새 표지: 구단 로고와 이름이 커지고, 이번 시즌 트로피가 큰 그림으로 한 줄에 나옵니다.",
+        "우승한 트로피 구별: 시즌이 끝난 결산에서 우승하지 못한 대회의 트로피는 회색 그림자로 나옵니다."
       ],
       "downloads": 805,
       "versions": [
+        {
+          "tag": "v0.6.25",
+          "date": "2026-12-10T00:28:51Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.6.24",
           "date": "2026-12-09T00:58:42Z",
@@ -524,12 +529,12 @@ window.MOD_DATA = {
       "notes": [
         "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 111,
+      "downloads": 115,
       "versions": [
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",
-          "downloads": 0
+          "downloads": 4
         },
         {
           "tag": "v0.1.0-beta",
@@ -552,12 +557,12 @@ window.MOD_DATA = {
       "notes": [
         "게임 27.2.0에 맞춤: 임대 제의에 새로 보이는 추가 이적료 줄을 출전 약속으로 잘못 읽지 않아요"
       ],
-      "downloads": 297,
+      "downloads": 299,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-09T23:05:39Z",
-          "downloads": 13
+          "downloads": 15
         },
         {
           "tag": "v0.2.0-beta",
@@ -591,12 +596,12 @@ window.MOD_DATA = {
         "27.2.0 패치 대응: 게임 업데이트로 바뀐 엔진 자리를 새로 찾아 모든 기능이 다시 동작해요",
         "새 기능 '징계 복귀 봐주기': 출장 정지가 끝나고 돌아온 선수는 7일 동안 벤치여도 불만이 안 쌓여요(설정에서 1~28일, 우리 구단만)"
       ],
-      "downloads": 991,
+      "downloads": 997,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-09T22:59:19Z",
-          "downloads": 25
+          "downloads": 31
         },
         {
           "tag": "v0.1.5-beta",

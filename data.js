@@ -1,22 +1,27 @@
 window.MOD_DATA = {
-  "updated": "2026-12-09T23:06:11.099Z",
-  "total": 10599,
+  "updated": "2026-12-10T00:10:16.421Z",
+  "total": 10664,
   "mods": {
     "playtime": {
-      "tag": "v0.45.2-beta",
-      "date": "2026-12-09T22:51:21Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.45.2-beta/MOTTA-FM27-PlaytimeChat-v0.45.2-beta.zip",
-      "size": 2285235,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.45.2-beta.zip",
+      "tag": "v0.45.3-beta",
+      "date": "2026-12-10T00:09:33Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.45.3-beta/MOTTA-FM27-PlaytimeChat-v0.45.3-beta.zip",
+      "size": 2286369,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.45.3-beta.zip",
       "notes": [
-        "27.2.0 패치 대응: 게임 업데이트로 바뀐 엔진 자리를 새로 찾아 숨은 값(출전 점수·연속 결장·재계약 예고)을 다시 읽어요"
+        "게임 27.2.0에서 메시지 목록 맨 위의 출전시간·재계약 줄이 안 나오던 것을 고쳤어요"
       ],
-      "downloads": 2115,
+      "downloads": 2127,
       "versions": [
+        {
+          "tag": "v0.45.3-beta",
+          "date": "2026-12-10T00:09:33Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.45.2-beta",
           "date": "2026-12-09T22:51:21Z",
-          "downloads": 3
+          "downloads": 15
         },
         {
           "tag": "v0.45.1-beta",
@@ -211,12 +216,12 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 5795,
+      "downloads": 5804,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 588
+          "downloads": 597
         },
         {
           "tag": "v0.6.13-beta",
@@ -311,12 +316,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 207,
+      "downloads": 208,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 70
+          "downloads": 71
         },
         {
           "tag": "v1.0.13",
@@ -396,12 +401,12 @@ window.MOD_DATA = {
         "지난 시즌 평가는 휴대폰 관리 화면의 '다시 보기'로 다시 볼 수 있어요",
         "세이브를 새 이름으로 저장하면 이전 기록을 이어 받을지 구단주 대화방에서 물어요"
       ],
-      "downloads": 319,
+      "downloads": 321,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-08T23:35:36Z",
-          "downloads": 70
+          "downloads": 72
         },
         {
           "tag": "v0.3.2-beta",
@@ -451,12 +456,12 @@ window.MOD_DATA = {
         "맨 위 요약: 거쳐 온 구단을 엠블럼과 함께 보여 주고, 시즌 수, 구단 수, 우승 수, 최고 리그 순위, 리그 승점 합계를 나란히 적습니다.",
         "트로피 진열장: 그동안 딴 트로피를 큰 그림과 \"대회 이름 ×횟수\"로 모아 보여 줍니다."
       ],
-      "downloads": 803,
+      "downloads": 805,
       "versions": [
         {
           "tag": "v0.6.24",
           "date": "2026-12-09T00:58:42Z",
-          "downloads": 134
+          "downloads": 136
         },
         {
           "tag": "v0.6.20",
@@ -511,22 +516,25 @@ window.MOD_DATA = {
       }
     },
     "advice": {
-      "tag": "v0.1.0-beta",
-      "date": "2026-12-05T15:34:03Z",
-      "url": "https://github.com/wakoop/fm27-staff-advice-mute-kr/releases/download/v0.1.0-beta/MOTTA-FM27-StaffAdviceMute-v0.1.0-beta.zip",
-      "size": 51975,
-      "file": "MOTTA-FM27-StaffAdviceMute-v0.1.0-beta.zip",
+      "tag": "v0.1.3-beta",
+      "date": "2026-12-10T00:09:30Z",
+      "url": "https://github.com/wakoop/fm27-staff-advice-mute-kr/releases/download/v0.1.3-beta/MOTTA-FM27-StaffAdviceMute-v0.1.3-beta.zip",
+      "size": 53176,
+      "file": "MOTTA-FM27-StaffAdviceMute-v0.1.3-beta.zip",
       "notes": [
-        "처음 판: '스탭 조언' 메시지(영입 조언, 코치 조언, 전술 조언 등)를 날짜가 넘어갈 때 자동으로 읽음 처리해요",
-        "받은 편지함 목록(메시지 화면, 홈의 메시지 칸)에서 스탭 조언 줄을 안 보이게 해요",
-        "새 판이 나오면 게임을 켤 때 저절로 받아요(맥 포함)"
+        "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 110,
+      "downloads": 111,
       "versions": [
+        {
+          "tag": "v0.1.3-beta",
+          "date": "2026-12-10T00:09:30Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-05T15:34:03Z",
-          "downloads": 110
+          "downloads": 111
         }
       ],
       "issues": {
@@ -544,12 +552,12 @@ window.MOD_DATA = {
       "notes": [
         "게임 27.2.0에 맞춤: 임대 제의에 새로 보이는 추가 이적료 줄을 출전 약속으로 잘못 읽지 않아요"
       ],
-      "downloads": 284,
+      "downloads": 297,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-09T23:05:39Z",
-          "downloads": 0
+          "downloads": 13
         },
         {
           "tag": "v0.2.0-beta",
@@ -583,12 +591,12 @@ window.MOD_DATA = {
         "27.2.0 패치 대응: 게임 업데이트로 바뀐 엔진 자리를 새로 찾아 모든 기능이 다시 동작해요",
         "새 기능 '징계 복귀 봐주기': 출장 정지가 끝나고 돌아온 선수는 7일 동안 벤치여도 불만이 안 쌓여요(설정에서 1~28일, 우리 구단만)"
       ],
-      "downloads": 966,
+      "downloads": 991,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-09T22:59:19Z",
-          "downloads": 0
+          "downloads": 25
         },
         {
           "tag": "v0.1.5-beta",

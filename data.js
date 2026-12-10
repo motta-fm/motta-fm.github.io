@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-10T08:19:33.929Z",
-  "total": 11470,
+  "updated": "2026-12-10T10:56:07.366Z",
+  "total": 11864,
   "mods": {
     "playtime": {
       "tag": "v0.45.3-beta",
@@ -11,12 +11,12 @@ window.MOD_DATA = {
       "notes": [
         "게임 27.2.0에서 메시지 목록 맨 위의 출전시간·재계약 줄이 안 나오던 것을 고쳤어요"
       ],
-      "downloads": 2230,
+      "downloads": 2281,
       "versions": [
         {
           "tag": "v0.45.3-beta",
           "date": "2026-12-10T00:09:33Z",
-          "downloads": 101
+          "downloads": 152
         },
         {
           "tag": "v0.45.2-beta",
@@ -216,12 +216,12 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 5935,
+      "downloads": 6006,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 722
+          "downloads": 793
         },
         {
           "tag": "v0.6.13-beta",
@@ -316,12 +316,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 233,
+      "downloads": 249,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 96
+          "downloads": 112
         },
         {
           "tag": "v1.0.13",
@@ -401,12 +401,12 @@ window.MOD_DATA = {
         "지난 시즌 평가는 휴대폰 관리 화면의 '다시 보기'로 다시 볼 수 있어요",
         "세이브를 새 이름으로 저장하면 이전 기록을 이어 받을지 구단주 대화방에서 물어요"
       ],
-      "downloads": 340,
+      "downloads": 354,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-08T23:35:36Z",
-          "downloads": 91
+          "downloads": 105
         },
         {
           "tag": "v0.3.2-beta",
@@ -456,12 +456,12 @@ window.MOD_DATA = {
         "새 표지: 구단 로고와 이름이 커지고, 이번 시즌 트로피가 큰 그림으로 한 줄에 나옵니다.",
         "우승한 트로피 구별: 시즌이 끝난 결산에서 우승하지 못한 대회의 트로피는 회색 그림자로 나옵니다."
       ],
-      "downloads": 904,
+      "downloads": 944,
       "versions": [
         {
           "tag": "v0.6.25",
           "date": "2026-12-10T00:28:51Z",
-          "downloads": 97
+          "downloads": 137
         },
         {
           "tag": "v0.6.24",
@@ -529,12 +529,12 @@ window.MOD_DATA = {
       "notes": [
         "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 162,
+      "downloads": 183,
       "versions": [
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",
-          "downloads": 51
+          "downloads": 72
         },
         {
           "tag": "v0.1.0-beta",
@@ -557,12 +557,12 @@ window.MOD_DATA = {
       "notes": [
         "B팀·리저브·유스 팀 선수도 '보낼 선수' 목록에 나와요. 어느 팀 선수인지 함께 보여 줘요"
       ],
-      "downloads": 420,
+      "downloads": 486,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-10T04:45:53Z",
-          "downloads": 75
+          "downloads": 141
         },
         {
           "tag": "v0.3.1-beta",
@@ -600,12 +600,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1246,
+      "downloads": 1361,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 203
+          "downloads": 317
         },
         {
           "tag": "v0.2.0-beta",
@@ -620,7 +620,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-08T09:36:17Z",
-          "downloads": 365
+          "downloads": 366
         },
         {
           "tag": "v0.1.3-beta",

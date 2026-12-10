@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-10T00:29:18.401Z",
-  "total": 10685,
+  "updated": "2026-12-10T01:53:44.782Z",
+  "total": 10840,
   "mods": {
     "playtime": {
       "tag": "v0.45.3-beta",
@@ -11,12 +11,12 @@ window.MOD_DATA = {
       "notes": [
         "게임 27.2.0에서 메시지 목록 맨 위의 출전시간·재계약 줄이 안 나오던 것을 고쳤어요"
       ],
-      "downloads": 2133,
+      "downloads": 2156,
       "versions": [
         {
           "tag": "v0.45.3-beta",
           "date": "2026-12-10T00:09:33Z",
-          "downloads": 4
+          "downloads": 27
         },
         {
           "tag": "v0.45.2-beta",
@@ -216,12 +216,12 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 5806,
+      "downloads": 5832,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 599
+          "downloads": 623
         },
         {
           "tag": "v0.6.13-beta",
@@ -296,7 +296,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 186
+          "downloads": 188
         }
       ],
       "issues": {
@@ -316,12 +316,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 209,
+      "downloads": 215,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 72
+          "downloads": 78
         },
         {
           "tag": "v1.0.13",
@@ -401,12 +401,12 @@ window.MOD_DATA = {
         "지난 시즌 평가는 휴대폰 관리 화면의 '다시 보기'로 다시 볼 수 있어요",
         "세이브를 새 이름으로 저장하면 이전 기록을 이어 받을지 구단주 대화방에서 물어요"
       ],
-      "downloads": 321,
+      "downloads": 326,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-08T23:35:36Z",
-          "downloads": 72
+          "downloads": 77
         },
         {
           "tag": "v0.3.2-beta",
@@ -456,17 +456,17 @@ window.MOD_DATA = {
         "새 표지: 구단 로고와 이름이 커지고, 이번 시즌 트로피가 큰 그림으로 한 줄에 나옵니다.",
         "우승한 트로피 구별: 시즌이 끝난 결산에서 우승하지 못한 대회의 트로피는 회색 그림자로 나옵니다."
       ],
-      "downloads": 805,
+      "downloads": 830,
       "versions": [
         {
           "tag": "v0.6.25",
           "date": "2026-12-10T00:28:51Z",
-          "downloads": 0
+          "downloads": 24
         },
         {
           "tag": "v0.6.24",
           "date": "2026-12-09T00:58:42Z",
-          "downloads": 136
+          "downloads": 137
         },
         {
           "tag": "v0.6.20",
@@ -529,12 +529,12 @@ window.MOD_DATA = {
       "notes": [
         "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 115,
+      "downloads": 125,
       "versions": [
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",
-          "downloads": 4
+          "downloads": 14
         },
         {
           "tag": "v0.1.0-beta",
@@ -557,12 +557,12 @@ window.MOD_DATA = {
       "notes": [
         "게임 27.2.0에 맞춤: 임대 제의에 새로 보이는 추가 이적료 줄을 출전 약속으로 잘못 읽지 않아요"
       ],
-      "downloads": 299,
+      "downloads": 319,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-09T23:05:39Z",
-          "downloads": 15
+          "downloads": 35
         },
         {
           "tag": "v0.2.0-beta",
@@ -587,21 +587,25 @@ window.MOD_DATA = {
       }
     },
     "complaint": {
-      "tag": "v0.2.0-beta",
-      "date": "2026-12-09T22:59:19Z",
-      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.2.0-beta/MOTTA-FM27-ComplaintTuner-v0.2.0-beta.zip",
-      "size": 1350033,
-      "file": "MOTTA-FM27-ComplaintTuner-v0.2.0-beta.zip",
+      "tag": "v0.2.1-beta",
+      "date": "2026-12-10T01:53:23Z",
+      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.2.1-beta/MOTTA-FM27-ComplaintTuner-v0.2.1-beta.zip",
+      "size": 1353247,
+      "file": "MOTTA-FM27-ComplaintTuner-v0.2.1-beta.zip",
       "notes": [
-        "27.2.0 패치 대응: 게임 업데이트로 바뀐 엔진 자리를 새로 찾아 모든 기능이 다시 동작해요",
-        "새 기능 '징계 복귀 봐주기': 출장 정지가 끝나고 돌아온 선수는 7일 동안 벤치여도 불만이 안 쌓여요(설정에서 1~28일, 우리 구단만)"
+        "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 997,
+      "downloads": 1037,
       "versions": [
+        {
+          "tag": "v0.2.1-beta",
+          "date": "2026-12-10T01:53:23Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-09T22:59:19Z",
-          "downloads": 31
+          "downloads": 71
         },
         {
           "tag": "v0.1.5-beta",

@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-11T13:57:30.056Z",
-  "total": 13364,
+  "updated": "2026-12-11T16:01:07.832Z",
+  "total": 13481,
   "mods": {
     "playtime": {
       "tag": "v0.45.3-beta",
@@ -11,12 +11,12 @@ window.MOD_DATA = {
       "notes": [
         "게임 27.2.0에서 메시지 목록 맨 위의 출전시간·재계약 줄이 안 나오던 것을 고쳤어요"
       ],
-      "downloads": 2435,
+      "downloads": 2451,
       "versions": [
         {
           "tag": "v0.45.3-beta",
           "date": "2026-12-10T00:09:33Z",
-          "downloads": 306
+          "downloads": 322
         },
         {
           "tag": "v0.45.2-beta",
@@ -216,12 +216,12 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 6331,
+      "downloads": 6359,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 1108
+          "downloads": 1135
         },
         {
           "tag": "v0.6.13-beta",
@@ -296,7 +296,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 202
+          "downloads": 203
         }
       ],
       "issues": {
@@ -316,12 +316,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 289,
+      "downloads": 292,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 151
+          "downloads": 154
         },
         {
           "tag": "v1.0.13",
@@ -401,12 +401,12 @@ window.MOD_DATA = {
         "지난 시즌 평가는 휴대폰 관리 화면의 '다시 보기'로 다시 볼 수 있어요",
         "세이브를 새 이름으로 저장하면 이전 기록을 이어 받을지 구단주 대화방에서 물어요"
       ],
-      "downloads": 408,
+      "downloads": 411,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-08T23:35:36Z",
-          "downloads": 159
+          "downloads": 162
         },
         {
           "tag": "v0.3.2-beta",
@@ -456,12 +456,12 @@ window.MOD_DATA = {
         "새 표지: 구단 로고와 이름이 커지고, 이번 시즌 트로피가 큰 그림으로 한 줄에 나옵니다.",
         "우승한 트로피 구별: 시즌이 끝난 결산에서 우승하지 못한 대회의 트로피는 회색 그림자로 나옵니다."
       ],
-      "downloads": 1081,
+      "downloads": 1091,
       "versions": [
         {
           "tag": "v0.6.25",
           "date": "2026-12-10T00:28:51Z",
-          "downloads": 274
+          "downloads": 284
         },
         {
           "tag": "v0.6.24",
@@ -529,12 +529,12 @@ window.MOD_DATA = {
       "notes": [
         "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 268,
+      "downloads": 271,
       "versions": [
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",
-          "downloads": 157
+          "downloads": 160
         },
         {
           "tag": "v0.1.0-beta",
@@ -558,12 +558,12 @@ window.MOD_DATA = {
         "게임이 CA를 쉼표 숫자나 범위로 줘도 읽어요",
         "그래도 못 읽으면 까닭을 LogOutput.log에 남겨요"
       ],
-      "downloads": 784,
+      "downloads": 811,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-11T04:04:23Z",
-          "downloads": 172
+          "downloads": 199
         },
         {
           "tag": "v0.3.2-beta",
@@ -616,12 +616,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1693,
+      "downloads": 1713,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 647
+          "downloads": 667
         },
         {
           "tag": "v0.2.0-beta",
@@ -676,21 +676,27 @@ window.MOD_DATA = {
       }
     },
     "dof": {
-      "tag": "v1.3.1",
-      "date": "2026-12-11T10:26:50Z",
-      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.3.1/MOTTA-FM27-DirectorOfFootball-v1.3.1.zip",
-      "size": 2965462,
-      "file": "MOTTA-FM27-DirectorOfFootball-v1.3.1.zip",
+      "tag": "v1.3.2",
+      "date": "2026-12-11T16:00:22Z",
+      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.3.2/MOTTA-FM27-DirectorOfFootball-v1.3.2.zip",
+      "size": 2985018,
+      "file": "MOTTA-FM27-DirectorOfFootball-v1.3.2.zip",
       "notes": [
-        "단장실 설정에서 단축키를 바꿀 수 있습니다: [바꾸기]를 누르고 새 키를 누르면 바로 저장됩니다",
-        "안내 글에 게임의 인게임 에디터(유료 DLC)가 꼭 있어야 한다고 분명히 적었습니다"
+        "감독 검색이 맞는 후보가 있어도 다른 리그·대륙까지 끝까지 넓혀 찾습니다",
+        "그래도 없으면 게임 검색으로 쉬고 있는 감독(예: 티아고 모타)까지 찾습니다",
+        "교체를 맡기면 코치 조언이 없어도 감독이 스스로 교체합니다(직접 보는 경기에서)"
       ],
-      "downloads": 75,
+      "downloads": 82,
       "versions": [
+        {
+          "tag": "v1.3.2",
+          "date": "2026-12-11T16:00:22Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.3.1",
           "date": "2026-12-11T10:26:50Z",
-          "downloads": 62
+          "downloads": 69
         },
         {
           "tag": "v1.3.0",

@@ -166,6 +166,28 @@ window.MODS = [
     ],
     opens: "Ctrl + Shift + B", needs: "BepInEx be.788 이상, 윈도우판",
     compat: { steam: "ok", gamepass: "no", mac: "no", lang: "상관없음" }
+  },
+  {
+    id: "dof", repo: "fm27-director-of-football-kr", asset: /DirectorOfFootball.*\.zip$/i,
+    img: "dof-1", imgAlt: "감독이 올린 경기 보고서",
+    shots: [
+      { f: "dof-1", alt: "경기 보고서: 경기마다 감독이 신뢰도와 원하는 선수를 보고" },
+      { f: "dof-2", alt: "영입 요청서: 감독이 고른 후보를 결재로 정함" },
+      { f: "dof-3", alt: "스카우트 보고서와 이사회 최후통첩" }
+    ],
+    name: "Director of Football",
+    tag: "단장이 되어 서류로 결재",
+    also: [{ id: "hotline", why: "구단주의 요구까지 함께 받습니다" }, { id: "recap", why: "단장으로 보낸 시즌을 결산으로 남깁니다" }],
+    line: "감독 대신 단장이 되어, 감독과 스카우트가 올린 서류를 결재합니다.",
+    points: [
+      "Ctrl + Shift + D로 단장실을 열어 감독 계약서, 결재할 서류, 구단 방침, 설정을 봅니다.",
+      "감독이 원하는 선수를 영입 요청서로 올리고, 스카우트·에이전트·스폰서 서류도 결재합니다.",
+      "이사회와 이적 자금을 다투고, 감독이 떠나면 우리 코치가 대행을 맡습니다.",
+      "경질설·신예 돌풍 같은 기사를 신문 지면으로 읽습니다. 기사는 이 PC에 로그인된 AI가 다시 쓰며, 설정에서 끌 수 있습니다."
+    ],
+    caution: "감독 선임, 감독 대행, 협상 조건, 이사회 예산에는 게임의 인게임 에디터(유료 DLC)가 필요하고, 그 세이브에 에디터를 쓴 기록이 남습니다. 언론 보도에 Claude를 쓰고 계정의 '추가 사용'을 켜 두었다면 한도를 넘긴 만큼 요금이 나갈 수 있습니다.",
+    opens: "Ctrl + Shift + D", needs: "BepInEx be.788 이상",
+    compat: { steam: "ok", gamepass: "wait", mac: "wait", lang: "한국어에서 확인" }
   }
 ];
 
@@ -246,7 +268,7 @@ window.FAQ = [
   { q: "PC 게임패스(Xbox 앱)판에서도 되나요?",
     a: "됩니다. 모든 모드의 설치 파일이 게임패스 게임 폴더(보통 <code>C:\\XboxGames\\Football Manager 27\\Content</code>)를 찾아 설치합니다. Xbox 앱에서 게임을 업데이트하거나 [확인 및 복구]를 하면 BepInEx가 지워질 수 있으니, 모드가 안 뜨면 BepInEx와 모드를 다시 넣어 주세요. BepInEx를 넣은 뒤 오류 창이 뜨면 <a href=\"https://github.com/wakoop/fm27-chore-butler-kr#readme\" target=\"_blank\" rel=\"noopener\">훈련 기초 자동화 안내</a>에 고치는 법이 있습니다." },
   { q: "맥에서도 되나요?",
-    a: "<b>훈련 기초 자동화</b>는 됩니다. 애플 실리콘 맥(M1 이상)의 Steam판과 Epic판에서 확인했습니다. <b>시즌 결산</b>도 v0.6.19부터 ZIP에 맥 설치 파일(<code>Install_Mac.command</code>)이 들어 있지만, 맥에서 아직 다 확인하지는 못했습니다. <b>임대 주전 경쟁</b>과 <b>스탭 조언 끄기</b>도 맥 설치 파일이 들어 있지만 아직 확인하지 못했습니다. 써 보시고 버그 제보로 알려 주세요. 나머지 세 모드는 아직 맥에서 안 됩니다. 맥에서는 커뮤니티의 <a href=\"https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified\" target=\"_blank\" rel=\"noopener\">맥용 BepInEx</a>가 필요하고, 인텔 맥은 안 됩니다." },
+    a: "<b>훈련 기초 자동화</b>는 됩니다. 애플 실리콘 맥(M1 이상)의 Steam판과 Epic판에서 확인했습니다. <b>시즌 결산</b>도 v0.6.19부터 ZIP에 맥 설치 파일(<code>Install_Mac.command</code>)이 들어 있지만, 맥에서 아직 다 확인하지는 못했습니다. <b>임대 주전 경쟁</b>, <b>스탭 조언 끄기</b>, <b>Director of Football</b>도 맥 설치 파일이 들어 있지만 아직 확인하지 못했습니다. 써 보시고 버그 제보로 알려 주세요. 나머지 세 모드는 아직 맥에서 안 됩니다. 맥에서는 커뮤니티의 <a href=\"https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified\" target=\"_blank\" rel=\"noopener\">맥용 BepInEx</a>가 필요하고, 인텔 맥은 안 됩니다." },
   { q: "세이브가 망가지지는 않나요?",
     a: "이적시장 마감 알림, 시즌 결산, 임대 주전 경쟁은 게임을 읽기만 합니다. 출전시간 알림은 게임 메시지함에 알림을 넣고, 훈련 기초 자동화는 게임에서 직접 누르던 설정을 대신 누릅니다. <b>구단주 핫라인</b>은 예산을 옮기거나 감독을 내보낼 수 있고, 둘 다 설정에서 끌 수 있습니다. 어떤 모드든 중요한 세이브는 미리 복사해 두세요." },
   { q: "자동 업데이트는 무엇을 보내나요?",

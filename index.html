@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MOTTA의 FM27 모드</title>
-<meta name="description" content="Football Manager 27에 넣어 쓰는 한국어 모드 여덟 개. 출전시간 알림 & 단톡방, 훈련 기초 자동화, 이적시장 마감 알림, 구단주 핫라인, 시즌 결산, 스탭 조언 끄기, 임대 주전 경쟁, 출전·재계약 요구 줄이기.">
+<meta name="description" content="Football Manager 27에 넣어 쓰는 한국어 모드 아홉 개. 출전시간 알림 & 단톡방, 훈련 기초 자동화, 이적시장 마감 알림, 구단주 핫라인, 시즌 결산, 스탭 조언 끄기, 임대 주전 경쟁, 출전·재계약 요구 줄이기, Director of Football.">
 <link rel="canonical" href="https://motta-fm.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0F0F0F">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://motta-fm.github.io/">
 <meta property="og:title" content="MOTTA의 FM27 모드">
-<meta property="og:description" content="Football Manager 27 한국어 모드 여덟 개. 언제나 최신판을 받고, 설치한 뒤에는 스스로 업데이트됩니다.">
+<meta property="og:description" content="Football Manager 27 한국어 모드 아홉 개. 언제나 최신판을 받고, 설치한 뒤에는 스스로 업데이트됩니다.">
 <meta property="og:image" content="https://motta-fm.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -279,12 +279,12 @@ footer p.why{color:var(--dim);margin-bottom:10px}
     <div class="inner">
       <div class="top">
         <p class="eyebrow">MOTTA의 FM27 모드</p>
-        <h1>FM27을 더 편하게 만드는<br>한국어 모드 8개</h1>
+        <h1>FM27을 더 편하게 만드는<br>한국어 모드 9개</h1>
         <p class="sub">하나만 깔아 봤다면 나머지도 똑같습니다. <b>압축 풀고 설치 파일 한 번</b>, 그다음부터는 게임을 켤 때 알아서 최신판이 됩니다.</p>
         <div class="acts">
           <button class="btn btn-hero" id="getAll">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-            8개 모두 받기
+            9개 모두 받기
           </button>
           <a class="btn btn-sub" href="#install">설치 순서 보기</a>
           <a class="btn btn-sub" href="#support">☕ 후원하기</a>
@@ -433,7 +433,7 @@ function show(i, scroll) {
   document.getElementById("also").innerHTML = al.length ? `
     <div class="also-h"><h4>이 모드와 같이 쓰면 좋은 모드</h4><span>설치 방법이 같아서 한 번에 넣을 수 있습니다</span></div>
     <ul>${al.map(a => `<li><a class="go" href="#${a.m.id}"><img src="${IMG}card-${a.m.id}-400.webp" alt="" loading="lazy"><span><b>${esc(a.m.name)}</b><span>${esc(a.why)}</span></span></a><a class="btn btn-sub" href="${dlUrl(a.m)}" data-get="${a.m.id}">받기</a></li>`).join("")}</ul>
-    <p class="all">나머지 ${MODS.length - 1}개도 필요하면 <button type="button" class="getAll2">8개 모두 받기</button></p>` : "";
+    <p class="all">나머지 ${MODS.length - 1}개도 필요하면 <button type="button" class="getAll2">${MODS.length}개 모두 받기</button></p>` : "";
   const g2 = document.querySelector("#also .getAll2"); if (g2) g2.onclick = () => downloadAll(toast);
   const p = MODS[(cur - 1 + MODS.length) % MODS.length], n = MODS[(cur + 1) % MODS.length];
   document.getElementById("prev").textContent = "‹ " + p.name;

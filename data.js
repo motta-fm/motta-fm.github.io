@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-11T10:03:35.500Z",
-  "total": 12988,
+  "updated": "2026-12-11T10:15:26.623Z",
+  "total": 13005,
   "mods": {
     "playtime": {
       "tag": "v0.45.3-beta",
@@ -11,12 +11,12 @@ window.MOD_DATA = {
       "notes": [
         "게임 27.2.0에서 메시지 목록 맨 위의 출전시간·재계약 줄이 안 나오던 것을 고쳤어요"
       ],
-      "downloads": 2399,
+      "downloads": 2400,
       "versions": [
         {
           "tag": "v0.45.3-beta",
           "date": "2026-12-10T00:09:33Z",
-          "downloads": 270
+          "downloads": 271
         },
         {
           "tag": "v0.45.2-beta",
@@ -216,12 +216,12 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 6254,
+      "downloads": 6261,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 1032
+          "downloads": 1039
         },
         {
           "tag": "v0.6.13-beta",
@@ -456,12 +456,12 @@ window.MOD_DATA = {
         "새 표지: 구단 로고와 이름이 커지고, 이번 시즌 트로피가 큰 그림으로 한 줄에 나옵니다.",
         "우승한 트로피 구별: 시즌이 끝난 결산에서 우승하지 못한 대회의 트로피는 회색 그림자로 나옵니다."
       ],
-      "downloads": 1048,
+      "downloads": 1050,
       "versions": [
         {
           "tag": "v0.6.25",
           "date": "2026-12-10T00:28:51Z",
-          "downloads": 241
+          "downloads": 243
         },
         {
           "tag": "v0.6.24",
@@ -558,12 +558,12 @@ window.MOD_DATA = {
         "게임이 CA를 쉼표 숫자나 범위로 줘도 읽어요",
         "그래도 못 읽으면 까닭을 LogOutput.log에 남겨요"
       ],
-      "downloads": 713,
+      "downloads": 717,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-11T04:04:23Z",
-          "downloads": 101
+          "downloads": 105
         },
         {
           "tag": "v0.3.2-beta",
@@ -616,12 +616,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1639,
+      "downloads": 1644,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 593
+          "downloads": 598
         },
         {
           "tag": "v0.2.0-beta",
@@ -679,19 +679,19 @@ window.MOD_DATA = {
       "tag": "v1.3.0",
       "date": "2026-12-11T09:48:15Z",
       "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.3.0/MOTTA-FM27-DirectorOfFootball-v1.3.0.zip",
-      "size": 2963946,
+      "size": 2963942,
       "file": "MOTTA-FM27-DirectorOfFootball-v1.3.0.zip",
       "notes": [
         "단장실이 생겼습니다: Ctrl+Shift+D로 감독 계약서, 결재할 서류, 구단 방침, 설정을 봅니다",
         "감독이 원하는 선수를 영입 요청서로 올리고, 스카우트·에이전트·스폰서 서류도 결재합니다",
         "이사회와 이적 자금을 다투고, 감독이 떠나면 우리 코치가 대행을 맡습니다(에디터 필요)"
       ],
-      "downloads": 12,
+      "downloads": 10,
       "versions": [
         {
           "tag": "v1.3.0",
           "date": "2026-12-11T09:48:15Z",
-          "downloads": 2
+          "downloads": 0
         },
         {
           "tag": "v1.0.1",

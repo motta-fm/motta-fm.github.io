@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-11T19:43:07.332Z",
-  "total": 13592,
+  "updated": "2026-12-11T22:22:52.306Z",
+  "total": 13605,
   "mods": {
     "playtime": {
       "tag": "v0.45.3-beta",
@@ -216,12 +216,12 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 6381,
+      "downloads": 6386,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 1154
+          "downloads": 1159
         },
         {
           "tag": "v0.6.13-beta",
@@ -456,12 +456,12 @@ window.MOD_DATA = {
         "새 표지: 구단 로고와 이름이 커지고, 이번 시즌 트로피가 큰 그림으로 한 줄에 나옵니다.",
         "우승한 트로피 구별: 시즌이 끝난 결산에서 우승하지 못한 대회의 트로피는 회색 그림자로 나옵니다."
       ],
-      "downloads": 1098,
+      "downloads": 1100,
       "versions": [
         {
           "tag": "v0.6.25",
           "date": "2026-12-10T00:28:51Z",
-          "downloads": 291
+          "downloads": 293
         },
         {
           "tag": "v0.6.24",
@@ -558,12 +558,12 @@ window.MOD_DATA = {
         "게임이 CA를 쉼표 숫자나 범위로 줘도 읽어요",
         "그래도 못 읽으면 까닭을 LogOutput.log에 남겨요"
       ],
-      "downloads": 826,
+      "downloads": 827,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-11T04:04:23Z",
-          "downloads": 214
+          "downloads": 215
         },
         {
           "tag": "v0.3.2-beta",
@@ -616,12 +616,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1731,
+      "downloads": 1735,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 685
+          "downloads": 689
         },
         {
           "tag": "v0.2.0-beta",
@@ -686,12 +686,12 @@ window.MOD_DATA = {
         "그래도 없으면 게임 검색으로 쉬고 있는 감독(예: 티아고 모타)까지 찾습니다",
         "교체를 맡기면 코치 조언이 없어도 감독이 스스로 교체합니다(직접 보는 경기에서)"
       ],
-      "downloads": 101,
+      "downloads": 102,
       "versions": [
         {
           "tag": "v1.3.2",
           "date": "2026-12-11T16:00:22Z",
-          "downloads": 18
+          "downloads": 19
         },
         {
           "tag": "v1.3.1",

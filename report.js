@@ -1,4 +1,5 @@
 // 홈페이지 제보 창 (A안: 로그 먼저). MottaReport.open("모드 id") 로 띄운다.
+// 창 하나에 탭이 둘이다: 'bug' 버그 제보, 'idea' 아쉬운 점·바라는 점(글 한 칸만 꼭). open("모드 id", { topic: 'idea', version: '0.6.15' })
 // 필요한 것: report-core.js(이름 가리기·로그 읽기), report.css, window.MODS·OWNER(mods.js), window.REPORT_URL(접수 서버 주소).
 // 접수 서버가 받는 모양과 한도는 fm27-plugins-src 의 홈페이지-제보접수\worker\src\index.js 와 맞춘다.
 (function () {
@@ -29,6 +30,8 @@
     playtime: ZIP_HINT, chore: ZIP_HINT, recap: ZIP_HINT, dof: ZIP_HINT,
     transfer: '창의 [설정] → [진단 저장]을 누르면 BepInEx\\TransferAlert\\diagnostics.txt가 생깁니다. 그 파일도 넣어 주시면 더 빨리 찾습니다.'
   };
+  // 아쉬운 점의 종류(안 골라도 된다)
+  var IDEAS = ['쓰기 불편함', '있었으면 하는 기능', '쓰다가 지움', '그 밖에'];
   var EDITIONS = [['steam', 'Steam'], ['gamepass', '게임패스'], ['mac', '맥']];
 
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
@@ -36,7 +39,7 @@
   var modOf = function (id) { return (window.MODS || []).filter(function (m) { return m.id === id; })[0]; };
 
   var dlg, S;
-  function fresh(mod) { return { mod: mod, kind: '', log: null, diag: null, shot: null, sending: false }; }
+  function fresh(mod) { return { topic: 'bug', version: '', idea: '', mod: mod, kind: '', log: null, diag: null, shot: null, sending: false }; }
   var q = function (sel) { return dlg.querySelector(sel); };
 
   function build() {
@@ -46,15 +49,17 @@
     dlg.setAttribute('aria-labelledby', 'rpTitle');
     dlg.innerHTML =
       '<form class="rp-box" novalidate>' +
-      '<header class="rp-h"><h2 id="rpTitle" tabindex="-1"><em data-mod></em> 버그 제보</h2><div class="rp-hd">' +
+      '<header class="rp-h"><h2 id="rpTitle" tabindex="-1"><em data-mod></em></h2><div class="rp-hd">' +
         '<label class="rp-mini rp-pick" data-pickbox>모드 바꾸기<select data-pick aria-label="모드 바꾸기">' +
           (window.MODS || []).map(function (m) { return '<option value="' + esc(m.id) + '">' + esc(m.name) + '</option>'; }).join('') +
         '</select></label>' +
         '<button type="button" class="rp-x" data-close aria-label="닫기">×</button></div></header>' +
+      '<div class="rp-tabs" role="group" aria-label="무엇을 보낼까요?" data-tabs>' +
+        '<button type="button" data-topic="bug">버그 제보</button><button type="button" data-topic="idea">아쉬운 점·바라는 점</button></div>' +
 
       '<div class="rp-view" data-view="form">' +
       '<div class="rp-bd">' +
-        '<div class="rp-f">' +
+        '<div class="rp-f" data-for="bug">' +
           '<div class="rp-l"><span>로그 파일</span><small data-log-side>넣으면 나머지를 알아서 채웁니다</small></div>' +
           '<div data-log-empty>' +
             '<div class="rp-drop" data-zone="log" role="button" tabindex="0" aria-label="로그 파일 고르기">' +
@@ -73,20 +78,24 @@
           '<input type="file" data-file="log" accept=".log,.txt,.zip" multiple hidden>' +
         '</div>' +
 
-        '<fieldset class="rp-f"><legend class="rp-l"><span>어떤 문제인가요?<i class="rp-need">꼭</i></span></legend><div class="rp-chips" data-kinds></div></fieldset>' +
+        '<fieldset class="rp-f" data-for="bug"><legend class="rp-l"><span>어떤 문제인가요?<i class="rp-need">꼭</i></span></legend><div class="rp-chips" data-kinds></div></fieldset>' +
 
-        '<div class="rp-f"><label class="rp-l" for="rpText"><span>생긴 일<i class="rp-need">꼭</i></span></label>' +
-          '<textarea class="rp-ta" id="rpText" maxlength="' + CFG.textMax + '" placeholder="무엇을 하다가 어떻게 됐는지 적어 주세요. 팀과 선수 이름이 있으면 찾기 쉽습니다."></textarea></div>' +
+        '<div class="rp-f"><label class="rp-l" for="rpText"><span><span data-text-name></span><i class="rp-need">꼭</i></span></label>' +
+          '<textarea class="rp-ta" id="rpText" maxlength="' + CFG.textMax + '"></textarea></div>' +
 
-        '<div class="rp-f">' +
+        '<fieldset class="rp-f" data-for="idea"><legend class="rp-l"><span>어떤 이야기인가요?</span><small>선택</small></legend><div class="rp-chips">' +
+          IDEAS.map(function (k) { return '<label class="rp-chip"><input type="radio" name="rpIdea" value="' + k + '"><span>' + k + '</span></label>'; }).join('') +
+        '</div></fieldset>' +
+
+        '<div class="rp-f" data-shot-field>' +
           '<div class="rp-l"><span>스크린샷</span><small>선택 · 붙여넣기(Ctrl+V)도 됩니다</small></div>' +
           '<div class="rp-drop rp-sm" data-zone="shot" data-shot-empty role="button" tabindex="0" aria-label="스크린샷 고르기"><span>그림을 끌어다 놓거나 붙여 넣으세요</span></div>' +
           '<div data-shot-full hidden></div>' +
           '<input type="file" data-file="shot" accept="image/png,image/jpeg,image/webp,image/bmp,image/gif" hidden>' +
         '</div>' +
 
-        '<details class="rp-more" data-more><summary><span><b>더 알려 주기</b>게임 판 · FM27 버전 · 답장 받을 이메일</span><i></i></summary><div class="rp-more-in">' +
-          '<div class="rp-two">' +
+        '<details class="rp-more" data-more><summary><span data-more-name></span><i></i></summary><div class="rp-more-in">' +
+          '<div class="rp-two" data-for="bug">' +
             '<fieldset class="rp-f"><legend class="rp-l"><span>게임 판</span></legend><div class="rp-chips">' +
               EDITIONS.map(function (e) { return '<label class="rp-chip"><input type="radio" name="rpEdition" value="' + e[0] + '"><span>' + e[1] + '</span></label>'; }).join('') +
             '</div></fieldset>' +
@@ -102,7 +111,7 @@
       '</div>' +
 
       '<div class="rp-view" data-view="done" hidden>' +
-        '<div class="rp-sent"><div class="rp-big" aria-hidden="true">✓</div><b>제보가 접수됐습니다</b><div data-done></div></div>' +
+        '<div class="rp-sent"><div class="rp-big" aria-hidden="true">✓</div><b data-done-name></b><div data-done></div></div>' +
         '<footer class="rp-ft"><span></span><button type="button" class="rp-btn" data-close>닫기</button></footer>' +
       '</div>' +
       '</form>';
@@ -141,6 +150,8 @@
     var t = e.target;
     if (t.closest('[data-close]')) { dlg.close(); return; }
     if (S.sending) return;
+    var tab = t.closest('[data-topic]');
+    if (tab) { S.topic = tab.dataset.topic; showErr(''); q('#rpText').classList.remove('rp-bad'); paintTopic(); paintSend(); return; }
     var how = t.closest('[data-how]');
     if (how) {
       var box = q('[data-howbox]');
@@ -165,6 +176,7 @@
     var t = e.target;
     if (t.matches('[data-pick]')) { setMod(t.value); return; }
     if (t.matches('[data-file]')) { if (t.files && t.files.length) take(t.files); t.value = ''; return; }
+    if (t.name === 'rpIdea') { S.idea = t.value; return; }
     if (t.name === 'rpKind') { S.kind = t.value; paintSend(); showErr(''); }
   }
 
@@ -182,6 +194,7 @@
       try {
         var ext = extOf(f.name);
         if (/^image\//.test(f.type) || /^(png|jpe?g|webp|bmp|gif)$/.test(ext)) await takeShot(f);
+        else if (S.topic === 'idea') throw new Error('여기에는 그림만 넣을 수 있습니다. 로그와 진단 파일은 [버그 제보]에 넣어 주세요.');
         else if (ext === 'zip' || f.type === 'application/zip' || f.type === 'application/x-zip-compressed') await takeZip(f);
         else await takeText(f);
       } catch (err) { problems.push(err.message || '파일을 읽지 못했습니다.'); }
@@ -246,6 +259,7 @@
     }
     if (S.shot && S.shot.url) URL.revokeObjectURL(S.shot.url);
     var mime = { png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp' }[type];
+    if (S.topic === 'idea') q('[data-more]').open = true; // 그림 칸이 접힌 안쪽에 있다
     S.shot = { type: type, name: f.name || '붙여 넣은 그림', data: bytes, bytes: bytes.length, shrunk: shrunk, url: URL.createObjectURL(new Blob([bytes], { type: mime })) };
   }
 
@@ -295,6 +309,27 @@
     sf.innerHTML = S.shot ? fileRow('shot', S.shot.name, kb(S.shot.bytes) + (S.shot.shrunk ? ' · 크기를 줄였습니다' : ''), S.shot.url) : '';
   }
 
+  // 탭에 맞는 칸만 보인다. 적던 글, 그림, 이메일은 두 탭이 같이 쓴다(잘못 눌러도 다시 안 적게).
+  function paintTopic() {
+    var idea = S.topic === 'idea';
+    [].forEach.call(dlg.querySelectorAll('[data-for]'), function (el) { el.hidden = el.dataset.for !== S.topic; });
+    [].forEach.call(dlg.querySelectorAll('[data-topic]'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.topic === S.topic)); });
+    q('[data-text-name]').textContent = idea ? '쓰면서 아쉬웠던 것 하나만 알려 주세요' : '생긴 일';
+    q('#rpText').placeholder = idea ? '예: 이 기능은 왜 없지? 여기서 한 번 더 눌러야 해서 귀찮다. 버그가 아니어도 되고 한 줄이면 됩니다.'
+      : '무엇을 하다가 어떻게 됐는지 적어 주세요. 팀과 선수 이름이 있으면 찾기 쉽습니다.';
+    q('[data-more-name]').innerHTML = idea ? '<b>더 남기기</b>스크린샷 · 답장 받을 이메일' : '<b>더 알려 주기</b>게임 판 · FM27 버전 · 답장 받을 이메일';
+    // 스크린샷 칸: 버그 제보에서는 밖에, 아쉬운 점에서는 '더 남기기' 안에
+    var shot = q('[data-shot-field]'), inner = q('.rp-more-in'), more = q('[data-more]');
+    if (idea) inner.insertBefore(shot, inner.firstChild); else more.parentNode.insertBefore(shot, more);
+    if (idea && S.shot) more.open = true;
+    paintFoot();
+  }
+  function paintFoot() {
+    q('[data-foot]').innerHTML = S.topic === 'idea' ? '로그인 없이 보내고, 만든 사람만 봅니다.'
+      : "'꼭' 두 칸을 채우면 보낼 수 있습니다.<br>로그인 없이 보내고, 만든 사람만 봅니다. " +
+        '<a href="https://github.com/' + esc(window.OWNER) + '/' + esc(modOf(S.mod).repo) + '/issues/new/choose" target="_blank" rel="noopener">GitHub에 쓰기</a>';
+  }
+
   function paintMod() {
     var m = modOf(S.mod);
     q('[data-mod]').textContent = m.name;
@@ -302,21 +337,22 @@
     q('[data-kinds]').innerHTML = (KINDS[S.mod] || ['기타']).map(function (k) {
       return '<label class="rp-chip"><input type="radio" name="rpKind" value="' + esc(k) + '"' + (k === S.kind ? ' checked' : '') + '><span>' + esc(k) + '</span></label>';
     }).join('');
-    q('[data-foot]').innerHTML = "'꼭' 두 칸을 채우면 보낼 수 있습니다.<br>로그인 없이 보내고, 만든 사람만 봅니다. " +
-      '<a href="https://github.com/' + esc(window.OWNER) + '/' + esc(m.repo) + '/issues/new/choose" target="_blank" rel="noopener">GitHub에 쓰기</a>';
+    paintFoot();
   }
 
   function setMod(id) {
     if (!modOf(id)) return;
     S.mod = id;
     S.kind = '';
+    S.version = ''; // 버전은 모드가 넘겨준 그 모드의 것이다
     paintMod(); paintFiles(); paintSend();
   }
 
   function missing() {
-    if (!S.kind) return { el: q('input[name="rpKind"]'), msg: '어떤 문제인지 골라 주세요.' };
+    var idea = S.topic === 'idea';
+    if (!idea && !S.kind) return { el: q('input[name="rpKind"]'), msg: '어떤 문제인지 골라 주세요.' };
     var text = q('#rpText');
-    if (text.value.trim().length < 5) return { el: text, msg: '생긴 일을 적어 주세요.' };
+    if (text.value.trim().length < 5) return { el: text, msg: idea ? '아쉬웠던 것을 조금만 더 적어 주세요.' : '생긴 일을 적어 주세요.' };
     var email = q('#rpEmail');
     if (email.value.trim() && !/^[^\s@<>()]+@[^\s@<>()]+\.[^\s@<>()]{2,}$/.test(email.value.trim())) return { el: email, msg: '이메일 주소를 다시 확인해 주세요.', open: true };
     return null;
@@ -377,27 +413,28 @@
       return;
     }
     showErr('');
+    var idea = S.topic === 'idea';
     S.sending = true; paintSend(); step('보내는 중…');
     try {
       var token = await checkToken();
       var st = await post('/start', JSON.stringify({ hp: q('[data-hp]').value, token: token }), { 'Content-Type': 'application/json' });
       var files = {};
       if (st.ticket) {
-        if (S.log) { step('로그 올리는 중…'); files.log = await upload('/file/log', Core.textToBase64(S.log.text), st.ticket, { bytes: S.log.bytes, masked: S.log.masked }); }
-        if (S.diag) {
+        if (S.log && !idea) { step('로그 올리는 중…'); files.log = await upload('/file/log', Core.textToBase64(S.log.text), st.ticket, { bytes: S.log.bytes, masked: S.log.masked }); }
+        if (S.diag && !idea) {
           step('진단 파일 올리는 중…');
           files.diag = await upload('/file/diag?type=' + S.diag.type, S.diag.type === 'zip' ? Core.bytesToBase64(S.diag.data) : Core.textToBase64(S.diag.text), st.ticket,
             { type: S.diag.type, bytes: S.diag.bytes, masked: S.diag.masked });
         }
         if (S.shot) { step('스크린샷 올리는 중…'); files.shot = await upload('/file/shot?type=' + S.shot.type, Core.bytesToBase64(S.shot.data), st.ticket, { type: S.shot.type, bytes: S.shot.bytes }); }
       }
-      step('제보 보내는 중…');
+      step(idea ? '보내는 중…' : '제보 보내는 중…');
       var ed = q('input[name="rpEdition"]:checked');
       var email = q('#rpEmail').value.trim();
       var out = st.ticket ? await post('/send', JSON.stringify({
-        mod: S.mod, kind: S.kind, text: q('#rpText').value,
-        edition: ed ? ed.value : '', fmVersion: q('#rpFm').value.trim(), email: email,
-        summary: S.log ? Core.summarize(S.log.info, S.mod) : null,
+        topic: S.topic, mod: S.mod, kind: idea ? S.idea : S.kind, text: q('#rpText').value,
+        edition: ed && !idea ? ed.value : '', fmVersion: idea ? '' : q('#rpFm').value.trim(), email: email,
+        summary: S.log && !idea ? Core.summarize(S.log.info, S.mod) : S.version ? { modVersion: S.version } : null,
         files: files
       }), { 'Content-Type': 'application/json', 'X-Ticket': st.ticket }) : { number: null };
       var lost = Object.keys(files).filter(function (k) { return !files[k].ok; }).map(function (k) { return { log: '로그', diag: '진단 파일', shot: '스크린샷' }[k]; });
@@ -410,13 +447,16 @@
   }
 
   function done(number, lost, hasEmail) {
+    var idea = S.topic === 'idea';
+    q('[data-done-name]').textContent = idea ? '잘 받았습니다. 고맙습니다' : '제보가 접수됐습니다';
     q('[data-done]').innerHTML =
       (number != null ? '<p>접수 번호 <code>' + esc(number) + '</code></p>' : '') +
       (lost.length ? '<p>글은 접수됐지만 ' + esc(lost.join(', ')) + ' 파일은 올리지 못했습니다.</p>' : '') +
-      "<p>고치면 다음 판의 '바뀐 점'에 적습니다." + (hasEmail ? '<br>남기신 이메일로 답장을 드릴 수 있습니다.' : '') + '</p>';
+      '<p>' + (idea ? '반영하면' : '고치면') + " 다음 판의 '바뀐 점'에 적습니다." + (hasEmail ? '<br>남기신 이메일로 답장을 드릴 수 있습니다.' : '') + '</p>';
     q('[data-view="form"]').hidden = true;
     q('[data-view="done"]').hidden = false;
     q('[data-pickbox]').hidden = true;
+    q('[data-tabs]').hidden = true;
     q('#rpTitle').textContent = '보냈습니다';
     if (S.shot && S.shot.url) URL.revokeObjectURL(S.shot.url);
     S = fresh(S.mod);
@@ -424,25 +464,29 @@
     q('[data-view="done"] [data-close]').focus();
   }
 
-  function open(modId) {
+  function open(modId, opt) {
+    opt = opt || {};
     if (!dlg) build();
     var id = modOf(modId) ? modId : (window.MODS[0] && window.MODS[0].id);
     if (!S || S.sent) {
       // 처음이거나 방금 보낸 뒤: 빈 창으로
       S = fresh(id);
       q('#rpText').value = ''; q('#rpFm').value = ''; q('#rpEmail').value = ''; q('[data-hp]').value = '';
-      [].forEach.call(dlg.querySelectorAll('input[name="rpEdition"]'), function (r) { r.checked = false; });
+      [].forEach.call(dlg.querySelectorAll('input[name="rpEdition"],input[name="rpIdea"]'), function (r) { r.checked = false; });
       q('[data-more]').open = false;
       q('[data-howbox]').hidden = true;
-      q('#rpTitle').innerHTML = '<em data-mod></em> 버그 제보';
+      q('#rpTitle').innerHTML = '<em data-mod></em>';
       q('[data-pickbox]').hidden = false;
+      q('[data-tabs]').hidden = false;
       q('[data-view="form"]').hidden = false;
       q('[data-view="done"]').hidden = true;
       showErr('');
     } else if (S.mod !== id) {
-      S.mod = id; S.kind = '';
+      S.mod = id; S.kind = ''; S.version = '';
     }
-    paintMod(); paintFiles(); paintSend();
+    S.topic = opt.topic === 'idea' ? 'idea' : 'bug';
+    if (opt.version) S.version = String(opt.version);
+    paintTopic(); paintMod(); paintFiles(); paintSend();
     if (!dlg.open) {
       dlg.showModal();
       q('#rpTitle').focus(); // 처음부터 '모드 바꾸기'에 테두리가 생기지 않게 제목에 둔다

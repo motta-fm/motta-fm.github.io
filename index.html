@@ -423,6 +423,7 @@ function show(i, scroll) {
         <a class="btn btn-main" href="${dl}" data-get="${m.id}">${d && d.size ? `받기 (${fmt.mb(d.size)})` : "받기"}</a>
         <a class="btn btn-sub" href="${base(m)}#readme" target="_blank" rel="noopener">설치 안내</a>
         <a class="btn btn-sub" href="${base(m)}/issues/new/choose" target="_blank" rel="noopener" data-report="${m.id}">버그 제보</a>
+        <a class="btn btn-sub" href="${base(m)}/issues/new/choose" target="_blank" rel="noopener" data-report="${m.id}" data-topic="idea">아쉬운 점 남기기</a>
         <a class="btn btn-sub" href="#support">☕ 후원하기</a>
       </div>
       ${d && d.file ? `<p class="file">${esc(d.file)}</p>` : ""}
@@ -490,7 +491,7 @@ document.getElementById("zoomClose").onclick = () => zoom.close();
 zoom.addEventListener("click", e => { if (e.target === zoom || e.target.id === "zoomImg") zoom.close(); });
 zoom.addEventListener("keydown", e => { if (e.key === "ArrowLeft") step(-1); if (e.key === "ArrowRight") step(1); });
 
-// 버그 제보: 접수 서버 주소가 적혀 있으면 이 자리에서 제보 창을 띄운다(로그인 없이 글과 로그 파일을 보냄).
+// 버그 제보와 아쉬운 점 남기기: 접수 서버 주소가 적혀 있으면 이 자리에서 제보 창을 띄운다(로그인 없이 글과 로그 파일을 보냄).
 // 주소가 비어 있거나 창을 불러오지 못하면 예전처럼 GitHub 제보 양식으로 간다.
 const REPORT_URL = "https://motta-fm-report.motta-fm.workers.dev";
 window.REPORT_URL = REPORT_URL;
@@ -504,8 +505,19 @@ document.addEventListener("click", e => {
   const a = e.target.closest && e.target.closest("a[data-report]");
   if (!a || !REPORT_URL || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
   e.preventDefault();
-  loadReport().then(() => MottaReport.open(a.dataset.report), () => { location.href = a.href; });
+  loadReport().then(() => MottaReport.open(a.dataset.report, { topic: a.dataset.topic }), () => { location.href = a.href; });
 });
+
+// 게임 안의 [한 줄 남기기]가 여는 주소: ?say=<모드 id>&v=<모드 버전>#<모드 id>. 그 모드의 아쉬운 점 창을 바로 띄운다.
+(() => {
+  const ask = new URLSearchParams(location.search), id = ask.get("say"), m = id && byId(id);
+  if (!id) return;
+  history.replaceState(null, "", location.pathname + (m ? "#" + m.id : "")); // 새로 고침하면 다시 뜨지 않게
+  if (!m || !REPORT_URL) return;
+  const v = /^[0-9][0-9A-Za-z.+-]{0,19}$/.test(ask.get("v") || "") ? ask.get("v") : "";
+  show(MODS.indexOf(m));
+  loadReport().then(() => MottaReport.open(m.id, { topic: "idea", version: v }), () => {});
+})();
 </script>
 </body>
 </html>

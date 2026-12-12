@@ -17,6 +17,12 @@ dialog.rp::backdrop{background:rgba(0,0,0,.62)}
 .rp-pick:focus-within,.rp-chip input:focus-visible+span,.rp-drop:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .rp-x{width:32px;height:32px;border-radius:6px;background:var(--cell);border:1px solid var(--line-strong);display:grid;place-items:center;color:var(--dim);font:inherit;font-size:18px;line-height:1;cursor:pointer;padding:0}
 
+.rp-tabs{flex:none;display:grid;grid-template-columns:1fr 1fr;background:var(--head);border-bottom:1px solid var(--line)}
+.rp-tabs button{font:inherit;font-size:15px;font-weight:600;line-height:1.5;color:var(--dim);background:none;border:0;border-bottom:3px solid transparent;padding:11px 8px 9px;cursor:pointer}
+.rp-tabs button:hover{color:var(--text);background:rgba(255,255,255,.04)}
+.rp-tabs button:focus-visible{outline-offset:-3px}
+.rp-tabs button[aria-pressed="true"]{color:var(--text);border-bottom-color:var(--blue);background:rgba(115,179,255,.08)}
+
 .rp-bd{padding:20px;display:flex;flex-direction:column;gap:18px;overflow-y:auto;min-height:0;scrollbar-width:thin}
 .rp-f{border:0;padding:0;margin:0;min-width:0}
 .rp-l{display:flex;justify-content:space-between;align-items:baseline;gap:10px;width:100%;font-size:14.5px;font-weight:700;margin-bottom:8px;padding:0}

@@ -422,7 +422,7 @@ function show(i, scroll) {
       <div class="acts">
         <a class="btn btn-main" href="${dl}" data-get="${m.id}">${d && d.size ? `받기 (${fmt.mb(d.size)})` : "받기"}</a>
         <a class="btn btn-sub" href="${base(m)}#readme" target="_blank" rel="noopener">설치 안내</a>
-        <a class="btn btn-sub" href="${base(m)}/issues/new/choose" target="_blank" rel="noopener">버그 제보</a>
+        <a class="btn btn-sub" href="${base(m)}/issues/new/choose" target="_blank" rel="noopener" data-report="${m.id}">버그 제보</a>
         <a class="btn btn-sub" href="#support">☕ 후원하기</a>
       </div>
       ${d && d.file ? `<p class="file">${esc(d.file)}</p>` : ""}
@@ -489,6 +489,23 @@ document.getElementById("zoomNext").onclick = () => step(1);
 document.getElementById("zoomClose").onclick = () => zoom.close();
 zoom.addEventListener("click", e => { if (e.target === zoom || e.target.id === "zoomImg") zoom.close(); });
 zoom.addEventListener("keydown", e => { if (e.key === "ArrowLeft") step(-1); if (e.key === "ArrowRight") step(1); });
+
+// 버그 제보: 접수 서버 주소가 적혀 있으면 이 자리에서 제보 창을 띄운다(로그인 없이 글과 로그 파일을 보냄).
+// 주소가 비어 있거나 창을 불러오지 못하면 예전처럼 GitHub 제보 양식으로 간다.
+const REPORT_URL = "https://motta-fm-report.motta-fm.workers.dev";
+window.REPORT_URL = REPORT_URL;
+let reportParts;
+const loadReport = () => reportParts || (reportParts = new Promise((ok, no) => {
+  const css = document.createElement("link"); css.rel = "stylesheet"; css.href = "report.css"; document.head.appendChild(css);
+  const add = (src, next) => { const s = document.createElement("script"); s.src = src; s.onload = next; s.onerror = () => { reportParts = null; no(); }; document.head.appendChild(s); };
+  add("report-core.js", () => add("report.js", ok));
+}));
+document.addEventListener("click", e => {
+  const a = e.target.closest && e.target.closest("a[data-report]");
+  if (!a || !REPORT_URL || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
+  e.preventDefault();
+  loadReport().then(() => MottaReport.open(a.dataset.report), () => { location.href = a.href; });
+});
 </script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-12T11:13:34.127Z",
-  "total": 13973,
+  "updated": "2026-12-12T12:04:30.939Z",
+  "total": 14009,
   "mods": {
     "playtime": {
       "tag": "v0.45.3-beta",
@@ -11,12 +11,12 @@ window.MOD_DATA = {
       "notes": [
         "게임 27.2.0에서 메시지 목록 맨 위의 출전시간·재계약 줄이 안 나오던 것을 고쳤어요"
       ],
-      "downloads": 2495,
+      "downloads": 2497,
       "versions": [
         {
           "tag": "v0.45.3-beta",
           "date": "2026-12-10T00:09:33Z",
-          "downloads": 366
+          "downloads": 368
         },
         {
           "tag": "v0.45.2-beta",
@@ -216,12 +216,12 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 6476,
+      "downloads": 6487,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 1248
+          "downloads": 1259
         },
         {
           "tag": "v0.6.13-beta",
@@ -401,12 +401,12 @@ window.MOD_DATA = {
         "지난 시즌 평가는 휴대폰 관리 화면의 '다시 보기'로 다시 볼 수 있어요",
         "세이브를 새 이름으로 저장하면 이전 기록을 이어 받을지 구단주 대화방에서 물어요"
       ],
-      "downloads": 431,
+      "downloads": 432,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-08T23:35:36Z",
-          "downloads": 182
+          "downloads": 183
         },
         {
           "tag": "v0.3.2-beta",
@@ -456,12 +456,12 @@ window.MOD_DATA = {
         "새 표지: 구단 로고와 이름이 커지고, 이번 시즌 트로피가 큰 그림으로 한 줄에 나옵니다.",
         "우승한 트로피 구별: 시즌이 끝난 결산에서 우승하지 못한 대회의 트로피는 회색 그림자로 나옵니다."
       ],
-      "downloads": 1132,
+      "downloads": 1135,
       "versions": [
         {
           "tag": "v0.6.25",
           "date": "2026-12-10T00:28:51Z",
-          "downloads": 325
+          "downloads": 328
         },
         {
           "tag": "v0.6.24",
@@ -549,21 +549,26 @@ window.MOD_DATA = {
       }
     },
     "loan": {
-      "tag": "v0.3.3-beta",
-      "date": "2026-12-11T04:04:23Z",
-      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.3.3-beta/MOTTA-FM27-LoanFit-v0.3.3-beta.zip",
-      "size": 1355625,
-      "file": "MOTTA-FM27-LoanFit-v0.3.3-beta.zip",
+      "tag": "v0.3.4-beta",
+      "date": "2026-12-12T12:04:02Z",
+      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.3.4-beta/MOTTA-FM27-LoanFit-v0.3.4-beta.zip",
+      "size": 1359162,
+      "file": "MOTTA-FM27-LoanFit-v0.3.4-beta.zip",
       "notes": [
-        "게임이 CA를 쉼표 숫자나 범위로 줘도 읽어요",
-        "그래도 못 읽으면 까닭을 LogOutput.log에 남겨요"
+        "받은 편지함의 임대 제의 메시지와 제의 화면에서 단축키를 누르면 제의한 팀으로 판정하고, 제의 받은 선수를 맨 위에 보여 줘요",
+        "다른 구단의 선수 명단 화면에서도 그 구단을 알아봐요"
       ],
-      "downloads": 882,
+      "downloads": 885,
       "versions": [
+        {
+          "tag": "v0.3.4-beta",
+          "date": "2026-12-12T12:04:02Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-11T04:04:23Z",
-          "downloads": 270
+          "downloads": 273
         },
         {
           "tag": "v0.3.2-beta",
@@ -616,12 +621,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1802,
+      "downloads": 1809,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 756
+          "downloads": 763
         },
         {
           "tag": "v0.2.0-beta",
@@ -686,12 +691,12 @@ window.MOD_DATA = {
         "해임 통보서, 구단 공식 발표문, 새 감독의 부임 보고와 90일 평가서가 생겼습니다",
         "새 감독의 첫 경기 보고서가 전임 때와 무엇이 달라졌는지 알려 줍니다"
       ],
-      "downloads": 155,
+      "downloads": 164,
       "versions": [
         {
           "tag": "v1.4.0",
           "date": "2026-12-12T11:13:04Z",
-          "downloads": 0
+          "downloads": 9
         },
         {
           "tag": "v1.3.4",

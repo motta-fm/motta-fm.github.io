@@ -68,6 +68,8 @@ a{color:var(--blue);text-underline-offset:3px}
 .top .count{margin-left:8px;color:var(--faint);font-size:15px}
 .top .count a{color:var(--dim)}
 .top .count a:hover{color:var(--blue)}
+.top .say{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.top .say span{color:var(--faint);font-size:15px}
 .cards-h{margin-top:40px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
 .cards-h h2{font-size:15px;font-weight:700}
 .cards-h span{font-size:13.5px;color:var(--faint)}
@@ -230,6 +232,7 @@ footer p.why{color:var(--dim);margin-bottom:10px}
   .top p.sub{font-size:16px}
   .btn-hero{width:100%;justify-content:center}
   .top .count{margin:6px 0 0;width:100%}
+  .top .say .btn{width:100%;justify-content:center}
   .cards-h{margin-top:28px}
   .cards{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x mandatory;margin:12px -18px 0;padding:0 18px 4px;scroll-padding:0 18px;scrollbar-width:none}
   .card{scroll-snap-align:start}
@@ -289,6 +292,10 @@ footer p.why{color:var(--dim);margin-bottom:10px}
           <a class="btn btn-sub" href="#install">설치 순서 보기</a>
           <a class="btn btn-sub" href="#support">☕ 후원하기</a>
           <span class="count" id="count"></span>
+        </div>
+        <div class="say">
+          <a class="btn btn-sub" href="#cards" data-report="" data-topic="idea">아쉬운 점 · 버그 남기기</a>
+          <span>로그인 없이 한 줄이면 됩니다. 모드는 창에서 고릅니다</span>
         </div>
         <div class="cards-h"><h2>하나씩 골라 보기</h2><span>누르면 아래에서 화면과 설명을 봅니다</span></div>
         <nav class="cards" id="cards" aria-label="모드 한눈에"></nav>

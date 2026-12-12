@@ -1,5 +1,6 @@
 // 홈페이지 제보 창 (A안: 로그 먼저). MottaReport.open("모드 id") 로 띄운다.
 // 창 하나에 탭이 둘이다: 'bug' 버그 제보, 'idea' 아쉬운 점·바라는 점(글 한 칸만 꼭). open("모드 id", { topic: 'idea', version: '0.6.15' })
+// 모드 id 를 비우면(홈페이지 맨 위 버튼) 창 첫 칸에서 모드를 고르게 한다.
 // 필요한 것: report-core.js(이름 가리기·로그 읽기), report.css, window.MODS·OWNER(mods.js), window.REPORT_URL(접수 서버 주소).
 // 접수 서버가 받는 모양과 한도는 fm27-plugins-src 의 홈페이지-제보접수\worker\src\index.js 와 맞춘다.
 (function () {
@@ -39,7 +40,7 @@
   var modOf = function (id) { return (window.MODS || []).filter(function (m) { return m.id === id; })[0]; };
 
   var dlg, S;
-  function fresh(mod) { return { topic: 'bug', version: '', idea: '', mod: mod, kind: '', log: null, diag: null, shot: null, sending: false }; }
+  function fresh(mod) { return { choose: false, topic: 'bug', version: '', idea: '', mod: mod, kind: '', log: null, diag: null, shot: null, sending: false }; }
   var q = function (sel) { return dlg.querySelector(sel); };
 
   function build() {
@@ -59,6 +60,9 @@
 
       '<div class="rp-view" data-view="form">' +
       '<div class="rp-bd">' +
+        '<fieldset class="rp-f" data-choose hidden><legend class="rp-l"><span>어떤 모드인가요?<i class="rp-need">꼭</i></span></legend><div class="rp-chips">' +
+          (window.MODS || []).map(function (m) { return '<label class="rp-chip"><input type="radio" name="rpMod" value="' + esc(m.id) + '"><span>' + esc(m.name) + '</span></label>'; }).join('') +
+        '</div></fieldset>' +
         '<div class="rp-f" data-for="bug">' +
           '<div class="rp-l"><span>로그 파일</span><small data-log-side>넣으면 나머지를 알아서 채웁니다</small></div>' +
           '<div data-log-empty>' +
@@ -78,7 +82,7 @@
           '<input type="file" data-file="log" accept=".log,.txt,.zip" multiple hidden>' +
         '</div>' +
 
-        '<fieldset class="rp-f" data-for="bug"><legend class="rp-l"><span>어떤 문제인가요?<i class="rp-need">꼭</i></span></legend><div class="rp-chips" data-kinds></div></fieldset>' +
+        '<fieldset class="rp-f" data-for="bug" data-kindbox><legend class="rp-l"><span>어떤 문제인가요?<i class="rp-need">꼭</i></span></legend><div class="rp-chips" data-kinds></div></fieldset>' +
 
         '<div class="rp-f"><label class="rp-l" for="rpText"><span><span data-text-name></span><i class="rp-need">꼭</i></span></label>' +
           '<textarea class="rp-ta" id="rpText" maxlength="' + CFG.textMax + '"></textarea></div>' +
@@ -176,6 +180,7 @@
     var t = e.target;
     if (t.matches('[data-pick]')) { setMod(t.value); return; }
     if (t.matches('[data-file]')) { if (t.files && t.files.length) take(t.files); t.value = ''; return; }
+    if (t.name === 'rpMod') { setMod(t.value); showErr(''); return; }
     if (t.name === 'rpIdea') { S.idea = t.value; return; }
     if (t.name === 'rpKind') { S.kind = t.value; paintSend(); showErr(''); }
   }
@@ -280,16 +285,16 @@
     full.hidden = !S.log;
     q('[data-log-side]').hidden = !!S.log;
     if (S.log) {
-      var L = S.log, info = L.info, mine = Core.findMod(info.plugins, S.mod);
+      var L = S.log, info = L.info, mine = m && Core.findMod(info.plugins, S.mod);
       var others = info.plugins.filter(function (p) { return p !== mine; });
       var html = fileRow('log', L.name, kb(L.bytes) + maskNote(L.masked) + (L.cut ? ' · 커서 가운데를 줄였습니다' : ''));
       if (info.isBepInExLog) {
         html += '<div class="rp-read"><h4>로그에서 읽은 것</h4><dl>' +
-          '<dt>모드 버전</dt><dd>' + (mine ? esc(m.name + ' ' + mine.version) : '이 로그에는 없습니다') + '</dd>' +
+          '<dt>모드 버전</dt><dd>' + (mine ? esc(m.name + ' ' + mine.version) : m ? '이 로그에는 없습니다' : '모드를 고르면 나옵니다') + '</dd>' +
           '<dt>BepInEx</dt><dd>' + esc([info.bepinex || '모름', info.platform].filter(Boolean).join(' · ')) + '</dd>' +
           '<dt>같이 쓰는 모드</dt><dd>' + (others.length ? others.length + '개 (' + esc(others.slice(0, 2).map(function (p) { return p.name + ' ' + p.version; }).join(', ')) + (others.length > 2 ? ' …' : '') + ')' : '없음') + '</dd>' +
           '</dl></div>';
-        if (!mine) html += '<p class="rp-note">이 로그에는 ' + esc(m.name) + '이(가) 켜진 기록이 없습니다. 다른 게임 폴더의 로그이거나 모드가 설치되지 않았을 수 있습니다. 그래도 보낼 수 있습니다.</p>';
+        if (m && !mine) html += '<p class="rp-note">이 로그에는 ' + esc(m.name) + '이(가) 켜진 기록이 없습니다. 다른 게임 폴더의 로그이거나 모드가 설치되지 않았을 수 있습니다. 그래도 보낼 수 있습니다.</p>';
       } else {
         html += '<p class="rp-note">BepInEx 로그가 아닌 것 같습니다. <b>BepInEx</b> 폴더의 LogOutput.log가 맞는지 확인해 주세요. 그래도 보낼 수 있습니다.</p>';
       }
@@ -313,6 +318,7 @@
   function paintTopic() {
     var idea = S.topic === 'idea';
     [].forEach.call(dlg.querySelectorAll('[data-for]'), function (el) { el.hidden = el.dataset.for !== S.topic; });
+    paintKindBox();
     [].forEach.call(dlg.querySelectorAll('[data-topic]'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.topic === S.topic)); });
     q('[data-text-name]').textContent = idea ? '쓰면서 아쉬웠던 것 하나만 알려 주세요' : '생긴 일';
     q('#rpText').placeholder = idea ? '예: 이 기능은 왜 없지? 여기서 한 번 더 눌러야 해서 귀찮다. 버그가 아니어도 되고 한 줄이면 됩니다.'
@@ -324,16 +330,22 @@
     if (idea && S.shot) more.open = true;
     paintFoot();
   }
+  function paintKindBox() { q('[data-kindbox]').hidden = S.topic === 'idea' || !S.mod; } // 문제 종류는 모드마다 달라서 모드를 고른 뒤에 보인다
   function paintFoot() {
+    var m = modOf(S.mod);
     q('[data-foot]').innerHTML = S.topic === 'idea' ? '로그인 없이 보내고, 만든 사람만 봅니다.'
-      : "'꼭' 두 칸을 채우면 보낼 수 있습니다.<br>로그인 없이 보내고, 만든 사람만 봅니다. " +
-        '<a href="https://github.com/' + esc(window.OWNER) + '/' + esc(modOf(S.mod).repo) + '/issues/new/choose" target="_blank" rel="noopener">GitHub에 쓰기</a>';
+      : "'꼭' " + (S.choose ? '세' : '두') + ' 칸을 채우면 보낼 수 있습니다.<br>로그인 없이 보내고, 만든 사람만 봅니다. ' +
+        (m ? '<a href="https://github.com/' + esc(window.OWNER) + '/' + esc(m.repo) + '/issues/new/choose" target="_blank" rel="noopener">GitHub에 쓰기</a>' : '');
   }
 
   function paintMod() {
     var m = modOf(S.mod);
-    q('[data-mod]').textContent = m.name;
+    q('[data-mod]').textContent = m ? m.name : '아쉬운 점 · 버그 남기기';
     q('[data-pick]').value = S.mod;
+    q('[data-choose]').hidden = !S.choose;
+    q('[data-pickbox]').hidden = S.choose; // 고르는 칸이 창 안에 있으면 위의 '모드 바꾸기'는 겹친다
+    [].forEach.call(dlg.querySelectorAll('input[name="rpMod"]'), function (r) { r.checked = r.value === S.mod; });
+    paintKindBox();
     q('[data-kinds]').innerHTML = (KINDS[S.mod] || ['기타']).map(function (k) {
       return '<label class="rp-chip"><input type="radio" name="rpKind" value="' + esc(k) + '"' + (k === S.kind ? ' checked' : '') + '><span>' + esc(k) + '</span></label>';
     }).join('');
@@ -350,6 +362,7 @@
 
   function missing() {
     var idea = S.topic === 'idea';
+    if (!S.mod) return { el: q('input[name="rpMod"]'), msg: '어떤 모드인지 골라 주세요.' };
     if (!idea && !S.kind) return { el: q('input[name="rpKind"]'), msg: '어떤 문제인지 골라 주세요.' };
     var text = q('#rpText');
     if (text.value.trim().length < 5) return { el: text, msg: idea ? '아쉬웠던 것을 조금만 더 적어 주세요.' : '생긴 일을 적어 주세요.' };
@@ -467,7 +480,9 @@
   function open(modId, opt) {
     opt = opt || {};
     if (!dlg) build();
-    var id = modOf(modId) ? modId : (window.MODS[0] && window.MODS[0].id);
+    var choose = !modOf(modId);
+    // 맨 위 버튼으로 다시 열면 그때 고른 모드는 남기고, 다른 모드 창에서 넘어온 것이면 새로 고르게 한다(엉뚱한 모드로 보내지 않게).
+    var id = !choose ? modId : S && S.choose && !S.sent ? S.mod : '';
     if (!S || S.sent) {
       // 처음이거나 방금 보낸 뒤: 빈 창으로
       S = fresh(id);
@@ -476,7 +491,6 @@
       q('[data-more]').open = false;
       q('[data-howbox]').hidden = true;
       q('#rpTitle').innerHTML = '<em data-mod></em>';
-      q('[data-pickbox]').hidden = false;
       q('[data-tabs]').hidden = false;
       q('[data-view="form"]').hidden = false;
       q('[data-view="done"]').hidden = true;
@@ -484,6 +498,7 @@
     } else if (S.mod !== id) {
       S.mod = id; S.kind = ''; S.version = '';
     }
+    S.choose = choose;
     S.topic = opt.topic === 'idea' ? 'idea' : 'bug';
     if (opt.version) S.version = String(opt.version);
     paintTopic(); paintMod(); paintFiles(); paintSend();

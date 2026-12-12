@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-12T13:19:12.445Z",
-  "total": 14094,
+  "updated": "2026-12-12T13:38:58.226Z",
+  "total": 14162,
   "mods": {
     "playtime": {
       "tag": "v0.45.3-beta",
@@ -11,12 +11,12 @@ window.MOD_DATA = {
       "notes": [
         "게임 27.2.0에서 메시지 목록 맨 위의 출전시간·재계약 줄이 안 나오던 것을 고쳤어요"
       ],
-      "downloads": 2499,
+      "downloads": 2500,
       "versions": [
         {
           "tag": "v0.45.3-beta",
           "date": "2026-12-10T00:09:33Z",
-          "downloads": 370
+          "downloads": 371
         },
         {
           "tag": "v0.45.2-beta",
@@ -216,12 +216,12 @@ window.MOD_DATA = {
         "직접 정한 포지션은 원래 못 뛰는 자리여도 자동화가 안 바꿔요 (예: 공미 → 수미)",
         "[멘토링 자동화] 버튼이 따로 생겼어요 — [자동화 하기]는 개인 훈련만 하고 멘토링 그룹은 안 만들어요"
       ],
-      "downloads": 6514,
+      "downloads": 6547,
       "versions": [
         {
           "tag": "v0.6.15-beta",
           "date": "2026-12-12T12:58:32Z",
-          "downloads": 18
+          "downloads": 51
         },
         {
           "tag": "v0.6.14-beta",
@@ -321,12 +321,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 309,
+      "downloads": 310,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 171
+          "downloads": 172
         },
         {
           "tag": "v1.0.13",
@@ -406,12 +406,12 @@ window.MOD_DATA = {
         "지난 시즌 평가는 휴대폰 관리 화면의 '다시 보기'로 다시 볼 수 있어요",
         "세이브를 새 이름으로 저장하면 이전 기록을 이어 받을지 구단주 대화방에서 물어요"
       ],
-      "downloads": 433,
+      "downloads": 434,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-08T23:35:36Z",
-          "downloads": 184
+          "downloads": 185
         },
         {
           "tag": "v0.3.2-beta",
@@ -461,12 +461,12 @@ window.MOD_DATA = {
         "아쉬운 점 남기기: 업데이트 안내 카드의 한 줄 남기기나 결산 화면 위쪽의 아쉬운 점 남기기를 누르면 홈페이지의 의견 창이 열립니다.",
         "설치 오류 수정: 빼 둔 외장 디스크처럼 지금 연결되지 않은 드라이브가 스팀 목록에 남아 있으면 설치가 멈추던 문제를 고쳤습니다."
       ],
-      "downloads": 1140,
+      "downloads": 1153,
       "versions": [
         {
           "tag": "v1.0.0",
           "date": "2026-12-12T13:18:30Z",
-          "downloads": 0
+          "downloads": 13
         },
         {
           "tag": "v0.6.25",
@@ -539,12 +539,12 @@ window.MOD_DATA = {
       "notes": [
         "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 293,
+      "downloads": 294,
       "versions": [
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",
-          "downloads": 182
+          "downloads": 183
         },
         {
           "tag": "v0.1.0-beta",
@@ -568,12 +568,12 @@ window.MOD_DATA = {
         "받은 편지함의 임대 제의 메시지와 제의 화면에서 단축키를 누르면 제의한 팀으로 판정하고, 제의 받은 선수를 맨 위에 보여 줘요",
         "다른 구단의 선수 명단 화면에서도 그 구단을 알아봐요"
       ],
-      "downloads": 922,
+      "downloads": 933,
       "versions": [
         {
           "tag": "v0.3.4-beta",
           "date": "2026-12-12T12:04:02Z",
-          "downloads": 36
+          "downloads": 47
         },
         {
           "tag": "v0.3.3-beta",
@@ -631,12 +631,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1817,
+      "downloads": 1822,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 771
+          "downloads": 776
         },
         {
           "tag": "v0.2.0-beta",
@@ -701,12 +701,12 @@ window.MOD_DATA = {
         "해임 통보서, 구단 공식 발표문, 새 감독의 부임 보고와 90일 평가서가 생겼습니다",
         "새 감독의 첫 경기 보고서가 전임 때와 무엇이 달라졌는지 알려 줍니다"
       ],
-      "downloads": 167,
+      "downloads": 169,
       "versions": [
         {
           "tag": "v1.4.0",
           "date": "2026-12-12T11:13:04Z",
-          "downloads": 12
+          "downloads": 14
         },
         {
           "tag": "v1.3.4",

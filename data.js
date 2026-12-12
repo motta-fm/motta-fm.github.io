@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-12T12:58:54.786Z",
-  "total": 14060,
+  "updated": "2026-12-12T13:19:12.445Z",
+  "total": 14094,
   "mods": {
     "playtime": {
       "tag": "v0.45.3-beta",
@@ -216,17 +216,17 @@ window.MOD_DATA = {
         "직접 정한 포지션은 원래 못 뛰는 자리여도 자동화가 안 바꿔요 (예: 공미 → 수미)",
         "[멘토링 자동화] 버튼이 따로 생겼어요 — [자동화 하기]는 개인 훈련만 하고 멘토링 그룹은 안 만들어요"
       ],
-      "downloads": 6495,
+      "downloads": 6514,
       "versions": [
         {
           "tag": "v0.6.15-beta",
           "date": "2026-12-12T12:58:32Z",
-          "downloads": 0
+          "downloads": 18
         },
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 1265
+          "downloads": 1266
         },
         {
           "tag": "v0.6.13-beta",
@@ -451,22 +451,27 @@ window.MOD_DATA = {
       }
     },
     "recap": {
-      "tag": "v0.6.25",
-      "date": "2026-12-10T00:28:51Z",
-      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v0.6.25/fm27-season-recap-kr-v0.6.25-release.zip",
-      "size": 2562551,
-      "file": "fm27-season-recap-kr-v0.6.25-release.zip",
+      "tag": "v1.0.0",
+      "date": "2026-12-12T13:18:30Z",
+      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v1.0.0/fm27-season-recap-kr-v1.0.0-release.zip",
+      "size": 2568207,
+      "file": "fm27-season-recap-kr-v1.0.0-release.zip",
       "notes": [
-        "한눈에 보이는 결산 화면: 모든 페이지가 가장 중요한 내용부터 크게 보여 주도록 바뀌었습니다.",
-        "새 표지: 구단 로고와 이름이 커지고, 이번 시즌 트로피가 큰 그림으로 한 줄에 나옵니다.",
-        "우승한 트로피 구별: 시즌이 끝난 결산에서 우승하지 못한 대회의 트로피는 회색 그림자로 나옵니다."
+        "아직 치르지 않은 컵 대회도 표시: 시즌 중에 결산을 열면 경기 일정이 잡힌 컵 대회가 표지와 대회 페이지에 트로피와 함께 나옵니다.",
+        "아쉬운 점 남기기: 업데이트 안내 카드의 한 줄 남기기나 결산 화면 위쪽의 아쉬운 점 남기기를 누르면 홈페이지의 의견 창이 열립니다.",
+        "설치 오류 수정: 빼 둔 외장 디스크처럼 지금 연결되지 않은 드라이브가 스팀 목록에 남아 있으면 설치가 멈추던 문제를 고쳤습니다."
       ],
-      "downloads": 1139,
+      "downloads": 1140,
       "versions": [
+        {
+          "tag": "v1.0.0",
+          "date": "2026-12-12T13:18:30Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.6.25",
           "date": "2026-12-10T00:28:51Z",
-          "downloads": 332
+          "downloads": 333
         },
         {
           "tag": "v0.6.24",
@@ -563,12 +568,12 @@ window.MOD_DATA = {
         "받은 편지함의 임대 제의 메시지와 제의 화면에서 단축키를 누르면 제의한 팀으로 판정하고, 제의 받은 선수를 맨 위에 보여 줘요",
         "다른 구단의 선수 명단 화면에서도 그 구단을 알아봐요"
       ],
-      "downloads": 912,
+      "downloads": 922,
       "versions": [
         {
           "tag": "v0.3.4-beta",
           "date": "2026-12-12T12:04:02Z",
-          "downloads": 26
+          "downloads": 36
         },
         {
           "tag": "v0.3.3-beta",
@@ -626,12 +631,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1814,
+      "downloads": 1817,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 768
+          "downloads": 771
         },
         {
           "tag": "v0.2.0-beta",
@@ -696,12 +701,12 @@ window.MOD_DATA = {
         "해임 통보서, 구단 공식 발표문, 새 감독의 부임 보고와 90일 평가서가 생겼습니다",
         "새 감독의 첫 경기 보고서가 전임 때와 무엇이 달라졌는지 알려 줍니다"
       ],
-      "downloads": 166,
+      "downloads": 167,
       "versions": [
         {
           "tag": "v1.4.0",
           "date": "2026-12-12T11:13:04Z",
-          "downloads": 11
+          "downloads": 12
         },
         {
           "tag": "v1.3.4",

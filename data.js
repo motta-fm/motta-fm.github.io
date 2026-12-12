@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-12T07:34:12.862Z",
-  "total": 13838,
+  "updated": "2026-12-12T07:55:41.681Z",
+  "total": 13846,
   "mods": {
     "playtime": {
       "tag": "v0.45.3-beta",
@@ -216,12 +216,12 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 6443,
+      "downloads": 6445,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 1215
+          "downloads": 1217
         },
         {
           "tag": "v0.6.13-beta",
@@ -558,12 +558,12 @@ window.MOD_DATA = {
         "게임이 CA를 쉼표 숫자나 범위로 줘도 읽어요",
         "그래도 못 읽으면 까닭을 LogOutput.log에 남겨요"
       ],
-      "downloads": 866,
+      "downloads": 867,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-11T04:04:23Z",
-          "downloads": 254
+          "downloads": 255
         },
         {
           "tag": "v0.3.2-beta",
@@ -616,12 +616,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1781,
+      "downloads": 1782,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 735
+          "downloads": 736
         },
         {
           "tag": "v0.2.0-beta",
@@ -686,17 +686,17 @@ window.MOD_DATA = {
         "경기 전 선발에서 체력 87% 아래인 선수를 92% 이상인 선수로 바꿉니다",
         "선발 바로잡기가 누구를 바꿨는지 경기 보고서에 \"선발 조정\" 줄로 알려 줍니다"
       ],
-      "downloads": 136,
+      "downloads": 140,
       "versions": [
         {
           "tag": "v1.3.4",
           "date": "2026-12-12T07:33:50Z",
-          "downloads": 0
+          "downloads": 3
         },
         {
           "tag": "v1.3.3",
           "date": "2026-12-12T05:53:49Z",
-          "downloads": 10
+          "downloads": 11
         },
         {
           "tag": "v1.3.2",

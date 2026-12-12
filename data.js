@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-12T10:34:14.356Z",
-  "total": 13947,
+  "updated": "2026-12-12T11:13:34.127Z",
+  "total": 13973,
   "mods": {
     "playtime": {
       "tag": "v0.45.3-beta",
@@ -11,12 +11,12 @@ window.MOD_DATA = {
       "notes": [
         "게임 27.2.0에서 메시지 목록 맨 위의 출전시간·재계약 줄이 안 나오던 것을 고쳤어요"
       ],
-      "downloads": 2493,
+      "downloads": 2495,
       "versions": [
         {
           "tag": "v0.45.3-beta",
           "date": "2026-12-10T00:09:33Z",
-          "downloads": 364
+          "downloads": 366
         },
         {
           "tag": "v0.45.2-beta",
@@ -216,12 +216,12 @@ window.MOD_DATA = {
         "경기 몰림·컨디션·고참·부상 위험 → 쉬기 추천은 뺐어요(경기 뒤 휴식은 직접 보거나 게임 스태프에게 맡기세요)",
         "강도 기능은 기본으로 꺼져 있어요 — 쓰려면 강도 탭에서 '추천만' 또는 '자동'을 고르세요"
       ],
-      "downloads": 6469,
+      "downloads": 6476,
       "versions": [
         {
           "tag": "v0.6.14-beta",
           "date": "2026-12-09T02:14:36Z",
-          "downloads": 1241
+          "downloads": 1248
         },
         {
           "tag": "v0.6.13-beta",
@@ -316,12 +316,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 305,
+      "downloads": 308,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 167
+          "downloads": 170
         },
         {
           "tag": "v1.0.13",
@@ -401,12 +401,12 @@ window.MOD_DATA = {
         "지난 시즌 평가는 휴대폰 관리 화면의 '다시 보기'로 다시 볼 수 있어요",
         "세이브를 새 이름으로 저장하면 이전 기록을 이어 받을지 구단주 대화방에서 물어요"
       ],
-      "downloads": 430,
+      "downloads": 431,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-08T23:35:36Z",
-          "downloads": 181
+          "downloads": 182
         },
         {
           "tag": "v0.3.2-beta",
@@ -456,12 +456,12 @@ window.MOD_DATA = {
         "새 표지: 구단 로고와 이름이 커지고, 이번 시즌 트로피가 큰 그림으로 한 줄에 나옵니다.",
         "우승한 트로피 구별: 시즌이 끝난 결산에서 우승하지 못한 대회의 트로피는 회색 그림자로 나옵니다."
       ],
-      "downloads": 1129,
+      "downloads": 1132,
       "versions": [
         {
           "tag": "v0.6.25",
           "date": "2026-12-10T00:28:51Z",
-          "downloads": 322
+          "downloads": 325
         },
         {
           "tag": "v0.6.24",
@@ -529,12 +529,12 @@ window.MOD_DATA = {
       "notes": [
         "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 291,
+      "downloads": 292,
       "versions": [
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",
-          "downloads": 180
+          "downloads": 181
         },
         {
           "tag": "v0.1.0-beta",
@@ -558,12 +558,12 @@ window.MOD_DATA = {
         "게임이 CA를 쉼표 숫자나 범위로 줘도 읽어요",
         "그래도 못 읽으면 까닭을 LogOutput.log에 남겨요"
       ],
-      "downloads": 880,
+      "downloads": 882,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-11T04:04:23Z",
-          "downloads": 268
+          "downloads": 270
         },
         {
           "tag": "v0.3.2-beta",
@@ -616,12 +616,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1798,
+      "downloads": 1802,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 752
+          "downloads": 756
         },
         {
           "tag": "v0.2.0-beta",
@@ -676,22 +676,27 @@ window.MOD_DATA = {
       }
     },
     "dof": {
-      "tag": "v1.3.4",
-      "date": "2026-12-12T07:33:50Z",
-      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.3.4/MOTTA-FM27-DirectorOfFootball-v1.3.4.zip",
-      "size": 3023842,
-      "file": "MOTTA-FM27-DirectorOfFootball-v1.3.4.zip",
+      "tag": "v1.4.0",
+      "date": "2026-12-12T11:13:04Z",
+      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.4.0/MOTTA-FM27-DirectorOfFootball-v1.4.0.zip",
+      "size": 3091032,
+      "file": "MOTTA-FM27-DirectorOfFootball-v1.4.0.zip",
       "notes": [
-        "출전 시간 불만 면담을 감독이 대신 합니다.",
-        "경기 전 선발에서 체력 87% 아래인 선수를 92% 이상인 선수로 바꿉니다",
-        "선발 바로잡기가 누구를 바꿨는지 경기 보고서에 \"선발 조정\" 줄로 알려 줍니다"
+        "새 감독이 오면 포메이션뿐 아니라 경기 운영과 팀 지침도 감독의 축구로 바뀝니다",
+        "해임 통보서, 구단 공식 발표문, 새 감독의 부임 보고와 90일 평가서가 생겼습니다",
+        "새 감독의 첫 경기 보고서가 전임 때와 무엇이 달라졌는지 알려 줍니다"
       ],
-      "downloads": 152,
+      "downloads": 155,
       "versions": [
+        {
+          "tag": "v1.4.0",
+          "date": "2026-12-12T11:13:04Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.3.4",
           "date": "2026-12-12T07:33:50Z",
-          "downloads": 15
+          "downloads": 18
         },
         {
           "tag": "v1.3.3",

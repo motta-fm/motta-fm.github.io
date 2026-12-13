@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-13T13:49:27.854Z",
-  "total": 16095,
+  "updated": "2026-12-13T14:05:56.263Z",
+  "total": 16130,
   "mods": {
     "playtime": {
       "tag": "v0.46.0-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "서로 싫어하는 동료가 있으면 그 선수만 뺀 '뒷담방'이 생겨요(두 명 이상이 싫어할 때, 한 달에 한 번까지)",
         "며칠 전에 하던 일상 이야기를 같은 두 선수가 이어서 해요. 한 골만 넣은 날은 골과 도움 이야기도 나눠요"
       ],
-      "downloads": 2792,
+      "downloads": 2799,
       "versions": [
         {
           "tag": "v0.46.0-beta",
           "date": "2026-12-13T08:32:22Z",
-          "downloads": 143
+          "downloads": 150
         },
         {
           "tag": "v0.45.4-beta",
@@ -218,22 +218,27 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.6.16-beta",
-      "date": "2026-12-13T03:51:28Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.6.16-beta/MOTTA-FM27-ChoreButler-v0.6.16-beta.zip",
-      "size": 1507689,
-      "file": "MOTTA-FM27-ChoreButler-v0.6.16-beta.zip",
+      "tag": "v0.6.17-beta",
+      "date": "2026-12-13T14:05:11Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.6.17-beta/MOTTA-FM27-ChoreButler-v0.6.17-beta.zip",
+      "size": 1509580,
+      "file": "MOTTA-FM27-ChoreButler-v0.6.17-beta.zip",
       "notes": [
-        "1군 훈련을 코치가 맡고 있으면 게임 질문에서 고를 답을 창이 그대로 알려 줘요: '네, 그리고 모든 개인 훈련을 맡겠습니다'",
-        "구단 → 임무 → 위임에서 [직접 관리]로 바꿨다면 아래 [확인]까지 눌러야 해요 — 안 누르면 게임이 계속 물어봐요",
-        "코치가 맡고 있는 동안에는 들어가지 않을 훈련을 선수마다 보내지 않아요"
+        "원래 포지션이 아니어도 전술에 있는 자리를 고를 수 있어요 (예: 윙백 → MR 윙어, 중미 → DM)",
+        "그 자리를 고르면 공 미소유 역할도 함께 바뀌고 [적용]에 같이 들어가요",
+        "새로 나온 자리는 직접 고를 때만 들어가요 — [자동화 하기]가 스스로 고르지 않아요"
       ],
-      "downloads": 7508,
+      "downloads": 7520,
       "versions": [
+        {
+          "tag": "v0.6.17-beta",
+          "date": "2026-12-13T14:05:11Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.6.16-beta",
           "date": "2026-12-13T03:51:28Z",
-          "downloads": 528
+          "downloads": 540
         },
         {
           "tag": "v0.6.15-beta",
@@ -338,12 +343,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 336,
+      "downloads": 337,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 197,
+          "downloads": 198,
           "updates": 296
         },
         {
@@ -436,12 +441,12 @@ window.MOD_DATA = {
         "닫힌 휴대폰 아이콘이 어두운 바탕의 노란 전화기 그림으로 바뀌었어요",
         "휴대폰 아이콘은 세이브를 불러온 뒤에만 보여요(시작 화면에서는 안 보여요)"
       ],
-      "downloads": 493,
+      "downloads": 494,
       "versions": [
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-13T07:45:11Z",
-          "downloads": 43
+          "downloads": 44
         },
         {
           "tag": "v0.3.3-beta",
@@ -496,12 +501,12 @@ window.MOD_DATA = {
         "아쉬운 점 남기기: 업데이트 안내 카드의 한 줄 남기기나 결산 화면 위쪽의 아쉬운 점 남기기를 누르면 홈페이지의 의견 창이 열립니다.",
         "설치 오류 수정: 빼 둔 외장 디스크처럼 지금 연결되지 않은 드라이브가 스팀 목록에 남아 있으면 설치가 멈추던 문제를 고쳤습니다."
       ],
-      "downloads": 1390,
+      "downloads": 1395,
       "versions": [
         {
           "tag": "v1.0.0",
           "date": "2026-12-12T13:18:30Z",
-          "downloads": 250
+          "downloads": 255
         },
         {
           "tag": "v0.6.25",
@@ -603,12 +608,12 @@ window.MOD_DATA = {
         "받은 편지함의 임대 제의 메시지와 제의 화면에서 단축키를 누르면 제의한 팀으로 판정하고, 제의 받은 선수를 맨 위에 보여 줘요",
         "다른 구단의 선수 명단 화면에서도 그 구단을 알아봐요"
       ],
-      "downloads": 1128,
+      "downloads": 1132,
       "versions": [
         {
           "tag": "v0.3.4-beta",
           "date": "2026-12-12T12:04:02Z",
-          "downloads": 242
+          "downloads": 246
         },
         {
           "tag": "v0.3.3-beta",
@@ -666,12 +671,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1911,
+      "downloads": 1913,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 865
+          "downloads": 867
         },
         {
           "tag": "v0.2.0-beta",
@@ -736,12 +741,12 @@ window.MOD_DATA = {
         "잘하고 있는 감독이 재계약과 더 큰 권한을 먼저 요구합니다",
         "새 감독과 선수단을 얼마나 바꿀지 협상에서 정합니다"
       ],
-      "downloads": 220,
+      "downloads": 223,
       "versions": [
         {
           "tag": "v1.7.0",
           "date": "2026-12-13T13:49:00Z",
-          "downloads": 0
+          "downloads": 3
         },
         {
           "tag": "v1.5.0",

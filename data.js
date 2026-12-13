@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-13T03:51:47.985Z",
-  "total": 14969,
+  "updated": "2026-12-13T05:09:43.824Z",
+  "total": 15147,
   "mods": {
     "playtime": {
       "tag": "v0.45.4-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "이미 옮겼다면 설정의 단톡방 메뉴 맨 아래 '지우기'로 이전 팀·떠난 선수 대화를 지울 수 있어요",
         "Gemini 연결에는 Antigravity 앱이 아니라 Antigravity CLI가 필요하다고 안내하고, 설치 창도 고쳤어요"
       ],
-      "downloads": 2528,
+      "downloads": 2565,
       "versions": [
         {
           "tag": "v0.45.4-beta",
           "date": "2026-12-13T03:30:51Z",
-          "downloads": 7
+          "downloads": 44
         },
         {
           "tag": "v0.45.3-beta",
@@ -223,17 +223,17 @@ window.MOD_DATA = {
         "구단 → 임무 → 위임에서 [직접 관리]로 바꿨다면 아래 [확인]까지 눌러야 해요 — 안 누르면 게임이 계속 물어봐요",
         "코치가 맡고 있는 동안에는 들어가지 않을 훈련을 선수마다 보내지 않아요"
       ],
-      "downloads": 6974,
+      "downloads": 7072,
       "versions": [
         {
           "tag": "v0.6.16-beta",
           "date": "2026-12-13T03:51:28Z",
-          "downloads": 0
+          "downloads": 92
         },
         {
           "tag": "v0.6.15-beta",
           "date": "2026-12-12T12:58:32Z",
-          "downloads": 478
+          "downloads": 483
         },
         {
           "tag": "v0.6.14-beta",
@@ -313,7 +313,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 209
+          "downloads": 210
         }
       ],
       "issues": {
@@ -333,7 +333,7 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 322,
+      "downloads": 323,
       "versions": [
         {
           "tag": "v1.0.14",
@@ -393,7 +393,7 @@ window.MOD_DATA = {
         {
           "tag": "v1.0.3",
           "date": "2026-11-29T01:05:15Z",
-          "downloads": 19
+          "downloads": 20
         },
         {
           "tag": "v1.0.1",
@@ -473,12 +473,12 @@ window.MOD_DATA = {
         "아쉬운 점 남기기: 업데이트 안내 카드의 한 줄 남기기나 결산 화면 위쪽의 아쉬운 점 남기기를 누르면 홈페이지의 의견 창이 열립니다.",
         "설치 오류 수정: 빼 둔 외장 디스크처럼 지금 연결되지 않은 드라이브가 스팀 목록에 남아 있으면 설치가 멈추던 문제를 고쳤습니다."
       ],
-      "downloads": 1295,
+      "downloads": 1311,
       "versions": [
         {
           "tag": "v1.0.0",
           "date": "2026-12-12T13:18:30Z",
-          "downloads": 155
+          "downloads": 171
         },
         {
           "tag": "v0.6.25",
@@ -551,12 +551,12 @@ window.MOD_DATA = {
       "notes": [
         "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 302,
+      "downloads": 304,
       "versions": [
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",
-          "downloads": 191
+          "downloads": 193
         },
         {
           "tag": "v0.1.0-beta",
@@ -580,12 +580,12 @@ window.MOD_DATA = {
         "받은 편지함의 임대 제의 메시지와 제의 화면에서 단축키를 누르면 제의한 팀으로 판정하고, 제의 받은 선수를 맨 위에 보여 줘요",
         "다른 구단의 선수 명단 화면에서도 그 구단을 알아봐요"
       ],
-      "downloads": 1051,
+      "downloads": 1062,
       "versions": [
         {
           "tag": "v0.3.4-beta",
           "date": "2026-12-12T12:04:02Z",
-          "downloads": 165
+          "downloads": 176
         },
         {
           "tag": "v0.3.3-beta",
@@ -643,12 +643,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1861,
+      "downloads": 1868,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 815
+          "downloads": 822
         },
         {
           "tag": "v0.2.0-beta",
@@ -713,12 +713,12 @@ window.MOD_DATA = {
         "선수를 팔기 전에 감독에게 먼저 물어볼 수 있습니다.",
         "감독이 자기 축구에 맞춰 선수 역할도 고릅니다."
       ],
-      "downloads": 191,
+      "downloads": 197,
       "versions": [
         {
           "tag": "v1.5.0",
           "date": "2026-12-13T02:50:29Z",
-          "downloads": 6
+          "downloads": 12
         },
         {
           "tag": "v1.4.0",

@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-13T05:17:17.290Z",
-  "total": 15176,
+  "updated": "2026-12-13T05:19:14.082Z",
+  "total": 15181,
   "mods": {
     "playtime": {
       "tag": "v0.45.4-beta",
@@ -333,72 +333,85 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 323,
+      "downloads": 324,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 184
+          "downloads": 185,
+          "updates": 287
         },
         {
           "tag": "v1.0.13",
           "date": "2026-12-06T14:21:07Z",
-          "downloads": 6
+          "downloads": 6,
+          "updates": 21
         },
         {
           "tag": "v1.0.12",
           "date": "2026-12-05T14:03:56Z",
-          "downloads": 70
+          "downloads": 70,
+          "updates": 154
         },
         {
           "tag": "v1.0.11",
           "date": "2026-12-05T12:45:59Z",
-          "downloads": 9
+          "downloads": 9,
+          "updates": 25
         },
         {
           "tag": "v1.0.10",
           "date": "2026-12-05T05:53:22Z",
-          "downloads": 8
+          "downloads": 8,
+          "updates": 78
         },
         {
           "tag": "v1.0.9",
           "date": "2026-12-05T02:21:18Z",
-          "downloads": 2
+          "downloads": 2,
+          "updates": 48
         },
         {
           "tag": "v1.0.8",
           "date": "2026-12-04T00:06:51Z",
-          "downloads": 4
+          "downloads": 4,
+          "updates": 126
         },
         {
           "tag": "v1.0.7",
           "date": "2026-12-03T15:08:38Z",
-          "downloads": 4
+          "downloads": 4,
+          "updates": 34
         },
         {
           "tag": "v1.0.6",
           "date": "2026-12-03T07:21:56Z",
-          "downloads": 2
+          "downloads": 2,
+          "updates": 103
         },
         {
           "tag": "v1.0.5",
           "date": "2026-11-29T15:47:55Z",
-          "downloads": 9
+          "downloads": 9,
+          "updates": 218
         },
         {
           "tag": "v1.0.4",
           "date": "2026-11-29T13:12:34Z",
-          "downloads": 3
+          "downloads": 3,
+          "updates": 50
         },
         {
           "tag": "v1.0.3",
           "date": "2026-11-29T01:05:15Z",
-          "downloads": 20
+          "downloads": 20,
+          "updates": 4
         },
         {
           "tag": "v1.0.1",
           "date": "2026-11-28T23:18:25Z",
-          "downloads": 2
+          "downloads": 2,
+          "updates": 2
         }
       ],
       "issues": {
@@ -418,12 +431,12 @@ window.MOD_DATA = {
         "지난 시즌 평가는 휴대폰 관리 화면의 '다시 보기'로 다시 볼 수 있어요",
         "세이브를 새 이름으로 저장하면 이전 기록을 이어 받을지 구단주 대화방에서 물어요"
       ],
-      "downloads": 445,
+      "downloads": 446,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-08T23:35:36Z",
-          "downloads": 196
+          "downloads": 197
         },
         {
           "tag": "v0.3.2-beta",
@@ -551,12 +564,12 @@ window.MOD_DATA = {
       "notes": [
         "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 304,
+      "downloads": 305,
       "versions": [
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",
-          "downloads": 193
+          "downloads": 194
         },
         {
           "tag": "v0.1.0-beta",
@@ -643,12 +656,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1868,
+      "downloads": 1870,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 822
+          "downloads": 824
         },
         {
           "tag": "v0.2.0-beta",

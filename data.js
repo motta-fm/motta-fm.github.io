@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-13T13:43:02.278Z",
-  "total": 16086,
+  "updated": "2026-12-13T13:49:27.854Z",
+  "total": 16095,
   "mods": {
     "playtime": {
       "tag": "v0.46.0-beta",
@@ -338,12 +338,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 335,
+      "downloads": 336,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 196,
+          "downloads": 197,
           "updates": 296
         },
         {
@@ -436,12 +436,12 @@ window.MOD_DATA = {
         "닫힌 휴대폰 아이콘이 어두운 바탕의 노란 전화기 그림으로 바뀌었어요",
         "휴대폰 아이콘은 세이브를 불러온 뒤에만 보여요(시작 화면에서는 안 보여요)"
       ],
-      "downloads": 492,
+      "downloads": 493,
       "versions": [
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-13T07:45:11Z",
-          "downloads": 42
+          "downloads": 43
         },
         {
           "tag": "v0.3.3-beta",
@@ -496,12 +496,12 @@ window.MOD_DATA = {
         "아쉬운 점 남기기: 업데이트 안내 카드의 한 줄 남기기나 결산 화면 위쪽의 아쉬운 점 남기기를 누르면 홈페이지의 의견 창이 열립니다.",
         "설치 오류 수정: 빼 둔 외장 디스크처럼 지금 연결되지 않은 드라이브가 스팀 목록에 남아 있으면 설치가 멈추던 문제를 고쳤습니다."
       ],
-      "downloads": 1387,
+      "downloads": 1390,
       "versions": [
         {
           "tag": "v1.0.0",
           "date": "2026-12-12T13:18:30Z",
-          "downloads": 247
+          "downloads": 250
         },
         {
           "tag": "v0.6.25",
@@ -574,12 +574,12 @@ window.MOD_DATA = {
       "notes": [
         "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 315,
+      "downloads": 317,
       "versions": [
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",
-          "downloads": 204
+          "downloads": 206
         },
         {
           "tag": "v0.1.0-beta",
@@ -666,12 +666,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1910,
+      "downloads": 1911,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 864
+          "downloads": 865
         },
         {
           "tag": "v0.2.0-beta",
@@ -726,22 +726,27 @@ window.MOD_DATA = {
       }
     },
     "dof": {
-      "tag": "v1.5.0",
-      "date": "2026-12-13T02:50:29Z",
-      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.5.0/MOTTA-FM27-DirectorOfFootball-v1.5.0.zip",
-      "size": 3127428,
-      "file": "MOTTA-FM27-DirectorOfFootball-v1.5.0.zip",
+      "tag": "v1.7.0",
+      "date": "2026-12-13T13:49:00Z",
+      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.7.0/MOTTA-FM27-DirectorOfFootball-v1.7.0.zip",
+      "size": 3178149,
+      "file": "MOTTA-FM27-DirectorOfFootball-v1.7.0.zip",
       "notes": [
-        "단장실이 종이 서류 화면으로 바뀌었습니다.",
-        "선수를 팔기 전에 감독에게 먼저 물어볼 수 있습니다.",
-        "감독이 자기 축구에 맞춰 선수 역할도 고릅니다."
+        "감독 계약서의 '합의하기'에서 대회 우선순위, 유망주 육성, 유임 조건을 정합니다",
+        "잘하고 있는 감독이 재계약과 더 큰 권한을 먼저 요구합니다",
+        "새 감독과 선수단을 얼마나 바꿀지 협상에서 정합니다"
       ],
-      "downloads": 219,
+      "downloads": 220,
       "versions": [
+        {
+          "tag": "v1.7.0",
+          "date": "2026-12-13T13:49:00Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.5.0",
           "date": "2026-12-13T02:50:29Z",
-          "downloads": 34
+          "downloads": 35
         },
         {
           "tag": "v1.4.0",

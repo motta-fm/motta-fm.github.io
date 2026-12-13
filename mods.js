@@ -1,6 +1,6 @@
 // 모드 자료. 내용은 각 저장소 README와 릴리스 노트 원문에서 가져왔다(2026-12-05).
-// shots: 게임에서 직접 찍은 화면과 단장 모드 소개 표지. img/<이름>.webp(1600), <이름>-800.webp, <이름>-400.webp 세 크기가 있어야 한다.
-// 카드 그림은 img/card-<id>.webp(800)와 card-<id>-400.webp: 첫 그림에서 모드 창이 보이는 부분만 자른 것.
+// shots: 게임에서 직접 찍은 화면과 모드별 소개 표지. img/<이름>.webp(1600), <이름>-800.webp, <이름>-400.webp 세 크기가 있어야 한다.
+// 카드 그림은 img/card-<id>.webp(800)와 card-<id>-400.webp: 목록과 추천 영역에서 사용.
 // tag: 카드에 쓰는 짧은 한 줄. also: 그 모드를 보는 사람에게 같이 권하는 모드 둘과 까닭(2026-12-09, 3초 테스트).
 // 버전·날짜·파일·바뀐 점·받은 횟수는 GitHub에서 그때그때 읽는다.
 window.OWNER = "wakoop";
@@ -9,8 +9,9 @@ window.OWNER = "wakoop";
 window.MODS = [
   {
     id: "playtime", repo: "fm27-playtime-chat-kr", asset: /PlaytimeChat.*\.zip$/i,
-    img: "playtime-1", imgAlt: "선수단 단톡방 화면",
+    img: "playtime-cover", imgAlt: "출전시간 알림 & 단톡방 소개 표지",
     shots: [
+      { f: "playtime-cover", alt: "출전시간 알림 & 단톡방 · 출전 약속을 챙기고 선수들과 대화하세요" },
       { f: "playtime-1", alt: "선수단 단톡방: 선수들이 떠드는 대화" },
       { f: "playtime-2", alt: "설정: 점검 주기와 로테이션 도우미" },
       { f: "playtime-3", alt: "메시지함 점검 카드: 먼저 챙길 선수" }
@@ -29,8 +30,9 @@ window.MODS = [
   },
   {
     id: "chore", repo: "fm27-chore-butler-kr", asset: /ChoreButler.*\.zip$/i,
-    img: "chore-1", imgAlt: "훈련 기초 자동화 창",
+    img: "chore-cover", imgAlt: "훈련 기초 자동화 소개 표지",
     shots: [
+      { f: "chore-cover", alt: "훈련 기초 자동화 · 전술에 맞춰 개인 훈련을 한 번에 설정하세요" },
       { f: "chore-1", alt: "개인 훈련: 전술 자리대로 역할을 정함" },
       { f: "chore-2", alt: "멘토링: 유망주와 베테랑으로 그룹을 만듦" },
       { f: "chore-3", alt: "스카우트: 기준보다 낮은 추천을 자동 폐기" }
@@ -49,8 +51,9 @@ window.MODS = [
   },
   {
     id: "transfer", repo: "FM27TransferAlert", asset: /TransferAlert.*\.zip$/i,
-    img: "transfer-1", imgAlt: "이적 마감 알림 창",
+    img: "transfer-cover", imgAlt: "이적시장 마감 알림 소개 표지",
     shots: [
+      { f: "transfer-cover", alt: "이적시장 마감 알림 · 마감 직전, 몸값이 떨어진 선수를 찾아보세요" },
       { f: "transfer-1", alt: "알림 목록: 몸값이 떨어진 선수와 명단에 오른 선수" },
       { f: "transfer-2", alt: "선수 카드: 능력치와 몸값 변화, 게임 선수 화면 열기" }
     ],
@@ -67,8 +70,9 @@ window.MODS = [
   },
   {
     id: "hotline", repo: "fm27-hotline-kr", asset: /Hotline.*\.zip$/i,
-    img: "hotline-1", imgAlt: "게임 화면 오른쪽에 뜬 구단주 핫라인 휴대폰",
+    img: "hotline-cover", imgAlt: "구단주 핫라인 소개 표지",
     shots: [
+      { f: "hotline-cover", alt: "구단주 핫라인 · 구단주가 보낸 요구에 직접 답하세요" },
       { f: "hotline-1", alt: "요구: 진행 중인 요구와 신뢰 등급" },
       { f: "hotline-2", alt: "구단주 대화: 요구 내용과 내기 걸기" },
       { f: "hotline-3", alt: "관리: 화면 모양, 말투, 난이도 설정" },
@@ -91,8 +95,9 @@ window.MODS = [
   },
   {
     id: "recap", repo: "fm27-season-recap-kr", asset: /season-recap.*\.zip$/i,
-    img: "recap-1", imgAlt: "시즌 결산 표지",
+    img: "recap-cover", imgAlt: "시즌 결산 소개 표지",
     shots: [
+      { f: "recap-cover", alt: "시즌 결산 · 순위부터 명경기까지, 한 시즌을 열 장에" },
       { f: "recap-1", alt: "표지: 순위, 승점, 이사회 기대" },
       { f: "recap-2", alt: "명경기와 기자단, 월별 시즌 흐름" }
     ],
@@ -129,8 +134,9 @@ window.MODS = [
   },
   {
     id: "loan", repo: "fm27-loan-fit-kr", asset: /LoanFit.*\.zip$/i,
-    img: "loan-1", imgAlt: "임대 주전 경쟁 창",
+    img: "loan-cover", imgAlt: "임대 주전 경쟁 소개 표지",
     shots: [
+      { f: "loan-cover", alt: "임대 주전 경쟁 · 이 팀에 임대 보내면 주전으로 뛸까요?" },
       { f: "loan-1", alt: "임대 제의에서 열기: 제의 받은 선수, 임대 조건, 그 자리 순위" },
       { f: "loan-2", alt: "임대 간 선수: 약속한 출전과 지금 출전 비교" },
       { f: "loan-3", alt: "우리 선수 목록을 펼쳐 한 명씩 판정 보기" }
@@ -149,8 +155,9 @@ window.MODS = [
   },
   {
     id: "complaint", repo: "fm27-complaint-tuner-kr", asset: /ComplaintTuner.*\.zip$/i,
-    img: "complaint-1", imgAlt: "Complaint Tuner 설정 창",
+    img: "complaint-cover", imgAlt: "출전 불만·재계약 요구 줄이기 소개 표지",
     shots: [
+      { f: "complaint-cover", alt: "출전 불만·재계약 요구 줄이기 · 컵 경기 휴식과 부상 복귀 때 불만을 줄여요" },
       { f: "complaint-1", alt: "설정 창: 기능 넷과 부상 복귀 봐주기 화면" },
       { f: "complaint-2", alt: "컵 경기와 재계약 화면: 숫자를 직접 정함" },
       { f: "complaint-3", alt: "모드를 끄고 한 번, 켜고 한 번 돌린 결과" }

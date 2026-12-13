@@ -1,18 +1,25 @@
 window.MOD_DATA = {
-  "updated": "2026-12-13T02:50:49.864Z",
-  "total": 14898,
+  "updated": "2026-12-13T03:31:33.134Z",
+  "total": 14937,
   "mods": {
     "playtime": {
-      "tag": "v0.45.3-beta",
-      "date": "2026-12-10T00:09:33Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.45.3-beta/MOTTA-FM27-PlaytimeChat-v0.45.3-beta.zip",
-      "size": 2286369,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.45.3-beta.zip",
+      "tag": "v0.45.4-beta",
+      "date": "2026-12-13T03:30:51Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.45.4-beta/MOTTA-FM27-PlaytimeChat-v0.45.4-beta.zip",
+      "size": 2290501,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.45.4-beta.zip",
       "notes": [
-        "게임 27.2.0에서 메시지 목록 맨 위의 출전시간·재계약 줄이 안 나오던 것을 고쳤어요"
+        "감독이 팀을 옮기면 이전 팀 단톡방과 DM이 저절로 치워져요",
+        "이미 옮겼다면 설정의 단톡방 메뉴 맨 아래 '지우기'로 이전 팀·떠난 선수 대화를 지울 수 있어요",
+        "Gemini 연결에는 Antigravity 앱이 아니라 Antigravity CLI가 필요하다고 안내하고, 설치 창도 고쳤어요"
       ],
       "downloads": 2520,
       "versions": [
+        {
+          "tag": "v0.45.4-beta",
+          "date": "2026-12-13T03:30:51Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.45.3-beta",
           "date": "2026-12-10T00:09:33Z",
@@ -216,12 +223,12 @@ window.MOD_DATA = {
         "직접 정한 포지션은 원래 못 뛰는 자리여도 자동화가 안 바꿔요 (예: 공미 → 수미)",
         "[멘토링 자동화] 버튼이 따로 생겼어요 — [자동화 하기]는 개인 훈련만 하고 멘토링 그룹은 안 만들어요"
       ],
-      "downloads": 6946,
+      "downloads": 6965,
       "versions": [
         {
           "tag": "v0.6.15-beta",
           "date": "2026-12-12T12:58:32Z",
-          "downloads": 450
+          "downloads": 469
         },
         {
           "tag": "v0.6.14-beta",
@@ -321,12 +328,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 320,
+      "downloads": 321,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 182
+          "downloads": 183
         },
         {
           "tag": "v1.0.13",
@@ -461,12 +468,12 @@ window.MOD_DATA = {
         "아쉬운 점 남기기: 업데이트 안내 카드의 한 줄 남기기나 결산 화면 위쪽의 아쉬운 점 남기기를 누르면 홈페이지의 의견 창이 열립니다.",
         "설치 오류 수정: 빼 둔 외장 디스크처럼 지금 연결되지 않은 드라이브가 스팀 목록에 남아 있으면 설치가 멈추던 문제를 고쳤습니다."
       ],
-      "downloads": 1283,
+      "downloads": 1289,
       "versions": [
         {
           "tag": "v1.0.0",
           "date": "2026-12-12T13:18:30Z",
-          "downloads": 143
+          "downloads": 149
         },
         {
           "tag": "v0.6.25",
@@ -568,12 +575,12 @@ window.MOD_DATA = {
         "받은 편지함의 임대 제의 메시지와 제의 화면에서 단축키를 누르면 제의한 팀으로 판정하고, 제의 받은 선수를 맨 위에 보여 줘요",
         "다른 구단의 선수 명단 화면에서도 그 구단을 알아봐요"
       ],
-      "downloads": 1043,
+      "downloads": 1049,
       "versions": [
         {
           "tag": "v0.3.4-beta",
           "date": "2026-12-12T12:04:02Z",
-          "downloads": 157
+          "downloads": 163
         },
         {
           "tag": "v0.3.3-beta",
@@ -631,12 +638,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1857,
+      "downloads": 1858,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 811
+          "downloads": 812
         },
         {
           "tag": "v0.2.0-beta",
@@ -701,17 +708,17 @@ window.MOD_DATA = {
         "선수를 팔기 전에 감독에게 먼저 물어볼 수 있습니다.",
         "감독이 자기 축구에 맞춰 선수 역할도 고릅니다."
       ],
-      "downloads": 184,
+      "downloads": 190,
       "versions": [
         {
           "tag": "v1.5.0",
           "date": "2026-12-13T02:50:29Z",
-          "downloads": 0
+          "downloads": 5
         },
         {
           "tag": "v1.4.0",
           "date": "2026-12-12T11:13:04Z",
-          "downloads": 29
+          "downloads": 30
         },
         {
           "tag": "v1.3.4",

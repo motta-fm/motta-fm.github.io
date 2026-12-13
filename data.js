@@ -1,24 +1,29 @@
 window.MOD_DATA = {
-  "updated": "2026-12-13T08:17:29.676Z",
-  "total": 15553,
+  "updated": "2026-12-13T08:33:04.262Z",
+  "total": 15575,
   "mods": {
     "playtime": {
-      "tag": "v0.45.4-beta",
-      "date": "2026-12-13T03:30:51Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.45.4-beta/MOTTA-FM27-PlaytimeChat-v0.45.4-beta.zip",
-      "size": 2290501,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.45.4-beta.zip",
+      "tag": "v0.46.0-beta",
+      "date": "2026-12-13T08:32:22Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.46.0-beta/MOTTA-FM27-PlaytimeChat-v0.46.0-beta.zip",
+      "size": 2324649,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.46.0-beta.zip",
       "notes": [
-        "감독이 팀을 옮기면 이전 팀 단톡방과 DM이 저절로 치워져요",
-        "이미 옮겼다면 설정의 단톡방 메뉴 맨 아래 '지우기'로 이전 팀·떠난 선수 대화를 지울 수 있어요",
-        "Gemini 연결에는 Antigravity 앱이 아니라 Antigravity CLI가 필요하다고 안내하고, 설치 창도 고쳤어요"
+        "감독이 먼저 안부 DM을 보낼 수 있어요: 단톡방 위쪽 연필 버튼 → 부상 중·새로 온·20세 이하 선수",
+        "서로 싫어하는 동료가 있으면 그 선수만 뺀 '뒷담방'이 생겨요(두 명 이상이 싫어할 때, 한 달에 한 번까지)",
+        "며칠 전에 하던 일상 이야기를 같은 두 선수가 이어서 해요. 한 골만 넣은 날은 골과 도움 이야기도 나눠요"
       ],
-      "downloads": 2645,
+      "downloads": 2648,
       "versions": [
+        {
+          "tag": "v0.46.0-beta",
+          "date": "2026-12-13T08:32:22Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.45.4-beta",
           "date": "2026-12-13T03:30:51Z",
-          "downloads": 123
+          "downloads": 126
         },
         {
           "tag": "v0.45.3-beta",
@@ -223,12 +228,12 @@ window.MOD_DATA = {
         "구단 → 임무 → 위임에서 [직접 관리]로 바꿨다면 아래 [확인]까지 눌러야 해요 — 안 누르면 게임이 계속 물어봐요",
         "코치가 맡고 있는 동안에는 들어가지 않을 훈련을 선수마다 보내지 않아요"
       ],
-      "downloads": 7270,
+      "downloads": 7285,
       "versions": [
         {
           "tag": "v0.6.16-beta",
           "date": "2026-12-13T03:51:28Z",
-          "downloads": 290
+          "downloads": 305
         },
         {
           "tag": "v0.6.15-beta",
@@ -431,12 +436,12 @@ window.MOD_DATA = {
         "닫힌 휴대폰 아이콘이 어두운 바탕의 노란 전화기 그림으로 바뀌었어요",
         "휴대폰 아이콘은 세이브를 불러온 뒤에만 보여요(시작 화면에서는 안 보여요)"
       ],
-      "downloads": 458,
+      "downloads": 459,
       "versions": [
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-13T07:45:11Z",
-          "downloads": 8
+          "downloads": 9
         },
         {
           "tag": "v0.3.3-beta",
@@ -491,12 +496,12 @@ window.MOD_DATA = {
         "아쉬운 점 남기기: 업데이트 안내 카드의 한 줄 남기기나 결산 화면 위쪽의 아쉬운 점 남기기를 누르면 홈페이지의 의견 창이 열립니다.",
         "설치 오류 수정: 빼 둔 외장 디스크처럼 지금 연결되지 않은 드라이브가 스팀 목록에 남아 있으면 설치가 멈추던 문제를 고쳤습니다."
       ],
-      "downloads": 1350,
+      "downloads": 1351,
       "versions": [
         {
           "tag": "v1.0.0",
           "date": "2026-12-12T13:18:30Z",
-          "downloads": 210
+          "downloads": 211
         },
         {
           "tag": "v0.6.25",
@@ -598,12 +603,12 @@ window.MOD_DATA = {
         "받은 편지함의 임대 제의 메시지와 제의 화면에서 단축키를 누르면 제의한 팀으로 판정하고, 제의 받은 선수를 맨 위에 보여 줘요",
         "다른 구단의 선수 명단 화면에서도 그 구단을 알아봐요"
       ],
-      "downloads": 1095,
+      "downloads": 1096,
       "versions": [
         {
           "tag": "v0.3.4-beta",
           "date": "2026-12-12T12:04:02Z",
-          "downloads": 209
+          "downloads": 210
         },
         {
           "tag": "v0.3.3-beta",
@@ -661,12 +666,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1886,
+      "downloads": 1887,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 840
+          "downloads": 841
         },
         {
           "tag": "v0.2.0-beta",

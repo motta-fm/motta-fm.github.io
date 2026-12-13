@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-13T08:33:04.262Z",
-  "total": 15575,
+  "updated": "2026-12-13T10:42:07.673Z",
+  "total": 15792,
   "mods": {
     "playtime": {
       "tag": "v0.46.0-beta",
@@ -13,17 +13,17 @@ window.MOD_DATA = {
         "서로 싫어하는 동료가 있으면 그 선수만 뺀 '뒷담방'이 생겨요(두 명 이상이 싫어할 때, 한 달에 한 번까지)",
         "며칠 전에 하던 일상 이야기를 같은 두 선수가 이어서 해요. 한 골만 넣은 날은 골과 도움 이야기도 나눠요"
       ],
-      "downloads": 2648,
+      "downloads": 2706,
       "versions": [
         {
           "tag": "v0.46.0-beta",
           "date": "2026-12-13T08:32:22Z",
-          "downloads": 0
+          "downloads": 57
         },
         {
           "tag": "v0.45.4-beta",
           "date": "2026-12-13T03:30:51Z",
-          "downloads": 126
+          "downloads": 127
         },
         {
           "tag": "v0.45.3-beta",
@@ -228,12 +228,12 @@ window.MOD_DATA = {
         "구단 → 임무 → 위임에서 [직접 관리]로 바꿨다면 아래 [확인]까지 눌러야 해요 — 안 누르면 게임이 계속 물어봐요",
         "코치가 맡고 있는 동안에는 들어가지 않을 훈련을 선수마다 보내지 않아요"
       ],
-      "downloads": 7285,
+      "downloads": 7381,
       "versions": [
         {
           "tag": "v0.6.16-beta",
           "date": "2026-12-13T03:51:28Z",
-          "downloads": 305
+          "downloads": 401
         },
         {
           "tag": "v0.6.15-beta",
@@ -338,13 +338,13 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 330,
+      "downloads": 332,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 191,
-          "updates": 290
+          "downloads": 193,
+          "updates": 291
         },
         {
           "tag": "v1.0.13",
@@ -436,12 +436,12 @@ window.MOD_DATA = {
         "닫힌 휴대폰 아이콘이 어두운 바탕의 노란 전화기 그림으로 바뀌었어요",
         "휴대폰 아이콘은 세이브를 불러온 뒤에만 보여요(시작 화면에서는 안 보여요)"
       ],
-      "downloads": 459,
+      "downloads": 473,
       "versions": [
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-13T07:45:11Z",
-          "downloads": 9
+          "downloads": 23
         },
         {
           "tag": "v0.3.3-beta",
@@ -496,12 +496,12 @@ window.MOD_DATA = {
         "아쉬운 점 남기기: 업데이트 안내 카드의 한 줄 남기기나 결산 화면 위쪽의 아쉬운 점 남기기를 누르면 홈페이지의 의견 창이 열립니다.",
         "설치 오류 수정: 빼 둔 외장 디스크처럼 지금 연결되지 않은 드라이브가 스팀 목록에 남아 있으면 설치가 멈추던 문제를 고쳤습니다."
       ],
-      "downloads": 1351,
+      "downloads": 1367,
       "versions": [
         {
           "tag": "v1.0.0",
           "date": "2026-12-12T13:18:30Z",
-          "downloads": 211
+          "downloads": 227
         },
         {
           "tag": "v0.6.25",
@@ -574,12 +574,12 @@ window.MOD_DATA = {
       "notes": [
         "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 310,
+      "downloads": 312,
       "versions": [
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",
-          "downloads": 199
+          "downloads": 201
         },
         {
           "tag": "v0.1.0-beta",
@@ -603,12 +603,12 @@ window.MOD_DATA = {
         "받은 편지함의 임대 제의 메시지와 제의 화면에서 단축키를 누르면 제의한 팀으로 판정하고, 제의 받은 선수를 맨 위에 보여 줘요",
         "다른 구단의 선수 명단 화면에서도 그 구단을 알아봐요"
       ],
-      "downloads": 1096,
+      "downloads": 1111,
       "versions": [
         {
           "tag": "v0.3.4-beta",
           "date": "2026-12-12T12:04:02Z",
-          "downloads": 210
+          "downloads": 225
         },
         {
           "tag": "v0.3.3-beta",
@@ -666,12 +666,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1887,
+      "downloads": 1897,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 841
+          "downloads": 851
         },
         {
           "tag": "v0.2.0-beta",
@@ -736,12 +736,12 @@ window.MOD_DATA = {
         "선수를 팔기 전에 감독에게 먼저 물어볼 수 있습니다.",
         "감독이 자기 축구에 맞춰 선수 역할도 고릅니다."
       ],
-      "downloads": 209,
+      "downloads": 213,
       "versions": [
         {
           "tag": "v1.5.0",
           "date": "2026-12-13T02:50:29Z",
-          "downloads": 24
+          "downloads": 28
         },
         {
           "tag": "v1.4.0",

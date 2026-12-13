@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-13T14:41:13.749Z",
-  "total": 16193,
+  "updated": "2026-12-13T15:27:05.593Z",
+  "total": 16276,
   "mods": {
     "playtime": {
       "tag": "v0.46.0-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "서로 싫어하는 동료가 있으면 그 선수만 뺀 '뒷담방'이 생겨요(두 명 이상이 싫어할 때, 한 달에 한 번까지)",
         "며칠 전에 하던 일상 이야기를 같은 두 선수가 이어서 해요. 한 골만 넣은 날은 골과 도움 이야기도 나눠요"
       ],
-      "downloads": 2810,
+      "downloads": 2815,
       "versions": [
         {
           "tag": "v0.46.0-beta",
           "date": "2026-12-13T08:32:22Z",
-          "downloads": 161
+          "downloads": 166
         },
         {
           "tag": "v0.45.4-beta",
@@ -228,12 +228,12 @@ window.MOD_DATA = {
         "그 자리를 고르면 공 미소유 역할도 함께 바뀌고 [적용]에 같이 들어가요",
         "새로 나온 자리는 직접 고를 때만 들어가요 — [자동화 하기]가 스스로 고르지 않아요"
       ],
-      "downloads": 7557,
+      "downloads": 7600,
       "versions": [
         {
           "tag": "v0.6.17-beta",
           "date": "2026-12-13T14:05:11Z",
-          "downloads": 35
+          "downloads": 78
         },
         {
           "tag": "v0.6.16-beta",
@@ -441,12 +441,12 @@ window.MOD_DATA = {
         "닫힌 휴대폰 아이콘이 어두운 바탕의 노란 전화기 그림으로 바뀌었어요",
         "휴대폰 아이콘은 세이브를 불러온 뒤에만 보여요(시작 화면에서는 안 보여요)"
       ],
-      "downloads": 498,
+      "downloads": 499,
       "versions": [
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-13T07:45:11Z",
-          "downloads": 48
+          "downloads": 49
         },
         {
           "tag": "v0.3.3-beta",
@@ -491,22 +491,27 @@ window.MOD_DATA = {
       }
     },
     "recap": {
-      "tag": "v1.0.0",
-      "date": "2026-12-12T13:18:30Z",
-      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v1.0.0/fm27-season-recap-kr-v1.0.0-release.zip",
-      "size": 2568207,
-      "file": "fm27-season-recap-kr-v1.0.0-release.zip",
+      "tag": "v1.1.0",
+      "date": "2026-12-13T15:26:45Z",
+      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v1.1.0/fm27-season-recap-kr-v1.1.0-release.zip",
+      "size": 4883877,
+      "file": "fm27-season-recap-kr-v1.1.0-release.zip",
       "notes": [
-        "아직 치르지 않은 컵 대회도 표시: 시즌 중에 결산을 열면 경기 일정이 잡힌 컵 대회가 표지와 대회 페이지에 트로피와 함께 나옵니다.",
-        "아쉬운 점 남기기: 업데이트 안내 카드의 한 줄 남기기나 결산 화면 위쪽의 아쉬운 점 남기기를 누르면 홈페이지의 의견 창이 열립니다.",
-        "설치 오류 수정: 빼 둔 외장 디스크처럼 지금 연결되지 않은 드라이브가 스팀 목록에 남아 있으면 설치가 멈추던 문제를 고쳤습니다."
+        "단축키를 게임 안에서 변경: 결산 화면 위쪽의 설정에서 결산 열기 단축키나 결산 저장 단축키 줄을 누른 뒤 새 키를 누르면 바로 바뀝니다.",
+        "트로피 사진 추가: 트로피 팩이 없어도 챔피언스 리그, 유로파 리그, 컨퍼런스 리그의 실제 트로피 사진이 나옵니다.",
+        "사진이 없는 대회: 빈자리 대신 컵 그림이 나옵니다."
       ],
-      "downloads": 1397,
+      "downloads": 1401,
       "versions": [
+        {
+          "tag": "v1.1.0",
+          "date": "2026-12-13T15:26:45Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.0.0",
           "date": "2026-12-12T13:18:30Z",
-          "downloads": 257
+          "downloads": 261
         },
         {
           "tag": "v0.6.25",
@@ -609,12 +614,12 @@ window.MOD_DATA = {
         "한 선수가 뛸 수 있는 자리마다 판정과 순위를 보여 주고, 누르면 그 자리로 바꿔 봐요",
         "같은 선수에게 임대 제의가 여럿 오면 구단을 눌러 가며 어디서 뛸 수 있는지 비교해요"
       ],
-      "downloads": 1135,
+      "downloads": 1155,
       "versions": [
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-13T14:40:54Z",
-          "downloads": 0
+          "downloads": 20
         },
         {
           "tag": "v0.3.4-beta",
@@ -677,12 +682,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1915,
+      "downloads": 1920,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 869
+          "downloads": 874
         },
         {
           "tag": "v0.2.0-beta",
@@ -747,12 +752,12 @@ window.MOD_DATA = {
         "잘하고 있는 감독이 재계약과 더 큰 권한을 먼저 요구합니다",
         "새 감독과 선수단을 얼마나 바꿀지 협상에서 정합니다"
       ],
-      "downloads": 226,
+      "downloads": 231,
       "versions": [
         {
           "tag": "v1.7.0",
           "date": "2026-12-13T13:49:00Z",
-          "downloads": 6
+          "downloads": 11
         },
         {
           "tag": "v1.5.0",

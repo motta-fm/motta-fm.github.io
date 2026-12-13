@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-13T01:59:48.110Z",
-  "total": 14851,
+  "updated": "2026-12-13T02:50:49.864Z",
+  "total": 14898,
   "mods": {
     "playtime": {
       "tag": "v0.45.3-beta",
@@ -11,12 +11,12 @@ window.MOD_DATA = {
       "notes": [
         "게임 27.2.0에서 메시지 목록 맨 위의 출전시간·재계약 줄이 안 나오던 것을 고쳤어요"
       ],
-      "downloads": 2519,
+      "downloads": 2520,
       "versions": [
         {
           "tag": "v0.45.3-beta",
           "date": "2026-12-10T00:09:33Z",
-          "downloads": 390
+          "downloads": 391
         },
         {
           "tag": "v0.45.2-beta",
@@ -216,12 +216,12 @@ window.MOD_DATA = {
         "직접 정한 포지션은 원래 못 뛰는 자리여도 자동화가 안 바꿔요 (예: 공미 → 수미)",
         "[멘토링 자동화] 버튼이 따로 생겼어요 — [자동화 하기]는 개인 훈련만 하고 멘토링 그룹은 안 만들어요"
       ],
-      "downloads": 6916,
+      "downloads": 6946,
       "versions": [
         {
           "tag": "v0.6.15-beta",
           "date": "2026-12-12T12:58:32Z",
-          "downloads": 420
+          "downloads": 450
         },
         {
           "tag": "v0.6.14-beta",
@@ -461,12 +461,12 @@ window.MOD_DATA = {
         "아쉬운 점 남기기: 업데이트 안내 카드의 한 줄 남기기나 결산 화면 위쪽의 아쉬운 점 남기기를 누르면 홈페이지의 의견 창이 열립니다.",
         "설치 오류 수정: 빼 둔 외장 디스크처럼 지금 연결되지 않은 드라이브가 스팀 목록에 남아 있으면 설치가 멈추던 문제를 고쳤습니다."
       ],
-      "downloads": 1275,
+      "downloads": 1283,
       "versions": [
         {
           "tag": "v1.0.0",
           "date": "2026-12-12T13:18:30Z",
-          "downloads": 135
+          "downloads": 143
         },
         {
           "tag": "v0.6.25",
@@ -539,12 +539,12 @@ window.MOD_DATA = {
       "notes": [
         "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 300,
+      "downloads": 301,
       "versions": [
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",
-          "downloads": 189
+          "downloads": 190
         },
         {
           "tag": "v0.1.0-beta",
@@ -568,12 +568,12 @@ window.MOD_DATA = {
         "받은 편지함의 임대 제의 메시지와 제의 화면에서 단축키를 누르면 제의한 팀으로 판정하고, 제의 받은 선수를 맨 위에 보여 줘요",
         "다른 구단의 선수 명단 화면에서도 그 구단을 알아봐요"
       ],
-      "downloads": 1039,
+      "downloads": 1043,
       "versions": [
         {
           "tag": "v0.3.4-beta",
           "date": "2026-12-12T12:04:02Z",
-          "downloads": 153
+          "downloads": 157
         },
         {
           "tag": "v0.3.3-beta",
@@ -631,12 +631,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1855,
+      "downloads": 1857,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 809
+          "downloads": 811
         },
         {
           "tag": "v0.2.0-beta",
@@ -691,22 +691,27 @@ window.MOD_DATA = {
       }
     },
     "dof": {
-      "tag": "v1.4.0",
-      "date": "2026-12-12T11:13:04Z",
-      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.4.0/MOTTA-FM27-DirectorOfFootball-v1.4.0.zip",
-      "size": 3091032,
-      "file": "MOTTA-FM27-DirectorOfFootball-v1.4.0.zip",
+      "tag": "v1.5.0",
+      "date": "2026-12-13T02:50:29Z",
+      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.5.0/MOTTA-FM27-DirectorOfFootball-v1.5.0.zip",
+      "size": 3127428,
+      "file": "MOTTA-FM27-DirectorOfFootball-v1.5.0.zip",
       "notes": [
-        "새 감독이 오면 포메이션뿐 아니라 경기 운영과 팀 지침도 감독의 축구로 바뀝니다",
-        "해임 통보서, 구단 공식 발표문, 새 감독의 부임 보고와 90일 평가서가 생겼습니다",
-        "새 감독의 첫 경기 보고서가 전임 때와 무엇이 달라졌는지 알려 줍니다"
+        "단장실이 종이 서류 화면으로 바뀌었습니다.",
+        "선수를 팔기 전에 감독에게 먼저 물어볼 수 있습니다.",
+        "감독이 자기 축구에 맞춰 선수 역할도 고릅니다."
       ],
-      "downloads": 183,
+      "downloads": 184,
       "versions": [
+        {
+          "tag": "v1.5.0",
+          "date": "2026-12-13T02:50:29Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.4.0",
           "date": "2026-12-12T11:13:04Z",
-          "downloads": 28
+          "downloads": 29
         },
         {
           "tag": "v1.3.4",

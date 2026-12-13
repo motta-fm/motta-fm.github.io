@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-13T05:43:54.133Z",
-  "total": 15253,
+  "updated": "2026-12-13T06:04:22.883Z",
+  "total": 15291,
   "mods": {
     "playtime": {
       "tag": "v0.45.4-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "이미 옮겼다면 설정의 단톡방 메뉴 맨 아래 '지우기'로 이전 팀·떠난 선수 대화를 지울 수 있어요",
         "Gemini 연결에는 Antigravity 앱이 아니라 Antigravity CLI가 필요하다고 안내하고, 설치 창도 고쳤어요"
       ],
-      "downloads": 2585,
+      "downloads": 2594,
       "versions": [
         {
           "tag": "v0.45.4-beta",
           "date": "2026-12-13T03:30:51Z",
-          "downloads": 64
+          "downloads": 73
         },
         {
           "tag": "v0.45.3-beta",
@@ -223,12 +223,12 @@ window.MOD_DATA = {
         "구단 → 임무 → 위임에서 [직접 관리]로 바꿨다면 아래 [확인]까지 눌러야 해요 — 안 누르면 게임이 계속 물어봐요",
         "코치가 맡고 있는 동안에는 들어가지 않을 훈련을 선수마다 보내지 않아요"
       ],
-      "downloads": 7116,
+      "downloads": 7135,
       "versions": [
         {
           "tag": "v0.6.16-beta",
           "date": "2026-12-13T03:51:28Z",
-          "downloads": 136
+          "downloads": 155
         },
         {
           "tag": "v0.6.15-beta",
@@ -486,12 +486,12 @@ window.MOD_DATA = {
         "아쉬운 점 남기기: 업데이트 안내 카드의 한 줄 남기기나 결산 화면 위쪽의 아쉬운 점 남기기를 누르면 홈페이지의 의견 창이 열립니다.",
         "설치 오류 수정: 빼 둔 외장 디스크처럼 지금 연결되지 않은 드라이브가 스팀 목록에 남아 있으면 설치가 멈추던 문제를 고쳤습니다."
       ],
-      "downloads": 1321,
+      "downloads": 1324,
       "versions": [
         {
           "tag": "v1.0.0",
           "date": "2026-12-12T13:18:30Z",
-          "downloads": 181
+          "downloads": 184
         },
         {
           "tag": "v0.6.25",
@@ -593,12 +593,12 @@ window.MOD_DATA = {
         "받은 편지함의 임대 제의 메시지와 제의 화면에서 단축키를 누르면 제의한 팀으로 판정하고, 제의 받은 선수를 맨 위에 보여 줘요",
         "다른 구단의 선수 명단 화면에서도 그 구단을 알아봐요"
       ],
-      "downloads": 1069,
+      "downloads": 1073,
       "versions": [
         {
           "tag": "v0.3.4-beta",
           "date": "2026-12-12T12:04:02Z",
-          "downloads": 183
+          "downloads": 187
         },
         {
           "tag": "v0.3.3-beta",
@@ -656,12 +656,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1875,
+      "downloads": 1878,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 829
+          "downloads": 832
         },
         {
           "tag": "v0.2.0-beta",
@@ -716,23 +716,18 @@ window.MOD_DATA = {
       }
     },
     "dof": {
-      "tag": "v1.6.0",
-      "date": "2026-12-13T05:43:05Z",
-      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.6.0/MOTTA-FM27-DirectorOfFootball-v1.6.0.zip",
-      "size": 3144886,
-      "file": "MOTTA-FM27-DirectorOfFootball-v1.6.0.zip",
+      "tag": "v1.5.0",
+      "date": "2026-12-13T02:50:29Z",
+      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.5.0/MOTTA-FM27-DirectorOfFootball-v1.5.0.zip",
+      "size": 3127428,
+      "file": "MOTTA-FM27-DirectorOfFootball-v1.5.0.zip",
       "notes": [
-        "영입 요청서에서 다른 팀 선수를 골라 감독의 생각을 물을 수 있습니다",
-        "감독이 충분하다고 한 선수를 사면 요청이 끝나고, 감독이 원한 영입으로 봅니다",
-        "감독이 기회를 주겠다고 한 선수는 60일 동안 비슷한 선수보다 먼저 선발과 교체에 씁니다"
+        "단장실이 종이 서류 화면으로 바뀌었습니다.",
+        "선수를 팔기 전에 감독에게 먼저 물어볼 수 있습니다.",
+        "감독이 자기 축구에 맞춰 선수 역할도 고릅니다."
       ],
       "downloads": 203,
       "versions": [
-        {
-          "tag": "v1.6.0",
-          "date": "2026-12-13T05:43:05Z",
-          "downloads": 0
-        },
         {
           "tag": "v1.5.0",
           "date": "2026-12-13T02:50:29Z",

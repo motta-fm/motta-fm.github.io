@@ -2,7 +2,7 @@
 // 끄려면 GOAT를 빈 글자로 바꾼다. index.html과 stats.html이 함께 쓴다.
 // 월요일 성적표(비공개 저장소 wakoop/fm27-reports의 scripts/weekly.mjs)가 아래 이름 그대로 숫자를 읽는다. 이름을 바꾸면 그쪽도 바꾼다.
 (() => {
-  const GOAT = "";
+  const GOAT = "motta-fm";
   if (!GOAT) return;
   const s = document.createElement("script");
   s.async = true;

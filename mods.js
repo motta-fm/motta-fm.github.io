@@ -171,9 +171,9 @@ window.MODS = [
     id: "dof", repo: "fm27-director-of-football-kr", asset: /DirectorOfFootball.*\.zip$/i,
     img: "dof-1", imgAlt: "감독이 올린 경기 보고서",
     shots: [
-      { f: "dof-1", alt: "경기 보고서: 경기마다 감독이 신뢰도와 원하는 선수를 보고" },
-      { f: "dof-2", alt: "영입 요청서: 감독이 고른 후보를 결재로 정함" },
-      { f: "dof-3", alt: "스카우트 보고서와 이사회 최후통첩" }
+      { f: "dof-1", alt: "새 단장실의 경기 보고서: 왼쪽 서류함에서 고르고 가운데 종이에서 읽음" },
+      { f: "dof-2", alt: "판매 의견서: 선수를 팔기 전에 감독에게 묻고 답을 받음" },
+      { f: "dof-3", alt: "감독 해임 통보서: 도장을 찍으면 감독이 떠남" }
     ],
     name: "Director of Football",
     tag: "단장이 되어 서류로 결재",

@@ -57,7 +57,9 @@ for (const m of MODS) {
   const downloads = rels.reduce((s, r) => s + zipCount(r), 0);
   total += downloads;
   // 판마다 받은 횟수 (현황 페이지 stats.html이 씀)
-  const versions = rels.map(r => ({ tag: r.tag_name, date: r.published_at, downloads: zipCount(r) }));
+  // updates: ZIP이 아니라 DLL로 자동 업데이트한 횟수(이적시장 마감 알림). 화면에는 안 쓰고 월요일 성적표만 읽는다
+  const dllCount = r => (r.assets || []).filter(x => /\.dll$/i.test(x.name)).reduce((t, x) => t + x.download_count, 0);
+  const versions = rels.map(r => ({ tag: r.tag_name, date: r.published_at, downloads: zipCount(r), ...(dllCount(r) ? { updates: dllCount(r) } : {}) }));
   // 버그 제보 = 그 저장소의 이슈(풀 리퀘스트는 뺌). 최근 것 100개까지
   const iss = (await gh(`/repos/${OWNER}/${m.repo}/issues?state=all&per_page=100&sort=created&direction=desc`)).filter(x => !x.pull_request);
   const issues = {

@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-14T12:28:43.285Z",
-  "total": 17396,
+  "updated": "2026-12-14T12:53:47.094Z",
+  "total": 17453,
   "mods": {
     "playtime": {
       "tag": "v0.46.0-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "서로 싫어하는 동료가 있으면 그 선수만 뺀 '뒷담방'이 생겨요(두 명 이상이 싫어할 때, 한 달에 한 번까지)",
         "며칠 전에 하던 일상 이야기를 같은 두 선수가 이어서 해요. 한 골만 넣은 날은 골과 도움 이야기도 나눠요"
       ],
-      "downloads": 2916,
+      "downloads": 2922,
       "versions": [
         {
           "tag": "v0.46.0-beta",
           "date": "2026-12-13T08:32:22Z",
-          "downloads": 267
+          "downloads": 272
         },
         {
           "tag": "v0.45.4-beta",
@@ -28,7 +28,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.45.3-beta",
           "date": "2026-12-10T00:09:33Z",
-          "downloads": 393
+          "downloads": 394
         },
         {
           "tag": "v0.45.2-beta",
@@ -228,12 +228,12 @@ window.MOD_DATA = {
         "그 자리를 고르면 공 미소유 역할도 함께 바뀌고 [적용]에 같이 들어가요",
         "새로 나온 자리는 직접 고를 때만 들어가요 — [자동화 하기]가 스스로 고르지 않아요"
       ],
-      "downloads": 8152,
+      "downloads": 8169,
       "versions": [
         {
           "tag": "v0.6.17-beta",
           "date": "2026-12-13T14:05:11Z",
-          "downloads": 627
+          "downloads": 644
         },
         {
           "tag": "v0.6.16-beta",
@@ -441,12 +441,12 @@ window.MOD_DATA = {
         "닫힌 휴대폰 아이콘이 어두운 바탕의 노란 전화기 그림으로 바뀌었어요",
         "휴대폰 아이콘은 세이브를 불러온 뒤에만 보여요(시작 화면에서는 안 보여요)"
       ],
-      "downloads": 517,
+      "downloads": 519,
       "versions": [
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-13T07:45:11Z",
-          "downloads": 67
+          "downloads": 69
         },
         {
           "tag": "v0.3.3-beta",
@@ -501,12 +501,12 @@ window.MOD_DATA = {
         "트로피 사진 추가: 트로피 팩이 없어도 챔피언스 리그, 유로파 리그, 컨퍼런스 리그의 실제 트로피 사진이 나옵니다.",
         "사진이 없는 대회: 빈자리 대신 컵 그림이 나옵니다."
       ],
-      "downloads": 1582,
+      "downloads": 1588,
       "versions": [
         {
           "tag": "v1.1.0",
           "date": "2026-12-13T15:26:45Z",
-          "downloads": 181
+          "downloads": 187
         },
         {
           "tag": "v1.0.0",
@@ -612,17 +612,17 @@ window.MOD_DATA = {
       "notes": [
         "게임의 인게임 에디터(유료 DLC)가 없어 선수 능력(CA)을 읽지 못하면 창에 그 까닭을 알려 줘요. 주전 판정에는 인게임 에디터가 필요해요"
       ],
-      "downloads": 1346,
+      "downloads": 1366,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-14T12:27:59Z",
-          "downloads": 0
+          "downloads": 18
         },
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-13T14:40:54Z",
-          "downloads": 211
+          "downloads": 213
         },
         {
           "tag": "v0.3.4-beta",
@@ -685,12 +685,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1950,
+      "downloads": 1954,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 904
+          "downloads": 908
         },
         {
           "tag": "v0.2.0-beta",
@@ -745,22 +745,27 @@ window.MOD_DATA = {
       }
     },
     "dof": {
-      "tag": "v1.7.0",
-      "date": "2026-12-13T13:49:00Z",
-      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.7.0/MOTTA-FM27-DirectorOfFootball-v1.7.0.zip",
-      "size": 3178149,
-      "file": "MOTTA-FM27-DirectorOfFootball-v1.7.0.zip",
+      "tag": "v1.8.0",
+      "date": "2026-12-14T12:53:18Z",
+      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.8.0/MOTTA-FM27-DirectorOfFootball-v1.8.0.zip",
+      "size": 3193426,
+      "file": "MOTTA-FM27-DirectorOfFootball-v1.8.0.zip",
       "notes": [
-        "감독 계약서의 '합의하기'에서 대회 우선순위, 유망주 육성, 유임 조건을 정합니다",
-        "잘하고 있는 감독이 재계약과 더 큰 권한을 먼저 요구합니다",
-        "새 감독과 선수단을 얼마나 바꿀지 협상에서 정합니다"
+        "선수가 떠나고 싶어 하면 감독에게 그렇게 말하고 판매를 설득할 수 있습니다",
+        "'여러 명 빼 보기'로 선수들이 떠난 뒤 모자란 자리와 필요한 영입을 미리 봅니다",
+        "6개월이나 1년 안에 계약이 끝나는 선수를 한꺼번에 골라 볼 수 있습니다"
       ],
-      "downloads": 258,
+      "downloads": 260,
       "versions": [
+        {
+          "tag": "v1.8.0",
+          "date": "2026-12-14T12:53:18Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.7.0",
           "date": "2026-12-13T13:49:00Z",
-          "downloads": 38
+          "downloads": 40
         },
         {
           "tag": "v1.5.0",

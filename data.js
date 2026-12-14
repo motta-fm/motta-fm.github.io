@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-14T19:41:25.733Z",
-  "total": 17764,
+  "updated": "2026-12-14T22:27:46.875Z",
+  "total": 17781,
   "mods": {
     "playtime": {
       "tag": "v0.46.0-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "서로 싫어하는 동료가 있으면 그 선수만 뺀 '뒷담방'이 생겨요(두 명 이상이 싫어할 때, 한 달에 한 번까지)",
         "며칠 전에 하던 일상 이야기를 같은 두 선수가 이어서 해요. 한 골만 넣은 날은 골과 도움 이야기도 나눠요"
       ],
-      "downloads": 2944,
+      "downloads": 2946,
       "versions": [
         {
           "tag": "v0.46.0-beta",
           "date": "2026-12-13T08:32:22Z",
-          "downloads": 294
+          "downloads": 296
         },
         {
           "tag": "v0.45.4-beta",
@@ -228,12 +228,12 @@ window.MOD_DATA = {
         "그 자리를 고르면 공 미소유 역할도 함께 바뀌고 [적용]에 같이 들어가요",
         "새로 나온 자리는 직접 고를 때만 들어가요 — [자동화 하기]가 스스로 고르지 않아요"
       ],
-      "downloads": 8275,
+      "downloads": 8278,
       "versions": [
         {
           "tag": "v0.6.17-beta",
           "date": "2026-12-13T14:05:11Z",
-          "downloads": 749
+          "downloads": 752
         },
         {
           "tag": "v0.6.16-beta",
@@ -501,12 +501,12 @@ window.MOD_DATA = {
         "트로피 사진 추가: 트로피 팩이 없어도 챔피언스 리그, 유로파 리그, 컨퍼런스 리그의 실제 트로피 사진이 나옵니다.",
         "사진이 없는 대회: 빈자리 대신 컵 그림이 나옵니다."
       ],
-      "downloads": 1621,
+      "downloads": 1625,
       "versions": [
         {
           "tag": "v1.1.0",
           "date": "2026-12-13T15:26:45Z",
-          "downloads": 220
+          "downloads": 224
         },
         {
           "tag": "v1.0.0",
@@ -584,12 +584,12 @@ window.MOD_DATA = {
       "notes": [
         "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 330,
+      "downloads": 331,
       "versions": [
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",
-          "downloads": 219
+          "downloads": 220
         },
         {
           "tag": "v0.1.0-beta",
@@ -612,12 +612,12 @@ window.MOD_DATA = {
       "notes": [
         "게임의 인게임 에디터(유료 DLC)가 없어 선수 능력(CA)을 읽지 못하면 창에 그 까닭을 알려 줘요. 주전 판정에는 인게임 에디터가 필요해요"
       ],
-      "downloads": 1467,
+      "downloads": 1474,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-14T12:27:59Z",
-          "downloads": 119
+          "downloads": 126
         },
         {
           "tag": "v0.4.0-beta",

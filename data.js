@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-14T23:25:26.740Z",
-  "total": 17806,
+  "updated": "2026-12-14T23:42:00.379Z",
+  "total": 17828,
   "mods": {
     "playtime": {
       "tag": "v0.46.0-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "서로 싫어하는 동료가 있으면 그 선수만 뺀 '뒷담방'이 생겨요(두 명 이상이 싫어할 때, 한 달에 한 번까지)",
         "며칠 전에 하던 일상 이야기를 같은 두 선수가 이어서 해요. 한 골만 넣은 날은 골과 도움 이야기도 나눠요"
       ],
-      "downloads": 2947,
+      "downloads": 2948,
       "versions": [
         {
           "tag": "v0.46.0-beta",
           "date": "2026-12-13T08:32:22Z",
-          "downloads": 297
+          "downloads": 298
         },
         {
           "tag": "v0.45.4-beta",
@@ -228,12 +228,12 @@ window.MOD_DATA = {
         "그 자리를 고르면 공 미소유 역할도 함께 바뀌고 [적용]에 같이 들어가요",
         "새로 나온 자리는 직접 고를 때만 들어가요 — [자동화 하기]가 스스로 고르지 않아요"
       ],
-      "downloads": 8281,
+      "downloads": 8282,
       "versions": [
         {
           "tag": "v0.6.17-beta",
           "date": "2026-12-13T14:05:11Z",
-          "downloads": 755
+          "downloads": 756
         },
         {
           "tag": "v0.6.16-beta",
@@ -333,18 +333,23 @@ window.MOD_DATA = {
       }
     },
     "transfer": {
-      "tag": "v1.0.14",
-      "date": "2026-12-06T15:05:41Z",
-      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.0.14/MOTTA-FM27TransferAlert-1.0.14.zip",
-      "size": 1548012,
-      "file": "MOTTA-FM27TransferAlert-1.0.14.zip",
+      "tag": "v1.1.0",
+      "date": "2026-12-14T23:41:27Z",
+      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.1.0/MOTTA-FM27TransferAlert-1.1.0.zip",
+      "size": 1570811,
+      "file": "MOTTA-FM27TransferAlert-1.1.0.zip",
       "notes": [
-        "목록이 날짜별로 묶여요(최신순일 때). 날짜는 묶음 머리말로 올라가요",
-        "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
-        "줄이 조금 낮아져 한 화면에 더 많이 보여요"
+        "포지션 필터가 생겼어요. GK부터 ST까지 열 자리 중에서 골라요(설정 → 선수 필터)",
+        "필터 조건을 '유망주', '싼 백업' 같은 이름으로 여섯 개까지 저장하고 한 번에 바꿔요",
+        "찜한 선수의 몸값이 더 떨어지거나 명단에서 빠지면 알려 줘요"
       ],
       "downloads": 350,
       "versions": [
+        {
+          "tag": "v1.1.0",
+          "date": "2026-12-14T23:41:27Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
@@ -501,12 +506,12 @@ window.MOD_DATA = {
         "지난 시즌 최종 결산이 만들어지지 않던 문제 수정: 유럽 리그처럼 두 해에 걸친 시즌에서 클럽 월드컵에 오래 남으면 최종 결산이 나오지 않았습니다.",
         "\"예정\"과 \"진행 중\" 표시: 아직 치르지 않은 컵에는 \"예정\", 치르는 중인 컵에는 \"진행 중\"이 나옵니다."
       ],
-      "downloads": 1636,
+      "downloads": 1638,
       "versions": [
         {
           "tag": "v1.1.1",
           "date": "2026-12-14T22:47:21Z",
-          "downloads": 10
+          "downloads": 12
         },
         {
           "tag": "v1.1.0",
@@ -617,12 +622,12 @@ window.MOD_DATA = {
       "notes": [
         "게임의 인게임 에디터(유료 DLC)가 없어 선수 능력(CA)을 읽지 못하면 창에 그 까닭을 알려 줘요. 주전 판정에는 인게임 에디터가 필요해요"
       ],
-      "downloads": 1478,
+      "downloads": 1481,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-14T12:27:59Z",
-          "downloads": 130
+          "downloads": 133
         },
         {
           "tag": "v0.4.0-beta",
@@ -692,12 +697,12 @@ window.MOD_DATA = {
         "추천 설정 셋(현실적·균형·편하게): 설정 창 왼쪽 아래에서 세기 숫자와 추가 스위치를 한 번에 바꿔요",
         "컵 골키퍼처럼 약속한 역할을 따지는 줄을 더했어요(컵 경기 봐주기 화면, 기본 끔)"
       ],
-      "downloads": 1970,
+      "downloads": 1984,
       "versions": [
         {
           "tag": "v0.3.0-beta",
           "date": "2026-12-14T23:24:58Z",
-          "downloads": 0
+          "downloads": 14
         },
         {
           "tag": "v0.2.1-beta",
@@ -767,12 +772,12 @@ window.MOD_DATA = {
         "검색 칸에 '명단에 없는 다른 나라·무직 감독도 이름을 치면 찾습니다' 안내를 넣었습니다",
         "이름이 같은 선수가 많아도 감독과 코치를 먼저 찾고, 이름이 꼭 같은 사람을 맨 위에 보여 줍니다"
       ],
-      "downloads": 284,
+      "downloads": 285,
       "versions": [
         {
           "tag": "v1.8.1",
           "date": "2026-12-14T23:00:00Z",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "tag": "v1.8.0",

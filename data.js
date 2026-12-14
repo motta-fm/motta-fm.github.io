@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-14T23:00:45.527Z",
-  "total": 17793,
+  "updated": "2026-12-14T23:25:26.740Z",
+  "total": 17806,
   "mods": {
     "playtime": {
       "tag": "v0.46.0-beta",
@@ -228,12 +228,12 @@ window.MOD_DATA = {
         "그 자리를 고르면 공 미소유 역할도 함께 바뀌고 [적용]에 같이 들어가요",
         "새로 나온 자리는 직접 고를 때만 들어가요 — [자동화 하기]가 스스로 고르지 않아요"
       ],
-      "downloads": 8280,
+      "downloads": 8281,
       "versions": [
         {
           "tag": "v0.6.17-beta",
           "date": "2026-12-13T14:05:11Z",
-          "downloads": 754
+          "downloads": 755
         },
         {
           "tag": "v0.6.16-beta",
@@ -501,12 +501,12 @@ window.MOD_DATA = {
         "지난 시즌 최종 결산이 만들어지지 않던 문제 수정: 유럽 리그처럼 두 해에 걸친 시즌에서 클럽 월드컵에 오래 남으면 최종 결산이 나오지 않았습니다.",
         "\"예정\"과 \"진행 중\" 표시: 아직 치르지 않은 컵에는 \"예정\", 치르는 중인 컵에는 \"진행 중\"이 나옵니다."
       ],
-      "downloads": 1627,
+      "downloads": 1636,
       "versions": [
         {
           "tag": "v1.1.1",
           "date": "2026-12-14T22:47:21Z",
-          "downloads": 1
+          "downloads": 10
         },
         {
           "tag": "v1.1.0",
@@ -617,12 +617,12 @@ window.MOD_DATA = {
       "notes": [
         "게임의 인게임 에디터(유료 DLC)가 없어 선수 능력(CA)을 읽지 못하면 창에 그 까닭을 알려 줘요. 주전 판정에는 인게임 에디터가 필요해요"
       ],
-      "downloads": 1477,
+      "downloads": 1478,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-14T12:27:59Z",
-          "downloads": 129
+          "downloads": 130
         },
         {
           "tag": "v0.4.0-beta",
@@ -682,16 +682,23 @@ window.MOD_DATA = {
       }
     },
     "complaint": {
-      "tag": "v0.2.1-beta",
-      "date": "2026-12-10T01:53:23Z",
-      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.2.1-beta/MOTTA-FM27-ComplaintTuner-v0.2.1-beta.zip",
-      "size": 1353247,
-      "file": "MOTTA-FM27-ComplaintTuner-v0.2.1-beta.zip",
+      "tag": "v0.3.0-beta",
+      "date": "2026-12-14T23:24:58Z",
+      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.3.0-beta/MOTTA-FM27-ComplaintTuner-v0.3.0-beta.zip",
+      "size": 1369135,
+      "file": "MOTTA-FM27-ComplaintTuner-v0.3.0-beta.zip",
       "notes": [
-        "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
+        "새 기능 '빡빡한 일정 봐주기': 75분 이상 뛴 선수가 3일 안의 다음 경기를 쉬면 불만이 절반만 쌓여요(우리 구단만)",
+        "추천 설정 셋(현실적·균형·편하게): 설정 창 왼쪽 아래에서 세기 숫자와 추가 스위치를 한 번에 바꿔요",
+        "컵 골키퍼처럼 약속한 역할을 따지는 줄을 더했어요(컵 경기 봐주기 화면, 기본 끔)"
       ],
       "downloads": 1970,
       "versions": [
+        {
+          "tag": "v0.3.0-beta",
+          "date": "2026-12-14T23:24:58Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
@@ -760,12 +767,12 @@ window.MOD_DATA = {
         "검색 칸에 '명단에 없는 다른 나라·무직 감독도 이름을 치면 찾습니다' 안내를 넣었습니다",
         "이름이 같은 선수가 많아도 감독과 코치를 먼저 찾고, 이름이 꼭 같은 사람을 맨 위에 보여 줍니다"
       ],
-      "downloads": 282,
+      "downloads": 284,
       "versions": [
         {
           "tag": "v1.8.1",
           "date": "2026-12-14T23:00:00Z",
-          "downloads": 0
+          "downloads": 2
         },
         {
           "tag": "v1.8.0",

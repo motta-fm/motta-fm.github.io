@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-14T22:27:46.875Z",
-  "total": 17781,
+  "updated": "2026-12-14T22:47:42.667Z",
+  "total": 17792,
   "mods": {
     "playtime": {
       "tag": "v0.46.0-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "서로 싫어하는 동료가 있으면 그 선수만 뺀 '뒷담방'이 생겨요(두 명 이상이 싫어할 때, 한 달에 한 번까지)",
         "며칠 전에 하던 일상 이야기를 같은 두 선수가 이어서 해요. 한 골만 넣은 날은 골과 도움 이야기도 나눠요"
       ],
-      "downloads": 2946,
+      "downloads": 2947,
       "versions": [
         {
           "tag": "v0.46.0-beta",
           "date": "2026-12-13T08:32:22Z",
-          "downloads": 296
+          "downloads": 297
         },
         {
           "tag": "v0.45.4-beta",
@@ -228,12 +228,12 @@ window.MOD_DATA = {
         "그 자리를 고르면 공 미소유 역할도 함께 바뀌고 [적용]에 같이 들어가요",
         "새로 나온 자리는 직접 고를 때만 들어가요 — [자동화 하기]가 스스로 고르지 않아요"
       ],
-      "downloads": 8278,
+      "downloads": 8280,
       "versions": [
         {
           "tag": "v0.6.17-beta",
           "date": "2026-12-13T14:05:11Z",
-          "downloads": 752
+          "downloads": 754
         },
         {
           "tag": "v0.6.16-beta",
@@ -441,12 +441,12 @@ window.MOD_DATA = {
         "닫힌 휴대폰 아이콘이 어두운 바탕의 노란 전화기 그림으로 바뀌었어요",
         "휴대폰 아이콘은 세이브를 불러온 뒤에만 보여요(시작 화면에서는 안 보여요)"
       ],
-      "downloads": 527,
+      "downloads": 528,
       "versions": [
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-13T07:45:11Z",
-          "downloads": 77
+          "downloads": 78
         },
         {
           "tag": "v0.3.3-beta",
@@ -491,22 +491,27 @@ window.MOD_DATA = {
       }
     },
     "recap": {
-      "tag": "v1.1.0",
-      "date": "2026-12-13T15:26:45Z",
-      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v1.1.0/fm27-season-recap-kr-v1.1.0-release.zip",
-      "size": 4883877,
-      "file": "fm27-season-recap-kr-v1.1.0-release.zip",
+      "tag": "v1.1.1",
+      "date": "2026-12-14T22:47:21Z",
+      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v1.1.1/fm27-season-recap-kr-v1.1.1-release.zip",
+      "size": 4892485,
+      "file": "fm27-season-recap-kr-v1.1.1-release.zip",
       "notes": [
-        "단축키를 게임 안에서 변경: 결산 화면 위쪽의 설정에서 결산 열기 단축키나 결산 저장 단축키 줄을 누른 뒤 새 키를 누르면 바로 바뀝니다.",
-        "트로피 사진 추가: 트로피 팩이 없어도 챔피언스 리그, 유로파 리그, 컨퍼런스 리그의 실제 트로피 사진이 나옵니다.",
-        "사진이 없는 대회: 빈자리 대신 컵 그림이 나옵니다."
+        "클럽 월드컵 우승이 \"탈락\"으로 나오던 문제 수정: 클럽 월드컵에서 우승해도 결산에 \"탈락\"으로 나오던 문제를 고쳤습니다.",
+        "지난 시즌 최종 결산이 만들어지지 않던 문제 수정: 유럽 리그처럼 두 해에 걸친 시즌에서 클럽 월드컵에 오래 남으면 최종 결산이 나오지 않았습니다.",
+        "\"예정\"과 \"진행 중\" 표시: 아직 치르지 않은 컵에는 \"예정\", 치르는 중인 컵에는 \"진행 중\"이 나옵니다."
       ],
-      "downloads": 1625,
+      "downloads": 1626,
       "versions": [
+        {
+          "tag": "v1.1.1",
+          "date": "2026-12-14T22:47:21Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.1.0",
           "date": "2026-12-13T15:26:45Z",
-          "downloads": 224
+          "downloads": 225
         },
         {
           "tag": "v1.0.0",
@@ -584,12 +589,12 @@ window.MOD_DATA = {
       "notes": [
         "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 331,
+      "downloads": 332,
       "versions": [
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",
-          "downloads": 220
+          "downloads": 221
         },
         {
           "tag": "v0.1.0-beta",
@@ -612,12 +617,12 @@ window.MOD_DATA = {
       "notes": [
         "게임의 인게임 에디터(유료 DLC)가 없어 선수 능력(CA)을 읽지 못하면 창에 그 까닭을 알려 줘요. 주전 판정에는 인게임 에디터가 필요해요"
       ],
-      "downloads": 1474,
+      "downloads": 1477,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-14T12:27:59Z",
-          "downloads": 126
+          "downloads": 129
         },
         {
           "tag": "v0.4.0-beta",
@@ -685,12 +690,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1969,
+      "downloads": 1970,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 923
+          "downloads": 924
         },
         {
           "tag": "v0.2.0-beta",
@@ -755,12 +760,12 @@ window.MOD_DATA = {
         "'여러 명 빼 보기'로 선수들이 떠난 뒤 모자란 자리와 필요한 영입을 미리 봅니다",
         "6개월이나 1년 안에 계약이 끝나는 선수를 한꺼번에 골라 볼 수 있습니다"
       ],
-      "downloads": 281,
+      "downloads": 282,
       "versions": [
         {
           "tag": "v1.8.0",
           "date": "2026-12-14T12:53:18Z",
-          "downloads": 21
+          "downloads": 22
         },
         {
           "tag": "v1.7.0",

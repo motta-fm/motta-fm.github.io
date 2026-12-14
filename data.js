@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-14T11:11:09.060Z",
-  "total": 17287,
+  "updated": "2026-12-14T12:28:43.285Z",
+  "total": 17396,
   "mods": {
     "playtime": {
       "tag": "v0.46.0-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "서로 싫어하는 동료가 있으면 그 선수만 뺀 '뒷담방'이 생겨요(두 명 이상이 싫어할 때, 한 달에 한 번까지)",
         "며칠 전에 하던 일상 이야기를 같은 두 선수가 이어서 해요. 한 골만 넣은 날은 골과 도움 이야기도 나눠요"
       ],
-      "downloads": 2903,
+      "downloads": 2916,
       "versions": [
         {
           "tag": "v0.46.0-beta",
           "date": "2026-12-13T08:32:22Z",
-          "downloads": 254
+          "downloads": 267
         },
         {
           "tag": "v0.45.4-beta",
@@ -228,12 +228,12 @@ window.MOD_DATA = {
         "그 자리를 고르면 공 미소유 역할도 함께 바뀌고 [적용]에 같이 들어가요",
         "새로 나온 자리는 직접 고를 때만 들어가요 — [자동화 하기]가 스스로 고르지 않아요"
       ],
-      "downloads": 8099,
+      "downloads": 8152,
       "versions": [
         {
           "tag": "v0.6.17-beta",
           "date": "2026-12-13T14:05:11Z",
-          "downloads": 575
+          "downloads": 627
         },
         {
           "tag": "v0.6.16-beta",
@@ -323,7 +323,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 212
+          "downloads": 213
         }
       ],
       "issues": {
@@ -343,12 +343,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 346,
+      "downloads": 347,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 207,
+          "downloads": 208,
           "updates": 297
         },
         {
@@ -441,12 +441,12 @@ window.MOD_DATA = {
         "닫힌 휴대폰 아이콘이 어두운 바탕의 노란 전화기 그림으로 바뀌었어요",
         "휴대폰 아이콘은 세이브를 불러온 뒤에만 보여요(시작 화면에서는 안 보여요)"
       ],
-      "downloads": 515,
+      "downloads": 517,
       "versions": [
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-13T07:45:11Z",
-          "downloads": 65
+          "downloads": 67
         },
         {
           "tag": "v0.3.3-beta",
@@ -501,12 +501,12 @@ window.MOD_DATA = {
         "트로피 사진 추가: 트로피 팩이 없어도 챔피언스 리그, 유로파 리그, 컨퍼런스 리그의 실제 트로피 사진이 나옵니다.",
         "사진이 없는 대회: 빈자리 대신 컵 그림이 나옵니다."
       ],
-      "downloads": 1562,
+      "downloads": 1582,
       "versions": [
         {
           "tag": "v1.1.0",
           "date": "2026-12-13T15:26:45Z",
-          "downloads": 161
+          "downloads": 181
         },
         {
           "tag": "v1.0.0",
@@ -604,22 +604,25 @@ window.MOD_DATA = {
       }
     },
     "loan": {
-      "tag": "v0.4.0-beta",
-      "date": "2026-12-13T14:40:54Z",
-      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.4.0-beta/MOTTA-FM27-LoanFit-v0.4.0-beta.zip",
-      "size": 1379280,
-      "file": "MOTTA-FM27-LoanFit-v0.4.0-beta.zip",
+      "tag": "v0.4.1-beta",
+      "date": "2026-12-14T12:27:59Z",
+      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.4.1-beta/MOTTA-FM27-LoanFit-v0.4.1-beta.zip",
+      "size": 1380338,
+      "file": "MOTTA-FM27-LoanFit-v0.4.1-beta.zip",
       "notes": [
-        "보낼 선수를 임대 명단·21세 이하·주전 유력과 자리별로 골라 볼 수 있어요",
-        "한 선수가 뛸 수 있는 자리마다 판정과 순위를 보여 주고, 누르면 그 자리로 바꿔 봐요",
-        "같은 선수에게 임대 제의가 여럿 오면 구단을 눌러 가며 어디서 뛸 수 있는지 비교해요"
+        "게임의 인게임 에디터(유료 DLC)가 없어 선수 능력(CA)을 읽지 못하면 창에 그 까닭을 알려 줘요. 주전 판정에는 인게임 에디터가 필요해요"
       ],
-      "downloads": 1330,
+      "downloads": 1346,
       "versions": [
+        {
+          "tag": "v0.4.1-beta",
+          "date": "2026-12-14T12:27:59Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-13T14:40:54Z",
-          "downloads": 195
+          "downloads": 211
         },
         {
           "tag": "v0.3.4-beta",
@@ -682,12 +685,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1949,
+      "downloads": 1950,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 903
+          "downloads": 904
         },
         {
           "tag": "v0.2.0-beta",
@@ -752,12 +755,12 @@ window.MOD_DATA = {
         "잘하고 있는 감독이 재계약과 더 큰 권한을 먼저 요구합니다",
         "새 감독과 선수단을 얼마나 바꿀지 협상에서 정합니다"
       ],
-      "downloads": 255,
+      "downloads": 258,
       "versions": [
         {
           "tag": "v1.7.0",
           "date": "2026-12-13T13:49:00Z",
-          "downloads": 35
+          "downloads": 38
         },
         {
           "tag": "v1.5.0",

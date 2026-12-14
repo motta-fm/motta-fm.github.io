@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-14T16:53:58.816Z",
-  "total": 17705,
+  "updated": "2026-12-14T19:41:25.733Z",
+  "total": 17764,
   "mods": {
     "playtime": {
       "tag": "v0.46.0-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "서로 싫어하는 동료가 있으면 그 선수만 뺀 '뒷담방'이 생겨요(두 명 이상이 싫어할 때, 한 달에 한 번까지)",
         "며칠 전에 하던 일상 이야기를 같은 두 선수가 이어서 해요. 한 골만 넣은 날은 골과 도움 이야기도 나눠요"
       ],
-      "downloads": 2941,
+      "downloads": 2944,
       "versions": [
         {
           "tag": "v0.46.0-beta",
           "date": "2026-12-13T08:32:22Z",
-          "downloads": 291
+          "downloads": 294
         },
         {
           "tag": "v0.45.4-beta",
@@ -228,12 +228,12 @@ window.MOD_DATA = {
         "그 자리를 고르면 공 미소유 역할도 함께 바뀌고 [적용]에 같이 들어가요",
         "새로 나온 자리는 직접 고를 때만 들어가요 — [자동화 하기]가 스스로 고르지 않아요"
       ],
-      "downloads": 8261,
+      "downloads": 8275,
       "versions": [
         {
           "tag": "v0.6.17-beta",
           "date": "2026-12-13T14:05:11Z",
-          "downloads": 735
+          "downloads": 749
         },
         {
           "tag": "v0.6.16-beta",
@@ -343,12 +343,12 @@ window.MOD_DATA = {
         "하락률은 크게, 칠한 칸 없이 글자 색으로 보여요. 이적·임대 명단도 글자 색으로",
         "줄이 조금 낮아져 한 화면에 더 많이 보여요"
       ],
-      "downloads": 349,
+      "downloads": 350,
       "versions": [
         {
           "tag": "v1.0.14",
           "date": "2026-12-06T15:05:41Z",
-          "downloads": 210,
+          "downloads": 211,
           "updates": 297
         },
         {
@@ -441,12 +441,12 @@ window.MOD_DATA = {
         "닫힌 휴대폰 아이콘이 어두운 바탕의 노란 전화기 그림으로 바뀌었어요",
         "휴대폰 아이콘은 세이브를 불러온 뒤에만 보여요(시작 화면에서는 안 보여요)"
       ],
-      "downloads": 524,
+      "downloads": 527,
       "versions": [
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-13T07:45:11Z",
-          "downloads": 74
+          "downloads": 77
         },
         {
           "tag": "v0.3.3-beta",
@@ -501,12 +501,12 @@ window.MOD_DATA = {
         "트로피 사진 추가: 트로피 팩이 없어도 챔피언스 리그, 유로파 리그, 컨퍼런스 리그의 실제 트로피 사진이 나옵니다.",
         "사진이 없는 대회: 빈자리 대신 컵 그림이 나옵니다."
       ],
-      "downloads": 1615,
+      "downloads": 1621,
       "versions": [
         {
           "tag": "v1.1.0",
           "date": "2026-12-13T15:26:45Z",
-          "downloads": 214
+          "downloads": 220
         },
         {
           "tag": "v1.0.0",
@@ -584,12 +584,12 @@ window.MOD_DATA = {
       "notes": [
         "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 329,
+      "downloads": 330,
       "versions": [
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",
-          "downloads": 218
+          "downloads": 219
         },
         {
           "tag": "v0.1.0-beta",
@@ -612,12 +612,12 @@ window.MOD_DATA = {
       "notes": [
         "게임의 인게임 에디터(유료 DLC)가 없어 선수 능력(CA)을 읽지 못하면 창에 그 까닭을 알려 줘요. 주전 판정에는 인게임 에디터가 필요해요"
       ],
-      "downloads": 1448,
+      "downloads": 1467,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-14T12:27:59Z",
-          "downloads": 100
+          "downloads": 119
         },
         {
           "tag": "v0.4.0-beta",
@@ -685,12 +685,12 @@ window.MOD_DATA = {
       "notes": [
         "PC 게임패스판(27.2.0)에서도 다섯 기능이 동작해요"
       ],
-      "downloads": 1963,
+      "downloads": 1969,
       "versions": [
         {
           "tag": "v0.2.1-beta",
           "date": "2026-12-10T01:53:23Z",
-          "downloads": 917
+          "downloads": 923
         },
         {
           "tag": "v0.2.0-beta",
@@ -755,12 +755,12 @@ window.MOD_DATA = {
         "'여러 명 빼 보기'로 선수들이 떠난 뒤 모자란 자리와 필요한 영입을 미리 봅니다",
         "6개월이나 1년 안에 계약이 끝나는 선수를 한꺼번에 골라 볼 수 있습니다"
       ],
-      "downloads": 275,
+      "downloads": 281,
       "versions": [
         {
           "tag": "v1.8.0",
           "date": "2026-12-14T12:53:18Z",
-          "downloads": 15
+          "downloads": 21
         },
         {
           "tag": "v1.7.0",

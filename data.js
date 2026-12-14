@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-14T22:47:42.667Z",
-  "total": 17792,
+  "updated": "2026-12-14T23:00:45.527Z",
+  "total": 17793,
   "mods": {
     "playtime": {
       "tag": "v0.46.0-beta",
@@ -501,12 +501,12 @@ window.MOD_DATA = {
         "지난 시즌 최종 결산이 만들어지지 않던 문제 수정: 유럽 리그처럼 두 해에 걸친 시즌에서 클럽 월드컵에 오래 남으면 최종 결산이 나오지 않았습니다.",
         "\"예정\"과 \"진행 중\" 표시: 아직 치르지 않은 컵에는 \"예정\", 치르는 중인 컵에는 \"진행 중\"이 나옵니다."
       ],
-      "downloads": 1626,
+      "downloads": 1627,
       "versions": [
         {
           "tag": "v1.1.1",
           "date": "2026-12-14T22:47:21Z",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "tag": "v1.1.0",
@@ -750,18 +750,23 @@ window.MOD_DATA = {
       }
     },
     "dof": {
-      "tag": "v1.8.0",
-      "date": "2026-12-14T12:53:18Z",
-      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.8.0/MOTTA-FM27-DirectorOfFootball-v1.8.0.zip",
-      "size": 3193426,
-      "file": "MOTTA-FM27-DirectorOfFootball-v1.8.0.zip",
+      "tag": "v1.8.1",
+      "date": "2026-12-14T23:00:00Z",
+      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.8.1/MOTTA-FM27-DirectorOfFootball-v1.8.1.zip",
+      "size": 3194723,
+      "file": "MOTTA-FM27-DirectorOfFootball-v1.8.1.zip",
       "notes": [
-        "선수가 떠나고 싶어 하면 감독에게 그렇게 말하고 판매를 설득할 수 있습니다",
-        "'여러 명 빼 보기'로 선수들이 떠난 뒤 모자란 자리와 필요한 영입을 미리 봅니다",
-        "6개월이나 1년 안에 계약이 끝나는 선수를 한꺼번에 골라 볼 수 있습니다"
+        "감독 후보 명단에서 다른 나라 감독(예: K리그 감독)을 이름으로 찾을 때 안 나오던 경우를 고쳤습니다",
+        "검색 칸에 '명단에 없는 다른 나라·무직 감독도 이름을 치면 찾습니다' 안내를 넣었습니다",
+        "이름이 같은 선수가 많아도 감독과 코치를 먼저 찾고, 이름이 꼭 같은 사람을 맨 위에 보여 줍니다"
       ],
       "downloads": 282,
       "versions": [
+        {
+          "tag": "v1.8.1",
+          "date": "2026-12-14T23:00:00Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.8.0",
           "date": "2026-12-14T12:53:18Z",

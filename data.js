@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-15T19:43:16.920Z",
-  "total": 18960,
+  "updated": "2026-12-15T22:33:49.506Z",
+  "total": 18987,
   "mods": {
     "playtime": {
       "tag": "v0.46.0-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "서로 싫어하는 동료가 있으면 그 선수만 뺀 '뒷담방'이 생겨요(두 명 이상이 싫어할 때, 한 달에 한 번까지)",
         "며칠 전에 하던 일상 이야기를 같은 두 선수가 이어서 해요. 한 골만 넣은 날은 골과 도움 이야기도 나눠요"
       ],
-      "downloads": 3006,
+      "downloads": 3007,
       "versions": [
         {
           "tag": "v0.46.0-beta",
           "date": "2026-12-13T08:32:22Z",
-          "downloads": 356
+          "downloads": 357
         },
         {
           "tag": "v0.45.4-beta",
@@ -228,12 +228,12 @@ window.MOD_DATA = {
         "그 자리를 고르면 공 미소유 역할도 함께 바뀌고 [적용]에 같이 들어가요",
         "새로 나온 자리는 직접 고를 때만 들어가요 — [자동화 하기]가 스스로 고르지 않아요"
       ],
-      "downloads": 8440,
+      "downloads": 8442,
       "versions": [
         {
           "tag": "v0.6.17-beta",
           "date": "2026-12-13T14:05:11Z",
-          "downloads": 913
+          "downloads": 915
         },
         {
           "tag": "v0.6.16-beta",
@@ -349,7 +349,7 @@ window.MOD_DATA = {
           "tag": "v1.1.0",
           "date": "2026-12-14T23:41:27Z",
           "downloads": 13,
-          "updates": 205
+          "updates": 210
         },
         {
           "tag": "v1.0.14",
@@ -447,12 +447,12 @@ window.MOD_DATA = {
         "새 시즌 초반에 시즌 공약 하나를 골라 약속할 수 있어요(유망주 둘, 초반 승점, 번 만큼만 쓰기)",
         "요구 카드에 '다음 경기에 뛴다면' 표가 생겨 남은 출전 시간을 바로 볼 수 있어요"
       ],
-      "downloads": 604,
+      "downloads": 607,
       "versions": [
         {
           "tag": "v0.5.0-beta",
           "date": "2026-12-15T00:00:42Z",
-          "downloads": 76
+          "downloads": 79
         },
         {
           "tag": "v0.4.0-beta",
@@ -512,12 +512,12 @@ window.MOD_DATA = {
         "지난 시즌 최종 결산이 만들어지지 않던 문제 수정: 유럽 리그처럼 두 해에 걸친 시즌에서 클럽 월드컵에 오래 남으면 최종 결산이 나오지 않았습니다.",
         "\"예정\"과 \"진행 중\" 표시: 아직 치르지 않은 컵에는 \"예정\", 치르는 중인 컵에는 \"진행 중\"이 나옵니다."
       ],
-      "downloads": 1845,
+      "downloads": 1849,
       "versions": [
         {
           "tag": "v1.1.1",
           "date": "2026-12-14T22:47:21Z",
-          "downloads": 219
+          "downloads": 223
         },
         {
           "tag": "v1.1.0",
@@ -600,12 +600,12 @@ window.MOD_DATA = {
       "notes": [
         "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
       ],
-      "downloads": 342,
+      "downloads": 343,
       "versions": [
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",
-          "downloads": 231
+          "downloads": 232
         },
         {
           "tag": "v0.1.0-beta",
@@ -628,12 +628,12 @@ window.MOD_DATA = {
       "notes": [
         "게임의 인게임 에디터(유료 DLC)가 없어 선수 능력(CA)을 읽지 못하면 창에 그 까닭을 알려 줘요. 주전 판정에는 인게임 에디터가 필요해요"
       ],
-      "downloads": 1594,
+      "downloads": 1596,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-14T12:27:59Z",
-          "downloads": 246
+          "downloads": 248
         },
         {
           "tag": "v0.4.0-beta",
@@ -703,12 +703,12 @@ window.MOD_DATA = {
         "추천 설정 셋(현실적·균형·편하게): 설정 창 왼쪽 아래에서 세기 숫자와 추가 스위치를 한 번에 바꿔요",
         "컵 골키퍼처럼 약속한 역할을 따지는 줄을 더했어요(컵 경기 봐주기 화면, 기본 끔)"
       ],
-      "downloads": 2453,
+      "downloads": 2466,
       "versions": [
         {
           "tag": "v0.3.0-beta",
           "date": "2026-12-14T23:24:58Z",
-          "downloads": 483
+          "downloads": 496
         },
         {
           "tag": "v0.2.1-beta",
@@ -778,12 +778,12 @@ window.MOD_DATA = {
         "검색 칸에 '명단에 없는 다른 나라·무직 감독도 이름을 치면 찾습니다' 안내를 넣었습니다",
         "이름이 같은 선수가 많아도 감독과 코치를 먼저 찾고, 이름이 꼭 같은 사람을 맨 위에 보여 줍니다"
       ],
-      "downloads": 313,
+      "downloads": 314,
       "versions": [
         {
           "tag": "v1.8.1",
           "date": "2026-12-14T23:00:00Z",
-          "downloads": 31
+          "downloads": 32
         },
         {
           "tag": "v1.8.0",

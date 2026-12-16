@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-16T12:01:58.863Z",
-  "total": 20164,
+  "updated": "2026-12-16T13:13:43.062Z",
+  "total": 20400,
   "mods": {
     "playtime": {
       "tag": "v0.47.1-beta",
@@ -13,17 +13,17 @@ window.MOD_DATA = {
         "메시지함의 출전시간 점검에도 생성 선수 사진이 나와요",
         "페이스팩 설정 파일에서 주석으로 빼 둔 사진은 이제 나오지 않아요"
       ],
-      "downloads": 3175,
+      "downloads": 3201,
       "versions": [
         {
           "tag": "v0.47.1-beta",
           "date": "2026-12-16T07:12:47Z",
-          "downloads": 117
+          "downloads": 142
         },
         {
           "tag": "v0.47.0-beta",
           "date": "2026-12-16T05:29:05Z",
-          "downloads": 41
+          "downloads": 42
         },
         {
           "tag": "v0.46.0-beta",
@@ -236,12 +236,12 @@ window.MOD_DATA = {
       "notes": [
         "아쉬운 점을 바로 남길 수 있어요: 업데이트 카드와 모드 창의 버튼을 누르면 홈페이지 창이 열려요"
       ],
-      "downloads": 8786,
+      "downloads": 8864,
       "versions": [
         {
           "tag": "v0.6.19-beta",
           "date": "2026-12-16T07:34:13Z",
-          "downloads": 241
+          "downloads": 319
         },
         {
           "tag": "v0.6.18-beta",
@@ -360,13 +360,13 @@ window.MOD_DATA = {
         "아쉬운 점을 바로 남길 수 있어요: '업데이트됐어요' 카드와 모드 창의 버튼을 누르면 홈페이지 창이 열려요",
         "업데이트 카드 밑에 깔린 작은 '이적' 버튼이나 알림 카드가 먼저 눌리던 것을 고쳤어요"
       ],
-      "downloads": 373,
+      "downloads": 374,
       "versions": [
         {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
-          "downloads": 8,
-          "updates": 129
+          "downloads": 9,
+          "updates": 142
         },
         {
           "tag": "v1.1.0",
@@ -469,12 +469,12 @@ window.MOD_DATA = {
         "아쉬운 점을 바로 남길 수 있어요: 이 카드와 휴대폰 관리 화면의 버튼을 누르면 홈페이지 창이 열려요",
         "업데이트 카드가 휴대폰 뒤에 깔리거나, 카드를 누를 때 밑의 휴대폰 버튼이 눌릴 수 있던 것을 고쳤어요"
       ],
-      "downloads": 646,
+      "downloads": 654,
       "versions": [
         {
           "tag": "v0.5.1-beta",
           "date": "2026-12-16T08:44:14Z",
-          "downloads": 29
+          "downloads": 37
         },
         {
           "tag": "v0.5.0-beta",
@@ -539,12 +539,12 @@ window.MOD_DATA = {
         "재정 숫자 수정: 6월에 결산을 열면 끝난 시즌이 아니라 다음 시즌의 수입과 지출이 나오던 문제를 고쳤습니다.",
         "최종 결산 보호: 이 버전부터 저장한 최종 결산은, 그 뒤 시즌이 바뀌기 전에 경기를 더 치르면 그 결과까지 담아 다시 저장합니다."
       ],
-      "downloads": 1991,
+      "downloads": 2012,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 119
+          "downloads": 140
         },
         {
           "tag": "v1.1.1",
@@ -632,12 +632,12 @@ window.MOD_DATA = {
       "notes": [
         "메시지·홈 화면일 때만 돌아서 다른 화면의 렉을 줄였어요"
       ],
-      "downloads": 417,
+      "downloads": 426,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 73
+          "downloads": 82
         },
         {
           "tag": "v0.1.3-beta",
@@ -667,12 +667,12 @@ window.MOD_DATA = {
         "주급 분담을 게임처럼 뛸 때와 안 뛸 때 둘 다 보여 줘요: 80% (90%)",
         "'주전 판정'과 '구단 비교', '임대 간 선수' 탭을 오가도 보던 선수가 그대로 남아요"
       ],
-      "downloads": 1743,
+      "downloads": 1781,
       "versions": [
         {
           "tag": "v0.6.0-beta",
           "date": "2026-12-16T12:01:26Z",
-          "downloads": 0
+          "downloads": 38
         },
         {
           "tag": "v0.5.0-beta",
@@ -751,12 +751,12 @@ window.MOD_DATA = {
         "아쉬운 점을 바로 남길 수 있어요: 업데이트 카드와 설정 창의 버튼을 누르면 홈페이지 창이 열려요",
         "업데이트 카드가 설정 창을 덮고 있을 때 카드를 누르면 밑의 설정이 눌릴 수 있던 문제를 고쳤어요"
       ],
-      "downloads": 2710,
+      "downloads": 2764,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-16T07:42:03Z",
-          "downloads": 201
+          "downloads": 255
         },
         {
           "tag": "v0.3.0-beta",
@@ -831,12 +831,12 @@ window.MOD_DATA = {
         "검색 칸에 '명단에 없는 다른 나라·무직 감독도 이름을 치면 찾습니다' 안내를 넣었습니다",
         "이름이 같은 선수가 많아도 감독과 코치를 먼저 찾고, 이름이 꼭 같은 사람을 맨 위에 보여 줍니다"
       ],
-      "downloads": 323,
+      "downloads": 324,
       "versions": [
         {
           "tag": "v1.8.1",
           "date": "2026-12-14T23:00:00Z",
-          "downloads": 41
+          "downloads": 42
         },
         {
           "tag": "v1.8.0",

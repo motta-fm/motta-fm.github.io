@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-16T08:44:49.737Z",
-  "total": 19574,
+  "updated": "2026-12-16T10:03:58.533Z",
+  "total": 19793,
   "mods": {
     "playtime": {
       "tag": "v0.47.1-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "메시지함의 출전시간 점검에도 생성 선수 사진이 나와요",
         "페이스팩 설정 파일에서 주석으로 빼 둔 사진은 이제 나오지 않아요"
       ],
-      "downloads": 3096,
+      "downloads": 3124,
       "versions": [
         {
           "tag": "v0.47.1-beta",
           "date": "2026-12-16T07:12:47Z",
-          "downloads": 38
+          "downloads": 66
         },
         {
           "tag": "v0.47.0-beta",
@@ -236,12 +236,12 @@ window.MOD_DATA = {
       "notes": [
         "아쉬운 점을 바로 남길 수 있어요: 업데이트 카드와 모드 창의 버튼을 누르면 홈페이지 창이 열려요"
       ],
-      "downloads": 8595,
+      "downloads": 8671,
       "versions": [
         {
           "tag": "v0.6.19-beta",
           "date": "2026-12-16T07:34:13Z",
-          "downloads": 50
+          "downloads": 126
         },
         {
           "tag": "v0.6.18-beta",
@@ -366,7 +366,7 @@ window.MOD_DATA = {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
           "downloads": 6,
-          "updates": 87
+          "updates": 102
         },
         {
           "tag": "v1.1.0",
@@ -469,12 +469,12 @@ window.MOD_DATA = {
         "아쉬운 점을 바로 남길 수 있어요: 이 카드와 휴대폰 관리 화면의 버튼을 누르면 홈페이지 창이 열려요",
         "업데이트 카드가 휴대폰 뒤에 깔리거나, 카드를 누를 때 밑의 휴대폰 버튼이 눌릴 수 있던 것을 고쳤어요"
       ],
-      "downloads": 617,
+      "downloads": 632,
       "versions": [
         {
           "tag": "v0.5.1-beta",
           "date": "2026-12-16T08:44:14Z",
-          "downloads": 0
+          "downloads": 15
         },
         {
           "tag": "v0.5.0-beta",
@@ -539,12 +539,12 @@ window.MOD_DATA = {
         "재정 숫자 수정: 6월에 결산을 열면 끝난 시즌이 아니라 다음 시즌의 수입과 지출이 나오던 문제를 고쳤습니다.",
         "최종 결산 보호: 이 버전부터 저장한 최종 결산은, 그 뒤 시즌이 바뀌기 전에 경기를 더 치르면 그 결과까지 담아 다시 저장합니다."
       ],
-      "downloads": 1934,
+      "downloads": 1957,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 62
+          "downloads": 85
         },
         {
           "tag": "v1.1.1",
@@ -632,12 +632,12 @@ window.MOD_DATA = {
       "notes": [
         "메시지·홈 화면일 때만 돌아서 다른 화면의 렉을 줄였어요"
       ],
-      "downloads": 389,
+      "downloads": 397,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 45
+          "downloads": 53
         },
         {
           "tag": "v0.1.3-beta",
@@ -667,12 +667,12 @@ window.MOD_DATA = {
         "본 구단은 게임을 껐다 켜도 남아요. 하나씩 지우거나 모두 지울 수 있어요",
         "임대 제의가 이적으로 바뀌면 앞 임대 조건이 더는 남지 않아요. 예상 베스트 11에서 다른 자리로 옮긴 선수를 벤치로 밀려났다고 하지 않아요"
       ],
-      "downloads": 1699,
+      "downloads": 1710,
       "versions": [
         {
           "tag": "v0.5.0-beta",
           "date": "2026-12-16T00:57:13Z",
-          "downloads": 100
+          "downloads": 111
         },
         {
           "tag": "v0.4.1-beta",
@@ -746,12 +746,12 @@ window.MOD_DATA = {
         "아쉬운 점을 바로 남길 수 있어요: 업데이트 카드와 설정 창의 버튼을 누르면 홈페이지 창이 열려요",
         "업데이트 카드가 설정 창을 덮고 있을 때 카드를 누르면 밑의 설정이 눌릴 수 있던 문제를 고쳤어요"
       ],
-      "downloads": 2553,
+      "downloads": 2611,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-16T07:42:03Z",
-          "downloads": 44
+          "downloads": 102
         },
         {
           "tag": "v0.3.0-beta",

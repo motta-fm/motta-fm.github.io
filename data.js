@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-16T00:55:59.161Z",
-  "total": 19025,
+  "updated": "2026-12-16T00:57:42.284Z",
+  "total": 19026,
   "mods": {
     "playtime": {
       "tag": "v0.46.0-beta",
@@ -228,12 +228,12 @@ window.MOD_DATA = {
         "그 자리를 고르면 공 미소유 역할도 함께 바뀌고 [적용]에 같이 들어가요",
         "새로 나온 자리는 직접 고를 때만 들어가요 — [자동화 하기]가 스스로 고르지 않아요"
       ],
-      "downloads": 8450,
+      "downloads": 8451,
       "versions": [
         {
           "tag": "v0.6.17-beta",
           "date": "2026-12-13T14:05:11Z",
-          "downloads": 923
+          "downloads": 924
         },
         {
           "tag": "v0.6.16-beta",
@@ -624,16 +624,23 @@ window.MOD_DATA = {
       }
     },
     "loan": {
-      "tag": "v0.4.1-beta",
-      "date": "2026-12-14T12:27:59Z",
-      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.4.1-beta/MOTTA-FM27-LoanFit-v0.4.1-beta.zip",
-      "size": 1380338,
-      "file": "MOTTA-FM27-LoanFit-v0.4.1-beta.zip",
+      "tag": "v0.5.0-beta",
+      "date": "2026-12-16T00:57:13Z",
+      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.5.0-beta/MOTTA-FM27-LoanFit-v0.5.0-beta.zip",
+      "size": 1391901,
+      "file": "MOTTA-FM27-LoanFit-v0.5.0-beta.zip",
       "notes": [
-        "게임의 인게임 에디터(유료 DLC)가 없어 선수 능력(CA)을 읽지 못하면 창에 그 까닭을 알려 줘요. 주전 판정에는 인게임 에디터가 필요해요"
+        "창 위에 '구단 비교' 탭이 생겼어요. 다른 팀 화면에서 창을 열 때마다 그 구단의 판정이 쌓이고, 선수마다 어느 구단이 가장 좋은지 순서대로 보여 줘요",
+        "본 구단은 게임을 껐다 켜도 남아요. 하나씩 지우거나 모두 지울 수 있어요",
+        "임대 제의가 이적으로 바뀌면 앞 임대 조건이 더는 남지 않아요. 예상 베스트 11에서 다른 자리로 옮긴 선수를 벤치로 밀려났다고 하지 않아요"
       ],
       "downloads": 1598,
       "versions": [
+        {
+          "tag": "v0.5.0-beta",
+          "date": "2026-12-16T00:57:13Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-14T12:27:59Z",

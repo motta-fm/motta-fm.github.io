@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-16T03:56:21.799Z",
-  "total": 19144,
+  "updated": "2026-12-16T04:25:25.681Z",
+  "total": 19151,
   "mods": {
     "playtime": {
       "tag": "v0.46.0-beta",
@@ -228,12 +228,12 @@ window.MOD_DATA = {
         "그 자리를 고르면 공 미소유 역할도 함께 바뀌고 [적용]에 같이 들어가요",
         "새로 나온 자리는 직접 고를 때만 들어가요 — [자동화 하기]가 스스로 고르지 않아요"
       ],
-      "downloads": 8460,
+      "downloads": 8461,
       "versions": [
         {
           "tag": "v0.6.17-beta",
           "date": "2026-12-13T14:05:11Z",
-          "downloads": 932
+          "downloads": 933
         },
         {
           "tag": "v0.6.16-beta",
@@ -348,7 +348,7 @@ window.MOD_DATA = {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
           "downloads": 5,
-          "updates": 39
+          "updates": 43
         },
         {
           "tag": "v1.1.0",
@@ -507,18 +507,23 @@ window.MOD_DATA = {
       }
     },
     "recap": {
-      "tag": "v1.1.1",
-      "date": "2026-12-14T22:47:21Z",
-      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v1.1.1/fm27-season-recap-kr-v1.1.1-release.zip",
-      "size": 4892485,
-      "file": "fm27-season-recap-kr-v1.1.1-release.zip",
+      "tag": "v1.2.0",
+      "date": "2026-12-16T04:24:35Z",
+      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v1.2.0/fm27-season-recap-kr-v1.2.0-release.zip",
+      "size": 4915415,
+      "file": "fm27-season-recap-kr-v1.2.0-release.zip",
       "notes": [
-        "클럽 월드컵 우승이 \"탈락\"으로 나오던 문제 수정: 클럽 월드컵에서 우승해도 결산에 \"탈락\"으로 나오던 문제를 고쳤습니다.",
-        "지난 시즌 최종 결산이 만들어지지 않던 문제 수정: 유럽 리그처럼 두 해에 걸친 시즌에서 클럽 월드컵에 오래 남으면 최종 결산이 나오지 않았습니다.",
-        "\"예정\"과 \"진행 중\" 표시: 아직 치르지 않은 컵에는 \"예정\", 치르는 중인 컵에는 \"진행 중\"이 나옵니다."
+        "유니폼 판매 순위 추가: 재정 페이지에 시즌 유니폼 판매량과 유니폼 판매 상위 선수가 나옵니다.",
+        "재정 숫자 수정: 6월에 결산을 열면 끝난 시즌이 아니라 다음 시즌의 수입과 지출이 나오던 문제를 고쳤습니다.",
+        "최종 결산 보호: 이 버전부터 저장한 최종 결산은, 그 뒤 시즌이 바뀌기 전에 경기를 더 치르면 그 결과까지 담아 다시 저장합니다."
       ],
       "downloads": 1871,
       "versions": [
+        {
+          "tag": "v1.2.0",
+          "date": "2026-12-16T04:24:35Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.1.1",
           "date": "2026-12-14T22:47:21Z",
@@ -605,12 +610,12 @@ window.MOD_DATA = {
       "notes": [
         "메시지·홈 화면일 때만 돌아서 다른 화면의 렉을 줄였어요"
       ],
-      "downloads": 365,
+      "downloads": 368,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 21
+          "downloads": 24
         },
         {
           "tag": "v0.1.3-beta",
@@ -640,12 +645,12 @@ window.MOD_DATA = {
         "본 구단은 게임을 껐다 켜도 남아요. 하나씩 지우거나 모두 지울 수 있어요",
         "임대 제의가 이적으로 바뀌면 앞 임대 조건이 더는 남지 않아요. 예상 베스트 11에서 다른 자리로 옮긴 선수를 벤치로 밀려났다고 하지 않아요"
       ],
-      "downloads": 1645,
+      "downloads": 1647,
       "versions": [
         {
           "tag": "v0.5.0-beta",
           "date": "2026-12-16T00:57:13Z",
-          "downloads": 47
+          "downloads": 49
         },
         {
           "tag": "v0.4.1-beta",
@@ -720,12 +725,12 @@ window.MOD_DATA = {
         "추천 설정 셋(현실적·균형·편하게): 설정 창 왼쪽 아래에서 세기 숫자와 추가 스위치를 한 번에 바꿔요",
         "컵 골키퍼처럼 약속한 역할을 따지는 줄을 더했어요(컵 경기 봐주기 화면, 기본 끔)"
       ],
-      "downloads": 2490,
+      "downloads": 2491,
       "versions": [
         {
           "tag": "v0.3.0-beta",
           "date": "2026-12-14T23:24:58Z",
-          "downloads": 520
+          "downloads": 521
         },
         {
           "tag": "v0.2.1-beta",

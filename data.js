@@ -1,5 +1,5 @@
 window.MOD_DATA = {
-  "updated": "2026-12-16T00:57:42.284Z",
+  "updated": "2026-12-16T01:01:04.307Z",
   "total": 19026,
   "mods": {
     "playtime": {
@@ -353,7 +353,7 @@ window.MOD_DATA = {
           "tag": "v1.1.0",
           "date": "2026-12-14T23:41:27Z",
           "downloads": 14,
-          "updates": 211
+          "updates": 212
         },
         {
           "tag": "v1.0.14",
@@ -596,16 +596,21 @@ window.MOD_DATA = {
       }
     },
     "advice": {
-      "tag": "v0.1.3-beta",
-      "date": "2026-12-10T00:09:30Z",
-      "url": "https://github.com/wakoop/fm27-staff-advice-mute-kr/releases/download/v0.1.3-beta/MOTTA-FM27-StaffAdviceMute-v0.1.3-beta.zip",
-      "size": 53176,
-      "file": "MOTTA-FM27-StaffAdviceMute-v0.1.3-beta.zip",
+      "tag": "v0.1.4-beta",
+      "date": "2026-12-16T01:00:30Z",
+      "url": "https://github.com/wakoop/fm27-staff-advice-mute-kr/releases/download/v0.1.4-beta/MOTTA-FM27-StaffAdviceMute-v0.1.4-beta.zip",
+      "size": 55350,
+      "file": "MOTTA-FM27-StaffAdviceMute-v0.1.4-beta.zip",
       "notes": [
-        "조언이 아닌 '업무 요약' 메시지까지 읽음 처리하던 것을 고쳤어요"
+        "메시지·홈 화면일 때만 돌아서 다른 화면의 렉을 줄였어요"
       ],
       "downloads": 344,
       "versions": [
+        {
+          "tag": "v0.1.4-beta",
+          "date": "2026-12-16T01:00:30Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.1.3-beta",
           "date": "2026-12-10T00:09:30Z",

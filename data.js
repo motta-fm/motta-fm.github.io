@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-16T07:42:42.122Z",
-  "total": 19417,
+  "updated": "2026-12-16T08:44:49.737Z",
+  "total": 19574,
   "mods": {
     "playtime": {
       "tag": "v0.47.1-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "메시지함의 출전시간 점검에도 생성 선수 사진이 나와요",
         "페이스팩 설정 파일에서 주석으로 빼 둔 사진은 이제 나오지 않아요"
       ],
-      "downloads": 3074,
+      "downloads": 3096,
       "versions": [
         {
           "tag": "v0.47.1-beta",
           "date": "2026-12-16T07:12:47Z",
-          "downloads": 16
+          "downloads": 38
         },
         {
           "tag": "v0.47.0-beta",
@@ -236,12 +236,12 @@ window.MOD_DATA = {
       "notes": [
         "아쉬운 점을 바로 남길 수 있어요: 업데이트 카드와 모드 창의 버튼을 누르면 홈페이지 창이 열려요"
       ],
-      "downloads": 8545,
+      "downloads": 8595,
       "versions": [
         {
           "tag": "v0.6.19-beta",
           "date": "2026-12-16T07:34:13Z",
-          "downloads": 0
+          "downloads": 50
         },
         {
           "tag": "v0.6.18-beta",
@@ -366,7 +366,7 @@ window.MOD_DATA = {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
           "downloads": 6,
-          "updates": 70
+          "updates": 87
         },
         {
           "tag": "v1.1.0",
@@ -460,18 +460,22 @@ window.MOD_DATA = {
       }
     },
     "hotline": {
-      "tag": "v0.5.0-beta",
-      "date": "2026-12-15T00:00:42Z",
-      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.5.0-beta/MOTTA-FM27-Hotline-v0.5.0-beta.zip",
-      "size": 1638740,
-      "file": "MOTTA-FM27-Hotline-v0.5.0-beta.zip",
+      "tag": "v0.5.1-beta",
+      "date": "2026-12-16T08:44:14Z",
+      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.5.1-beta/MOTTA-FM27-Hotline-v0.5.1-beta.zip",
+      "size": 1640870,
+      "file": "MOTTA-FM27-Hotline-v0.5.1-beta.zip",
       "notes": [
-        "기용 요구가 오면 첫 경기 전까지 역제안할 수 있어요(기간 늘리기 또는 승점, 시즌에 2번)",
-        "새 시즌 초반에 시즌 공약 하나를 골라 약속할 수 있어요(유망주 둘, 초반 승점, 번 만큼만 쓰기)",
-        "요구 카드에 '다음 경기에 뛴다면' 표가 생겨 남은 출전 시간을 바로 볼 수 있어요"
+        "아쉬운 점을 바로 남길 수 있어요: 이 카드와 휴대폰 관리 화면의 버튼을 누르면 홈페이지 창이 열려요",
+        "업데이트 카드가 휴대폰 뒤에 깔리거나, 카드를 누를 때 밑의 휴대폰 버튼이 눌릴 수 있던 것을 고쳤어요"
       ],
       "downloads": 617,
       "versions": [
+        {
+          "tag": "v0.5.1-beta",
+          "date": "2026-12-16T08:44:14Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.5.0-beta",
           "date": "2026-12-15T00:00:42Z",
@@ -535,12 +539,12 @@ window.MOD_DATA = {
         "재정 숫자 수정: 6월에 결산을 열면 끝난 시즌이 아니라 다음 시즌의 수입과 지출이 나오던 문제를 고쳤습니다.",
         "최종 결산 보호: 이 버전부터 저장한 최종 결산은, 그 뒤 시즌이 바뀌기 전에 경기를 더 치르면 그 결과까지 담아 다시 저장합니다."
       ],
-      "downloads": 1918,
+      "downloads": 1934,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 46
+          "downloads": 62
         },
         {
           "tag": "v1.1.1",
@@ -628,12 +632,12 @@ window.MOD_DATA = {
       "notes": [
         "메시지·홈 화면일 때만 돌아서 다른 화면의 렉을 줄였어요"
       ],
-      "downloads": 383,
+      "downloads": 389,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 39
+          "downloads": 45
         },
         {
           "tag": "v0.1.3-beta",
@@ -663,12 +667,12 @@ window.MOD_DATA = {
         "본 구단은 게임을 껐다 켜도 남아요. 하나씩 지우거나 모두 지울 수 있어요",
         "임대 제의가 이적으로 바뀌면 앞 임대 조건이 더는 남지 않아요. 예상 베스트 11에서 다른 자리로 옮긴 선수를 벤치로 밀려났다고 하지 않아요"
       ],
-      "downloads": 1682,
+      "downloads": 1699,
       "versions": [
         {
           "tag": "v0.5.0-beta",
           "date": "2026-12-16T00:57:13Z",
-          "downloads": 83
+          "downloads": 100
         },
         {
           "tag": "v0.4.1-beta",
@@ -742,17 +746,17 @@ window.MOD_DATA = {
         "아쉬운 점을 바로 남길 수 있어요: 업데이트 카드와 설정 창의 버튼을 누르면 홈페이지 창이 열려요",
         "업데이트 카드가 설정 창을 덮고 있을 때 카드를 누르면 밑의 설정이 눌릴 수 있던 문제를 고쳤어요"
       ],
-      "downloads": 2507,
+      "downloads": 2553,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-16T07:42:03Z",
-          "downloads": 0
+          "downloads": 44
         },
         {
           "tag": "v0.3.0-beta",
           "date": "2026-12-14T23:24:58Z",
-          "downloads": 537
+          "downloads": 539
         },
         {
           "tag": "v0.2.1-beta",

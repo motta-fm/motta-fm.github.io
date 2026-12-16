@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-16T07:13:09.511Z",
-  "total": 19365,
+  "updated": "2026-12-16T07:34:35.616Z",
+  "total": 19405,
   "mods": {
     "playtime": {
       "tag": "v0.47.1-beta",
@@ -13,17 +13,17 @@ window.MOD_DATA = {
         "메시지함의 출전시간 점검에도 생성 선수 사진이 나와요",
         "페이스팩 설정 파일에서 주석으로 빼 둔 사진은 이제 나오지 않아요"
       ],
-      "downloads": 3057,
+      "downloads": 3069,
       "versions": [
         {
           "tag": "v0.47.1-beta",
           "date": "2026-12-16T07:12:47Z",
-          "downloads": 0
+          "downloads": 11
         },
         {
           "tag": "v0.47.0-beta",
           "date": "2026-12-16T05:29:05Z",
-          "downloads": 40
+          "downloads": 41
         },
         {
           "tag": "v0.46.0-beta",
@@ -228,22 +228,25 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.6.18-beta",
-      "date": "2026-12-16T05:55:09Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.6.18-beta/MOTTA-FM27-ChoreButler-v0.6.18-beta.zip",
-      "size": 1523987,
-      "file": "MOTTA-FM27-ChoreButler-v0.6.18-beta.zip",
+      "tag": "v0.6.19-beta",
+      "date": "2026-12-16T07:34:13Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.6.19-beta/MOTTA-FM27-ChoreButler-v0.6.19-beta.zip",
+      "size": 1525480,
+      "file": "MOTTA-FM27-ChoreButler-v0.6.19-beta.zip",
       "notes": [
-        "부상 복귀로 '절반'으로 내린 강도를, 저장하고 게임을 껐다 켜도 기간이 끝나면 되돌려요",
-        "전에 '절반'에 남아 버린 선수도 기록이 남아 있으면 다음 점검 때 되돌려요(강도 '자동'일 때)",
-        "저장하고 다시 켜도 바꾼 강도 내역·직접 고른 훈련·남길 선수 같은 커리어 기록이 이어져요"
+        "아쉬운 점을 바로 남길 수 있어요: 업데이트 카드와 모드 창의 버튼을 누르면 홈페이지 창이 열려요"
       ],
-      "downloads": 8529,
+      "downloads": 8539,
       "versions": [
+        {
+          "tag": "v0.6.19-beta",
+          "date": "2026-12-16T07:34:13Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.6.18-beta",
           "date": "2026-12-16T05:55:09Z",
-          "downloads": 62
+          "downloads": 72
         },
         {
           "tag": "v0.6.17-beta",
@@ -363,7 +366,7 @@ window.MOD_DATA = {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
           "downloads": 6,
-          "updates": 65
+          "updates": 69
         },
         {
           "tag": "v1.1.0",
@@ -532,12 +535,12 @@ window.MOD_DATA = {
         "재정 숫자 수정: 6월에 결산을 열면 끝난 시즌이 아니라 다음 시즌의 수입과 지출이 나오던 문제를 고쳤습니다.",
         "최종 결산 보호: 이 버전부터 저장한 최종 결산은, 그 뒤 시즌이 바뀌기 전에 경기를 더 치르면 그 결과까지 담아 다시 저장합니다."
       ],
-      "downloads": 1911,
+      "downloads": 1918,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 39
+          "downloads": 46
         },
         {
           "tag": "v1.1.1",
@@ -625,12 +628,12 @@ window.MOD_DATA = {
       "notes": [
         "메시지·홈 화면일 때만 돌아서 다른 화면의 렉을 줄였어요"
       ],
-      "downloads": 380,
+      "downloads": 383,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 36
+          "downloads": 39
         },
         {
           "tag": "v0.1.3-beta",
@@ -660,12 +663,12 @@ window.MOD_DATA = {
         "본 구단은 게임을 껐다 켜도 남아요. 하나씩 지우거나 모두 지울 수 있어요",
         "임대 제의가 이적으로 바뀌면 앞 임대 조건이 더는 남지 않아요. 예상 베스트 11에서 다른 자리로 옮긴 선수를 벤치로 밀려났다고 하지 않아요"
       ],
-      "downloads": 1675,
+      "downloads": 1681,
       "versions": [
         {
           "tag": "v0.5.0-beta",
           "date": "2026-12-16T00:57:13Z",
-          "downloads": 76
+          "downloads": 82
         },
         {
           "tag": "v0.4.1-beta",
@@ -740,12 +743,12 @@ window.MOD_DATA = {
         "추천 설정 셋(현실적·균형·편하게): 설정 창 왼쪽 아래에서 세기 숫자와 추가 스위치를 한 번에 바꿔요",
         "컵 골키퍼처럼 약속한 역할을 따지는 줄을 더했어요(컵 경기 봐주기 화면, 기본 끔)"
       ],
-      "downloads": 2505,
+      "downloads": 2507,
       "versions": [
         {
           "tag": "v0.3.0-beta",
           "date": "2026-12-14T23:24:58Z",
-          "downloads": 535
+          "downloads": 537
         },
         {
           "tag": "v0.2.1-beta",

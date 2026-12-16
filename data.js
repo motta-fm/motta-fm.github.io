@@ -1,24 +1,29 @@
 window.MOD_DATA = {
-  "updated": "2026-12-16T04:25:25.681Z",
-  "total": 19151,
+  "updated": "2026-12-16T05:30:06.826Z",
+  "total": 19203,
   "mods": {
     "playtime": {
-      "tag": "v0.46.0-beta",
-      "date": "2026-12-13T08:32:22Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.46.0-beta/MOTTA-FM27-PlaytimeChat-v0.46.0-beta.zip",
-      "size": 2324649,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.46.0-beta.zip",
+      "tag": "v0.47.0-beta",
+      "date": "2026-12-16T05:29:05Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.47.0-beta/MOTTA-FM27-PlaytimeChat-v0.47.0-beta.zip",
+      "size": 2341838,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.47.0-beta.zip",
       "notes": [
-        "감독이 먼저 안부 DM을 보낼 수 있어요: 단톡방 위쪽 연필 버튼 → 부상 중·새로 온·20세 이하 선수",
-        "서로 싫어하는 동료가 있으면 그 선수만 뺀 '뒷담방'이 생겨요(두 명 이상이 싫어할 때, 한 달에 한 번까지)",
-        "며칠 전에 하던 일상 이야기를 같은 두 선수가 이어서 해요. 한 골만 넣은 날은 골과 도움 이야기도 나눠요"
+        "답장이 늦어 버튼이 닫힌 출전시간 DM에도 2주 안에는 늦게라도 답할 수 있어요. 답하면 뒷담이 멈춰요",
+        "주장이 동료들의 출전 불만을 전하면 버튼으로 답할 수 있어요. 그 답이 선수들 방에도 전해져요",
+        "주장에게 'OO부터 두 경기 안에 선발로 쓸게'라고 답하면 그 선수 한 명의 선발 약속이 돼요"
       ],
-      "downloads": 3014,
+      "downloads": 3016,
       "versions": [
+        {
+          "tag": "v0.47.0-beta",
+          "date": "2026-12-16T05:29:05Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.46.0-beta",
           "date": "2026-12-13T08:32:22Z",
-          "downloads": 363
+          "downloads": 365
         },
         {
           "tag": "v0.45.4-beta",
@@ -228,12 +233,12 @@ window.MOD_DATA = {
         "그 자리를 고르면 공 미소유 역할도 함께 바뀌고 [적용]에 같이 들어가요",
         "새로 나온 자리는 직접 고를 때만 들어가요 — [자동화 하기]가 스스로 고르지 않아요"
       ],
-      "downloads": 8461,
+      "downloads": 8465,
       "versions": [
         {
           "tag": "v0.6.17-beta",
           "date": "2026-12-13T14:05:11Z",
-          "downloads": 933
+          "downloads": 937
         },
         {
           "tag": "v0.6.16-beta",
@@ -348,7 +353,7 @@ window.MOD_DATA = {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
           "downloads": 5,
-          "updates": 43
+          "updates": 54
         },
         {
           "tag": "v1.1.0",
@@ -452,12 +457,12 @@ window.MOD_DATA = {
         "새 시즌 초반에 시즌 공약 하나를 골라 약속할 수 있어요(유망주 둘, 초반 승점, 번 만큼만 쓰기)",
         "요구 카드에 '다음 경기에 뛴다면' 표가 생겨 남은 출전 시간을 바로 볼 수 있어요"
       ],
-      "downloads": 612,
+      "downloads": 614,
       "versions": [
         {
           "tag": "v0.5.0-beta",
           "date": "2026-12-15T00:00:42Z",
-          "downloads": 84
+          "downloads": 86
         },
         {
           "tag": "v0.4.0-beta",
@@ -517,17 +522,17 @@ window.MOD_DATA = {
         "재정 숫자 수정: 6월에 결산을 열면 끝난 시즌이 아니라 다음 시즌의 수입과 지출이 나오던 문제를 고쳤습니다.",
         "최종 결산 보호: 이 버전부터 저장한 최종 결산은, 그 뒤 시즌이 바뀌기 전에 경기를 더 치르면 그 결과까지 담아 다시 저장합니다."
       ],
-      "downloads": 1871,
+      "downloads": 1890,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 0
+          "downloads": 18
         },
         {
           "tag": "v1.1.1",
           "date": "2026-12-14T22:47:21Z",
-          "downloads": 245
+          "downloads": 246
         },
         {
           "tag": "v1.1.0",
@@ -610,12 +615,12 @@ window.MOD_DATA = {
       "notes": [
         "메시지·홈 화면일 때만 돌아서 다른 화면의 렉을 줄였어요"
       ],
-      "downloads": 368,
+      "downloads": 372,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 24
+          "downloads": 28
         },
         {
           "tag": "v0.1.3-beta",
@@ -645,12 +650,12 @@ window.MOD_DATA = {
         "본 구단은 게임을 껐다 켜도 남아요. 하나씩 지우거나 모두 지울 수 있어요",
         "임대 제의가 이적으로 바뀌면 앞 임대 조건이 더는 남지 않아요. 예상 베스트 11에서 다른 자리로 옮긴 선수를 벤치로 밀려났다고 하지 않아요"
       ],
-      "downloads": 1647,
+      "downloads": 1660,
       "versions": [
         {
           "tag": "v0.5.0-beta",
           "date": "2026-12-16T00:57:13Z",
-          "downloads": 49
+          "downloads": 62
         },
         {
           "tag": "v0.4.1-beta",
@@ -725,12 +730,12 @@ window.MOD_DATA = {
         "추천 설정 셋(현실적·균형·편하게): 설정 창 왼쪽 아래에서 세기 숫자와 추가 스위치를 한 번에 바꿔요",
         "컵 골키퍼처럼 약속한 역할을 따지는 줄을 더했어요(컵 경기 봐주기 화면, 기본 끔)"
       ],
-      "downloads": 2491,
+      "downloads": 2499,
       "versions": [
         {
           "tag": "v0.3.0-beta",
           "date": "2026-12-14T23:24:58Z",
-          "downloads": 521
+          "downloads": 529
         },
         {
           "tag": "v0.2.1-beta",

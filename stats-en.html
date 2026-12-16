@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Downloads and reports · MOTTA FM27</title>
+<meta name="description" content="FM27 mod downloads and public reports.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0F0F0F">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="stats.css?v=club27">
+<style>html{color-scheme:dark} .bar-top img{display:block}</style></head>
+<body>
+<header class="bar-top">
+  <div class="inner">
+    <b><a href="en.html"><img src="motta.svg?v=paris" width="94" alt="MOTTA"></a></b>
+    <nav><a href="en.html">← All mods</a></nav>
+  </div>
+</header>
+
+<main class="inner">
+  <div class="head">
+    <p class="kicker" id="statsCount">Overview</p>
+    <p class="lede">Total downloads <b class="num" id="total">–</b> <span class="q" id="openLine"></span></p>
+    <p class="asof" id="asof"></p>
+  </div>
+
+  <section class="sec" id="ranking">
+    <h2>Mod ranking <small>Select a row for the release history</small></h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr>
+          <th></th><th>Mod</th><th>Total</th>
+          <th class="r hide-s">Latest version</th><th class="r">Open</th><th class="r hide-s">Closed</th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="sec" id="versions">
+    <h2>Downloads by release <small>Oldest to newest</small></h2>
+    <div class="picks" id="picks" role="group" aria-label="Select mod"></div>
+    <p class="vsum" id="vsum"></p>
+    <div class="chart" id="chart"></div>
+  </section>
+
+  <section class="sec" id="issues">
+    <h2>Bug reports <small id="icount"></small></h2>
+    <ul class="issues" id="ilist"></ul>
+    <div class="empty" id="iempty" hidden>
+      <p>No public issues yet.</p>
+      <p>Public GitHub issues will appear here, newest first.</p>
+      <ul class="golinks" id="golinks"></ul>
+    </div>
+  </section>
+
+  <details class="notes">
+    <summary>About these numbers</summary>
+    <ul>
+      <li>GitHub ZIP downloads include automatic downloads and do not represent unique players.</li>
+      <li>Reports include public GitHub issues only. Private reports are excluded.</li>
+    </ul>
+  </details>
+
+  <footer>Football Manager is a trademark of Sports Interactive. These are unofficial mods.</footer>
+</main>
+
+<script src="data.js?v=club27"></script>
+<script src="mods.js?v=club27"></script>
+<script src="english.js?v=club27"></script>
+<script src="stats.js?v=club27"></script>
+<script src="visit.js" defer></script>
+</body>
+</html>

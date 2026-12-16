@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FM27 made easier, more fun · MOTTA</title>
+<meta name="description" content="Browse nine free Football Manager 27 mods with automatic updates, platform guides and feedback without signing in.">
+<link rel="canonical" href="https://motta-fm.github.io/en.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0F0F0F">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://motta-fm.github.io/en.html">
+<meta property="og:title" content="FM27 made easier, more fun · MOTTA">
+<meta property="og:description" content="Browse nine free Football Manager 27 mods with automatic updates, platform guides and feedback without signing in.">
+<meta property="og:image" content="https://motta-fm.github.io/share-en.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="MOTTA FM27 · Paris shirt and nine free FM27 mods">
+<meta name="twitter:image" content="https://motta-fm.github.io/share-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:title" content="FM27 made easier, more fun · MOTTA">
+<meta name="twitter:description" content="Browse nine free Football Manager 27 mods with automatic updates, platform guides and feedback without signing in.">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 처음 보이는 Mods(첫째)의 그림을 스크립트보다 먼저 받기 시작 -->
+<link rel="preload" as="font" type="font/woff2" href="fonts/barlow-condensed.woff2" crossorigin>
+<link rel="preload" as="image" href="img/paris-eight.webp" fetchpriority="high">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css"></noscript>
+<link rel="stylesheet" href="home.css?v=squad3">
+<!-- 내용을 만드는 자료(합쳐 6KB)를 본문보다 먼저 읽는다. 본문 끝에서 읽으면 느린 회선에서
+     빈 메뉴·빈 Mods 칸이 먼저 그려졌다가 채워지며 아래가 밀린다(Lighthouse 휴대폰 측정에서 0.92) -->
+<script src="data.js?v=squad3"></script>
+<script src="mods.js?v=squad3"></script>
+<script src="english.js?v=squad3"></script>
+<script src="scenes.js?v=squad3"></script>
+<link rel="stylesheet" href="club.css?v=squad4">
+</head>
+<body>
+<div class="app" id="top">
+  <header class="site-header">
+    <nav class="brand inner" aria-label="Navigation"><a class="identity" href="en.html" aria-label="MOTTA home"><img src="motta.svg?v=paris" alt="MOTTA"></a>
+
+    <details name="nav" class="grp">
+      <summary>Mods</summary>
+      <nav class="menu" id="menu" aria-label="Mods"></nav>
+    </details>
+    <details name="nav" class="grp guides">
+      <summary>Guide</summary>
+      <nav class="menu">
+        <a href="#news">Updates & plans</a>
+        <a href="#compat">Compatibility</a>
+        <a href="#install">Installation</a>
+        <a href="#help">Troubleshooting</a>
+        <a href="#faq">FAQ</a>
+        <a href="#support">Support</a>
+        <a href="stats-en.html">Downloads & reports</a>
+        <a href="https://github.com/wakoop" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </details>
+    <a class="quick" href="#install">Installation</a><a class="quick" href="#news">Updates</a><a class="quick" href="#support">Support</a><a class="locale" href="./" lang="ko">한국어 ↗</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <div class="inner">
+      <div class="top">
+        <header class="mast">
+          <div class="count"><span>9 free mods · Korean UI</span><a id="count" href="stats-en.html">Downloads</a></div>
+          <h1><strong>FM27</strong> made easier, <span>more fun</span></h1>
+          <p class="intro">Windows installers set up BepInEx.<br>Launch FM27 to check for <strong>automatic updates</strong>.</p>
+          <div class="acts">
+            <button class="btn btn-hero" id="getAll" aria-haspopup="dialog" aria-controls="picker">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Choose mods</button>
+            <a class="btn btn-sub" href="#install">How to install</a>
+          </div>
+          <div class="say">
+            <a href="#cards" data-report="" data-topic="idea" class="feedback">Feedback & bugs</a>
+            <span class="feedback-note">No sign-in required.</span>
+          </div>
+        </header>
+        <div class="tools" id="catalog">
+          <h2>All mods</h2>
+          <input id="query" type="search" placeholder="Name, feature or shortcut" aria-label="Search mods">
+          <select id="category" aria-label="Category"><option value="">All categories</option></select>
+          <select id="sort" aria-label="Sort"><option value="">Default order</option><option value="popular">Most popular</option><option value="date">Last updated</option><option value="new">Newest first</option></select>
+          <button class="btn btn-sub" id="reset">Reset</button>
+        </div>
+        <div class="view-options"><p id="matches" role="status"></p>
+          <label><input type="checkbox" id="gameView" aria-controls="cards">Show in-game screenshots</label>
+        </div>
+        <nav class="cards" id="cards" aria-label="All mods"></nav>
+      </div>
+
+      <section class="panel" id="modPanel" aria-live="polite">
+        <header><h2 id="panelTitle">Mod</h2><span id="panelPos"></span></header>
+        <div class="detail" id="detail"></div>
+        <div class="also" id="also"></div>
+        <div class="pager"><button id="prev"></button><button id="next"></button></div>
+      </section>
+
+      <section class="panel" id="compat">
+        <header><h2>Compatibility</h2><span>Latest releases · 64-bit Windows only</span></header>
+        <table>
+          <thead><tr><th>Mod</th><th>Steam</th><th>PC Game Pass</th><th>Mac</th><th class="lang">Game language</th></tr></thead>
+          <tbody id="compatRows"></tbody>
+        </table>
+        <p class="legend">Untested means an installer is included, but this platform has not been verified. Mac requires Apple Silicon and the Steam or Epic edition.</p>
+      </section>
+
+      <section class="panel" id="install">
+        <header><h2>Installation</h2></header>
+        <div class="guide setup"><div class="platforms" id="platforms"><button data-os="steam">Steam</button><button data-os="gamepass">PC Game Pass</button><button data-os="mac">Mac</button></div>
+        <div class="install-choice"><label for="installMod">Mod</label><select id="installMod"></select></div>
+        <div id="available" aria-live="polite"></div></div>
+        <ol class="steps" id="guide"></ol>
+        <div class="guide"><p id="checkMod"></p><div class="links"><a href="#help">Troubleshooting</a><a href="#compat">Compare platforms</a><a href="#cards">Choose a mod</a><a href="#news">Updates & plans</a></div></div>
+      </section>
+
+      <div class="answers">
+      <section class="panel faq" id="help">
+        <header><h2>Troubleshooting</h2><a href="#cards" data-report="">Report a bug without signing in</a></header>
+        <div id="helpList"></div>
+      </section>
+      <section class="panel faq" id="faq">
+        <header><h2>FAQ</h2></header>
+        <div id="faqList"></div>
+      </section>
+
+      </div>
+      <section class="panel" id="news"><header><h2>Latest updates</h2><span id="sync"></span></header>
+        <div class="updates" id="updates"></div>
+        <button type="button" id="moreNews" aria-controls="updates" aria-expanded="false" hidden></button>
+        <div class="guide" id="roadmap"></div>
+      </section>
+      <figure class="maker" aria-label="A note from the creator">
+        <blockquote>I made these mods to fix things that bothered me while playing FM, or just because I thought, “Wouldn’t that be fun?” I’m sharing them here.</blockquote>
+        <figcaption><img src="motta.svg?v=paris" width="91" alt="MOTTA"></figcaption>
+      </figure>
+      <section class="panel support" id="support">
+        <header><h2>Support</h2></header>
+        <div class="body">
+          <p>All mods are free. If they have made FM27 more enjoyable, you can help fund future updates.</p>
+          <div class="acts">
+            <a class="btn btn-main" href="https://ctee.kr/place/motta" target="_blank" rel="noopener">Support via Ctee</a>
+            <a class="btn btn-main" href="https://toon.at/donate/motta" target="_blank" rel="noopener">Support via Toonation</a>
+          </div>
+          <p class="ways">Toonation accepts cards, gift vouchers and mobile payments.</p>
+        </div>
+      </section>
+
+      <footer>
+        <a class="back-top" href="#top">Back to top ↑</a>
+        <p class="why">The name and number 8 are inspired by Thiago Motta’s years at Paris Saint-Germain.</p>
+        <p>Football Manager is a trademark of Sports Interactive. These are unofficial mods.</p>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog class="zoom" id="zoom" aria-label="Fullscreen screenshot">
+  <img id="zoomImg" alt="">
+  <div class="bar"><span id="zoomCap"></span><button id="zoomPrev" aria-label="Previous">‹</button><button id="zoomNext" aria-label="Next">›</button><button id="zoomClose">Close</button></div>
+</dialog>
+
+<script src="home.js?v=squad3"></script>
+<script src="club.js?v=squad3"></script>
+<script src="picker.js?v=squad4"></script>
+<script src="visit.js" defer></script>
+</body>
+</html>

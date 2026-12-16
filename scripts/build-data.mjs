@@ -1,6 +1,7 @@
 // 모드 아홉 개의 최신 릴리스 정보, 판마다 받은 횟수, 버그 제보(이슈)를 data.json 하나로 모은다.
 // 홈페이지는 이 파일만 읽는다(방문자마다 GitHub에 묻지 않아서 호출 한도에 안 걸림).
 // 쓰는 법: node build-data.mjs <출력 경로>   (GITHUB_TOKEN이 있으면 씀)
+import { roadmapItems, englishHighlights } from "./roadmap.mjs";
 import { writeFileSync } from "node:fs";
 
 const OWNER = "wakoop";
@@ -61,7 +62,16 @@ for (const m of MODS) {
   const dllCount = r => (r.assets || []).filter(x => /\.dll$/i.test(x.name)).reduce((t, x) => t + x.download_count, 0);
   const versions = rels.map(r => ({ tag: r.tag_name, date: r.published_at, downloads: zipCount(r), ...(dllCount(r) ? { updates: dllCount(r) } : {}) }));
   // 버그 제보 = 그 저장소의 이슈(풀 리퀘스트는 뺌). 최근 것 100개까지
-  const iss = (await gh(`/repos/${OWNER}/${m.repo}/issues?state=all&per_page=100&sort=created&direction=desc`)).filter(x => !x.pull_request);
+  const recentIssues = await gh(`/repos/${OWNER}/${m.repo}/issues?state=all&per_page=100&sort=created&direction=desc`);
+  const iss = recentIssues.filter(x => !x.pull_request && !x.labels?.some(l => /^roadmap:(active|review)$/.test(l.name)));
+  // 오래전에 시작된 미완료 작업도 집계한다.
+  const open = recentIssues.length < 100 ? recentIssues : [];
+  for(let page=1; recentIssues.length === 100; page++){
+    const rows = await gh(`/repos/${OWNER}/${m.repo}/issues?state=open&per_page=100&page=${page}`);
+    open.push(...rows);
+    if(rows.length < 100) break;
+  }
+  const roadmap = roadmapItems(m.repo, open);
   const issues = {
     open: iss.filter(x => x.state === "open").length,
     closed: iss.filter(x => x.state === "closed").length,
@@ -70,7 +80,7 @@ for (const m of MODS) {
   mods[m.id] = {
     tag: latest.tag_name, date: latest.published_at,
     url: a.browser_download_url, size: a.size, file: a.name,
-    notes: highlights(latest.body), downloads, versions, issues
+    notes: highlights(latest.body), notesEn: englishHighlights(latest.body), roadmap, downloads, versions, issues
   };
 }
 

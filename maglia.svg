@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" role="img" aria-label="파리 시절 티아고 모타 8번 유니폼을 모티브로 그린 등판">
+<defs>
+  <linearGradient id="cloth" x2="1" y2=".22">
+    <stop stop-color="#081326"/><stop offset=".23" stop-color="#15274b"/>
+    <stop offset=".37" stop-color="#1a315e"/><stop offset=".55" stop-color="#162b52"/>
+    <stop offset=".73" stop-color="#122445"/><stop offset="1" stop-color="#080f21"/>
+  </linearGradient>
+  <linearGradient id="folds">
+    <stop stop-color="#040c19"/><stop offset=".22" stop-color="#040c19" stop-opacity=".16"/>
+    <stop offset=".29" stop-color="#040c19" stop-opacity=".5"/><stop offset=".34" stop-color="#37598c" stop-opacity=".14"/>
+    <stop offset=".52" stop-color="#122542" stop-opacity="0"/><stop offset=".7" stop-color="#040c19" stop-opacity=".25"/>
+    <stop offset=".75" stop-color="#234677" stop-opacity=".24"/><stop offset="1" stop-color="#050c1c"/>
+  </linearGradient>
+  <linearGradient id="edge"><stop stop-color="#141414"/><stop offset=".22" stop-color="#141414" stop-opacity="0"/><stop offset=".8" stop-color="#141414" stop-opacity="0"/><stop offset="1" stop-color="#141414"/></linearGradient>
+  <pattern id="mesh" width="3" height="4" patternUnits="userSpaceOnUse"><path d="M0 0l1.5 2L3 0" fill="none" stroke="#030917" stroke-opacity=".26" stroke-width=".85"/></pattern>
+  <path id="body" d="M-18 332L2 95Q6 68 40 59L145 22Q210 1 275 22L380 59Q413 68 418 95L442 332Z"/>
+  <path id="eight" fill-rule="evenodd" d="M0-4C32-4 48 12 48 38Q48 58 29 69Q52 80 52 107C52 137 32 153 0 153S-52 137-52 107Q-52 80-29 69Q-48 58-48 38C-48 12-32-4 0-4ZM0 21C-13 21-19 28-19 40S-12 58 0 58 19 52 19 40 13 21 0 21ZM0 82C-15 82-22 91-22 105S-15 128 0 128 22 119 22 105 15 82 0 82Z"/>
+  <path id="arc" d="M64 120Q210 75 356 120"/>
+</defs>
+<g transform="rotate(7 210 140)">
+  <use href="#body" fill="url(#cloth)" stroke="#263551"/>
+  <use href="#body" fill="url(#folds)"/>
+  <path d="M-18 332L2 95Q6 68 39 59L146 22Q75 90 76 184L88 332ZM438 332L418 95Q414 68 381 59L274 22Q345 90 344 184L332 332Z" fill="#09142b"/>
+  <path d="M145 24Q73 94 76 184L88 332M275 24Q347 94 344 184L332 332" fill="none" stroke="#2e4262" stroke-width="2"/>
+  <path d="M149 26Q77 94 80 184L92 332M271 26Q343 94 340 184L328 332" fill="none" stroke="#07122b" stroke-dasharray="2 2"/>
+  <path d="M145 22Q210 1 275 22Q254 54 210 52Q166 54 145 22" fill="#070f20"/>
+  <path d="M142 23Q210 81 278 23" stroke="#0a162f" stroke-width="14" fill="none"/>
+  <path d="M141 24Q210 84 279 24" stroke="#b52540" stroke-width="3" fill="none"/>
+  <path d="M141 28Q210 88 279 28" stroke="#eff1fb" stroke-opacity=".72" stroke-width="1" fill="none"/>
+  <path d="M196 57h28v5h-28" fill="#f7f6ef"/><path d="M196 57h9v5h-9" fill="#2451a0"/><path d="M215 57h9v5h-9" fill="#dd3046"/>
+  <use href="#body" fill="url(#mesh)"/>
+  <text font-family="Arial, sans-serif" font-weight="900" font-size="26" letter-spacing="1" text-anchor="middle" fill="#fffdf6" stroke="#c22d44" stroke-width="1.8" paint-order="stroke"><textPath href="#arc" startOffset="50%" textLength="221" lengthAdjust="spacingAndGlyphs">THIAGO MOTTA</textPath></text>
+  <g transform="translate(210 117)">
+    <use href="#eight" fill="#f2f3f7" stroke="#e7e9ec" stroke-width="5"/>
+    <use href="#eight" fill="#f7f7f5" stroke="#b4223c" stroke-width="3"/>
+    <path d="M-6 141h12M0 135v12" stroke="#172950" stroke-width=".8" opacity=".5"/>
+    <circle cy="141" r="5" fill="none" stroke="#172950" stroke-width=".8" opacity=".55"/>
+  </g>
+</g>
+<rect width="420" height="280" fill="url(#edge)"/>
+</svg>

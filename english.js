@@ -1,0 +1,70 @@
+// English descriptions are paired with the original IDs, page images and download URLs.
+(() => {
+ const copy = {
+  playtime:["Playing Time & Squad Chat","Who needs minutes this weekend?","Ctrl + Shift + F4","BepInEx be.793+",
+   ["Inbox reminders flag players who need more minutes.","Use fitness-based suggestions to rotate your squad.","Read the squad chat and private messages from unhappy players."],
+   ["Overview","Squad group chat","Rotation settings","Playing time review"]],
+  chore:["Training Assistant","New tactic? Set training and mentoring in one go.","Ctrl + Shift + F8","BepInEx be.788+ · Korean required",
+   ["Assign roles and individual training to match your tactic.","Group two prospects with a veteran in the same position.","Automatically discard scouting recommendations below your chosen grade."],
+   ["Overview","Individual roles","Mentoring groups","Scouting filters"]],
+  transfer:["Deadline Alerts","Find a bargain before the window shuts.","F8","Tested with BepInEx be.793",
+   ["Track players listed for sale or loan in the five major leagues.","Compare price drops before deadline day and open a player’s profile directly."],
+   ["Overview","Deadline list","Player details"]],
+  hotline:["Owner Hotline","Meet the owner’s demands and earn a say in negotiations.","Ctrl + Shift + ;","BepInEx be.791+ · Korean required",
+   ["The owner sets targets for results and playing time.","Meeting them earns trust. Repeated failures can carry penalties.","Use the in-game phone to manage requests and turn the mod off."],
+   ["Overview","Targets and trust","Owner chat","Phone settings","Responding to rumours","Owner reply"],
+   "This mod can move funds from the transfer budget to wages and dismiss the manager. Both options can be disabled. Read the setup instructions first."],
+  recap:["Season Recap","How did this season stack up against the last?","Ctrl + F6 on the club screen","Includes loader setup on Windows",
+   ["Review key matches, media coverage and monthly form.","Browse transfers, finances, injuries, honours and fan reactions.","Compare seasons and export to HTML with Ctrl + F11."],
+   ["Overview","League and board expectations","Season timeline"]],
+  advice:["Mute Staff Advice","Skip the advice. Keep the rest of your inbox.","Automatic","BepInEx be.788+ · Korean required",
+   ["Mark staff advice as read when the date advances.","Hide advice from the inbox without deleting it. Removing the mod restores the messages."],
+   ["Inbox after filtering"]],
+  loan:["Loan Playing Time","Will he start there or warm the bench?","Ctrl + Shift + L","BepInEx be.788+ · Tested in Korean",
+   ["Compare the player with potential teammates in the same position.","See whether a starting spot is likely, contested or at risk.","Check whether players already on loan are getting their promised minutes."],
+   ["Overview","Offer details","Actual minutes","Depth chart"]],
+  complaint:["Player Requests","Rotate for the cup and ease injured players back in.","Ctrl + Shift + B","Windows · BepInEx be.788+",
+   ["Adjust how missed cup matches affect playing time.","Set a grace period after injury or rest.","Extend the interval between contract requests. The effect is still being tested."],
+   ["Overview","Preferences","Cup and contract settings","Test results"]],
+  dof:["Director of Football","Hire the manager. Sign off on transfers. Run the club.","Ctrl + Shift + D","Paid In-Game Editor · BepInEx be.788+",
+   ["Review appointments, contracts and club policy.","Approve recruitment requests, scouting reports and commercial deals.","Negotiate budgets with the board and appoint a caretaker if needed."],
+   ["Overview","Match report","Transfer recommendation","Dismissal notice"],
+   "Requires the paid In-Game Editor. Its use is recorded in your save. Optional AI news may incur extra charges if additional usage is enabled on your Claude account."]
+ };
+ // Never attach an old translation to a newer release.
+ const releases={
+  playtime:["v0.47.1-beta","Newgen face packs now appear in squad chat and playing time reviews.","Commented-out face pack entries are ignored."],
+  chore:["v0.6.19-beta","Send feedback directly from the update card or mod window."],
+  transfer:["v1.1.1","New feedback links in the update card and mod window.","Clicks no longer pass through the update card."],
+  hotline:["v0.5.1-beta","Send feedback from the phone settings or update card.","Fixed overlapping controls on the phone."],
+  recap:["v1.2.0","See shirt sales and top sellers in the finances section.","June reports now show the correct season. Late matches update saved recaps."],
+  advice:["v0.1.4-beta","Filtering runs only on the home and inbox screens to reduce delays."],
+  loan:["v0.6.0-beta","Compare offers side by side, including playing time, wage splits and fees.","Keep the same player selected across tabs."],
+  complaint:["v0.3.1-beta","New feedback links and a fix for clicks passing through the update card."],
+  dof:["v1.8.1","Manager searches now include more foreign candidates and rank exact matches first."]
+ };
+ window.englishNotes=(m,d)=>{
+  const [version,...notes]=releases[m.id]||[];
+  return version===d.tag?notes:d.notesEn?.length?d.notesEn:["Open the release on GitHub for details."];
+ };
+ for(const m of MODS){
+  const [name,tag,opens,needs,points,captions,caution]=copy[m.id]||[m.name,m.tag,m.opens,m.needs,m.points,[],m.caution];
+  m.originalName=m.name;
+  Object.assign(m,{name,tag,opens,needs,points,caution,line:tag});
+  m.compat.lang=({"한국어만":"Korean required","상관없음":"Any","한국어에서 확인":"Tested in Korean"})[m.compat.lang]||m.compat.lang;
+  m.shots.forEach((s,i)=>s.alt=name+" · "+(captions[i]||"Screenshot"));
+ }
+ MODS.forEach(m=>(m.also||[]).forEach(a=>a.why=MODS.find(x=>x.id===a.id)?.tag||""));
+ window.COMPAT_WORD={ok:"Yes",wait:"Untested",no:"No"};
+ fmt.date=iso=>new Date(iso).toLocaleDateString("en-GB",{year:"numeric",month:"short",day:"numeric"});
+ fmt.num=n=>n.toLocaleString("en-GB");
+ const dirs=["PromiseKeeper","FM27ChoreButler","FM27TransferAlert","Hotline","SeasonRecapKR","FM27StaffAdviceMute","FM27LoanFit","FM27PlaytimeRules","FM27DirectorOfFootball"];
+ window.FAQ=[
+  ["Do I need BepInEx first?","The Windows installer can set up BepInEx 6 IL2CPP if missing. On Mac, use the Mac setup guide."],
+  ["Does PC Game Pass work?","Check the compatibility table. An Xbox repair or game update may remove the loader."],
+  ["Which Macs can run mods?","Check the Mac column for your mod. Only Apple Silicon Macs with the Steam or Epic edition are covered."],
+  ["Will my save change?","Back up important saves first. Some mods change game decisions, finances or contracts. Read the warnings on each mod."],
+  ["When are updates applied?","Mods check GitHub at startup. A downloaded update may take effect on the next launch. See each mod’s README for preferences."],
+  ["How do I uninstall a mod?",'For Owner Hotline, first set Vault = false if money is held, load the save and verify that funds have returned before saving. Close FM27. Move only the relevant folder out of BepInEx/plugins and outside the game directory. Keep your saves and configuration.<dl class="uninstall">'+Object.keys(copy).map((id,i)=>'<dt>'+copy[id][0]+'</dt><dd><code>'+dirs[i]+'</code></dd>').join("")+'</dl>For Season Recap, also move BepInEx/patchers/SeasonRecapKR outside the game directory. To restore, close FM27 and put the folders back.']
+ ].map(([q,a])=>({q,a}));
+})();

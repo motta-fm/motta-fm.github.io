@@ -1,0 +1,52 @@
+(()=>{
+// 원본은 그대로 두고 400 × 250 기준으로 보여 줄 범위만 지정한다.
+const scenes = {
+  playtime:  ["playtime-1", 28, 164, 118, 61],
+  chore:     ["chore-1", 26, 137, 141, 81],
+  transfer:  ["transfer-cover", 219, 151, 157, 96],
+  hotline:   ["hotline-cover", 36, 139, 242, 110],
+  recap:     ["recap-2", 26, 150, 123, 55],
+  advice:    ["card-advice", 6, 56, 269, 127],
+  loan:      ["loan-cover", 143, 127, 223, 95],
+  complaint: ["complaint-cover", 24, 129, 99, 54],
+  dof:       ["card-dof", 34, 180, 171, 69]
+};
+// 삽화는 한 파일로 받고 모드 ID로 좌표를 고정한다.
+const art = {
+  playtime:"0% 0%", chore:"50% 0%", transfer:"100% 0%",
+  hotline:"0% 50%", recap:"50% 50%", advice:"100% 50%",
+  loan:"0% 100%", complaint:"50% 100%", dof:"100% 100%"
+};
+window.thumbnail = function(m, gameView=false) {
+  if (!gameView && art[m.id]) {
+    return `<span class="th sample artwork" aria-hidden="true"><span style="background-position:${art[m.id]}"></span></span>`;
+  }
+  const scene = scenes[m.id];
+  if (!scene) return `<span class="th"><img src="${"img/"+m.img+"-800.webp"}" alt="" loading="lazy"></span>`;
+  const [file,x,y,w,h] = scene;
+  const src = "img/" + file + ".webp";
+  const width = Math.min(100, 52 * w / h);
+  return `<span class="th sample" aria-hidden="true">
+    <span class="sample-screen" style="width:${width}%;aspect-ratio:${w}/${h}">
+      <img src="${src}" alt="" style="width:${40000/w}%;left:${-100*x/w}%;top:${-100*y/h}%">
+    </span>
+  </span>`;
+};
+document.addEventListener("DOMContentLoaded", () => {
+  const toggle = document.getElementById("gameView");
+  if (!toggle) return;
+  const byId = new Map(MODS.map(m => [m.id,m]));
+  function update(){
+    document.getElementById('cards').classList.toggle('game-view',toggle.checked);
+    for (const card of document.querySelectorAll("#cards .card, #catalog .card")) {
+      const m = byId.get(card.dataset.id);
+      if (m) {
+        card.querySelector(".th").outerHTML = thumbnail(m,toggle.checked);
+        card.querySelector(".th").classList.add("changed");
+      }
+    }
+  }
+  toggle.addEventListener("change",update);
+  if (toggle.checked) update();
+});
+})();

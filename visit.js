@@ -3,7 +3,7 @@
 // 월요일 성적표(비공개 저장소 wakoop/fm27-reports의 scripts/weekly.mjs)가 아래 이름 그대로 숫자를 읽는다. 이름을 바꾸면 그쪽도 바꾼다.
 (() => {
   const GOAT = "motta-fm";
-  if (!GOAT) return;
+  if (!GOAT || ["localhost","127.0.0.1",""].includes(location.hostname)) return;
   const s = document.createElement("script");
   s.async = true;
   s.src = "https://gc.zgo.at/count.js";

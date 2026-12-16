@@ -17,7 +17,7 @@ window.MODS = [
       { f: "playtime-3", alt: "메시지함 점검 카드: 먼저 챙길 선수" }
     ],
     name: "출전시간 알림 & 단톡방",
-    tag: "출전 약속 알림과 선수단 단톡방",
+    tag: "출전 약속, 이번 경기엔 누굴 뛰게 해야 할까?", searchAlias: "약속한 만큼 못 뛴 선수를 알려줘요",
     also: [{ id: "complaint", why: "쉬게 한 선수의 출전 불만을 줄여 줍니다" }, { id: "loan", why: "임대 보낸 선수가 약속만큼 뛰는지 봅니다" }],
     line: "약속한 출전시간을 지키고 있는지 경기마다 챙겨 줍니다.",
     points: [
@@ -38,7 +38,7 @@ window.MODS = [
       { f: "chore-3", alt: "스카우트: 기준보다 낮은 추천을 자동 폐기" }
     ],
     name: "훈련 기초 자동화",
-    tag: "훈련·멘토링·스카우트 자동",
+    tag: "전술에 맞춰 개인 훈련과 멘토링을 한 번에", searchAlias: "전술별 역할과 멘토링 조를 정해요",
     also: [{ id: "advice", why: "받은 편지함의 스탭 조언을 치워 줍니다" }, { id: "playtime", why: "출전 약속과 로테이션을 챙겨 줍니다" }],
     line: "매번 손으로 누르던 반복 작업 세 가지를 대신 합니다.",
     points: [
@@ -58,7 +58,7 @@ window.MODS = [
       { f: "transfer-2", alt: "선수 카드: 능력치와 몸값 변화, 게임 선수 화면 열기" }
     ],
     name: "이적시장 마감 알림",
-    tag: "마감 직전 놓친 선수 알림",
+    tag: "마감 직전 몸값이 뚝 떨어진 선수 찾기", searchAlias: "몸값이 급락한 선수를 찾아요",
     also: [{ id: "loan", why: "임대 보낼 팀에서 주전일지 미리 봅니다" }, { id: "chore", why: "새로 온 선수의 훈련 역할을 정해 줍니다" }],
     line: "마감 직전에 놓치기 쉬운 선수를 오른쪽 아래 알림으로 알려 줍니다.",
     points: [
@@ -80,7 +80,7 @@ window.MODS = [
       { f: "hotline-5", alt: "답한 뒤: 감독의 답과 구단주의 대답" }
     ],
     name: "구단주 핫라인",
-    tag: "구단주가 휴대폰으로 요구",
+    tag: "구단주 요구를 들어주고 협상권을 챙기세요", searchAlias: "요구를 들어주면 협상권이 생겨요",
     also: [{ id: "recap", why: "구단주와 보낸 시즌을 결산으로 남깁니다" }, { id: "playtime", why: "선수단 분위기까지 챙깁니다" }],
     line: "구단주, 스폰서, 재무 담당이 휴대폰으로 요구를 보냅니다.",
     points: [
@@ -102,7 +102,7 @@ window.MODS = [
       { f: "recap-2", alt: "명경기와 기자단, 월별 시즌 흐름" }
     ],
     name: "시즌 결산",
-    tag: "시즌을 열 장 결산으로",
+    tag: "지난 시즌보다 나아졌을까? 명경기부터 구단 기록까지", searchAlias: "명경기와 기록을 지난 시즌과 비교해요",
     also: [{ id: "hotline", why: "시즌 내내 구단주의 요구가 옵니다" }, { id: "playtime", why: "선수단 단톡방으로 시즌 분위기를 봅니다" }],
     line: "시즌이 끝나면 한 시즌을 열 장짜리 결산으로 정리합니다.",
     points: [
@@ -121,7 +121,7 @@ window.MODS = [
       { f: "advice-1", alt: "받은 편지함: 스탭 조언 줄이 빠지고 다른 메시지만 남음" }
     ],
     name: "스탭 조언 끄기",
-    tag: "쌓이는 스탭 조언 치우기",
+    tag: "매번 읽음 처리하던 스탭 조언만 쏙", searchAlias: "다른 메일은 남기고 조언만 숨겨요",
     also: [{ id: "chore", why: "훈련·멘토링·스카우트 반복 작업을 대신 합니다" }, { id: "transfer", why: "마감 직전 놓친 선수를 알려 줍니다" }],
     line: "매일 쌓이는 스탭 조언 메시지를 받은 편지함에서 치워 줍니다.",
     points: [
@@ -142,7 +142,7 @@ window.MODS = [
       { f: "loan-3", alt: "우리 선수 목록을 펼쳐 한 명씩 판정 보기" }
     ],
     name: "임대 주전 경쟁",
-    tag: "임대 가면 주전일지 미리 보기",
+    tag: "이 팀에 임대 보내면 주전으로 뛸 수 있을까?", searchAlias: "보내기 전에 포지션별 순위를 확인해요",
     also: [{ id: "transfer", why: "마감 직전 몸값이 떨어진 선수를 알려 줍니다" }, { id: "playtime", why: "약속한 출전시간을 챙겨 줍니다" }],
     line: "선수를 임대 보내면 그 팀에서 주전으로 뛸지 미리 보여 줍니다.",
     points: [
@@ -163,7 +163,7 @@ window.MODS = [
       { f: "complaint-3", alt: "모드를 끄고 한 번, 켜고 한 번 돌린 결과" }
     ],
     name: "출전, 재계약 요구 줄이기",
-    tag: "로테이션 출전 불만 줄이기",
+    tag: "컵에선 로테이션, 부상 복귀는 천천히", searchAlias: "컵 경기 결장과 부상 복귀를 감안해요",
     also: [{ id: "playtime", why: "출전 약속을 어기면 먼저 알려 줍니다" }, { id: "loan", why: "임대 보낸 선수의 출전을 비교합니다" }],
     line: "컵 로테이션, 부상 복귀, 훈련 휴식으로 쉬게 한 선수가 출전 시간 불만을 품지 않게 합니다.",
     points: [
@@ -175,7 +175,7 @@ window.MODS = [
     compat: { steam: "ok", gamepass: "no", mac: "no", lang: "상관없음" }
   },
   {
-    id: "dof", repo: "fm27-director-of-football-kr", asset: /DirectorOfFootball.*\.zip$/i,
+    id: "dof", editorRequired: true, repo: "fm27-director-of-football-kr", asset: /DirectorOfFootball.*\.zip$/i,
     img: "dof-cover", imgAlt: "단장 모드 소개 표지",
     shots: [
       { f: "dof-cover", alt: "단장 모드 소개 표지 · 감독을 선임하고 선수 영입을 결정하세요" },
@@ -184,7 +184,7 @@ window.MODS = [
       { f: "dof-3", alt: "감독 해임 통보서: 도장을 찍으면 감독이 떠남" }
     ],
     name: "Director of Football",
-    tag: "감독 선임과 선수 영입을 내 손으로",
+    tag: "이번엔 단장으로. 감독을 뽑고 영입 요청에 사인하세요", searchAlias: "감독을 뽑고 영입 요청을 결재해요",
     also: [{ id: "hotline", why: "구단주의 요구까지 함께 받습니다" }, { id: "recap", why: "단장으로 보낸 시즌을 결산으로 남깁니다" }],
     line: "단장으로서 감독을 선임하고, 영입 요청서와 스카우트 보고서를 검토해 데려올 선수를 정합니다.",
     points: [
@@ -255,12 +255,25 @@ window.fmt = {
   num: n => n.toLocaleString("ko-KR")
 };
 
-// "모두 받기": 받은 주소를 숨은 창으로 차례로 연다
-window.downloadAll = async (onMsg) => {
+// 언어를 번역하기 전에 호환성 기준을 보관한다.
+for(const m of MODS)m.languageRule=m.compat.lang==="한국어만"?"ko":m.compat.lang==="한국어에서 확인"?"tested-ko":"any";
+
+// 선택 목록의 ZIP 주소만 요청한다.
+window.downloadAll = async (onMsg, selection=MODS) => {
   const urls = [];
-  for (const m of MODS) { try { const d = await latest(m); if (d.url) urls.push(d.url); } catch {} }
-  if (!urls.length) { onMsg("GitHub에 연결되지 않아 받을 수 없습니다. 모드마다 있는 받기 버튼을 눌러 주세요."); return; }
-  onMsg(`ZIP ${urls.length}개를 받습니다. 브라우저가 여러 파일 받기를 물으면 허용을 눌러 주세요.`);
+  const failed=[];
+  for (const m of selection) {
+    try {
+      const d=await latest(m);
+      if(d.url){urls.push(d.url);continue;}
+    } catch {}
+    failed.push(m.name);
+  }
+  if (!urls.length) { onMsg(document.documentElement.lang==="en" ? "GitHub could not be reached. Try the individual download links." : "GitHub에 연결되지 않아 받을 수 없습니다. 모드마다 있는 받기 버튼을 눌러 주세요."); return; }
+  const english=document.documentElement.lang==="en";
+  let note=english?`Requesting ${urls.length} ZIP file(s). Check your browser’s downloads.`:`ZIP ${urls.length}개를 요청했습니다. 브라우저 다운로드 목록을 확인하세요.`;
+  if(failed.length)note+=(english?" Missing files · ":" 받지 못한 모드 · ")+failed.join(", ");
+  onMsg(note);
   // 숨은 틀(iframe)은 github.com이 막을 수 있어, 받기 링크를 1.2초 간격으로 하나씩 누릅니다.
   // 응답이 첨부 파일이라 페이지는 그대로 있고 파일만 받아집니다.
   urls.forEach((u, i) => setTimeout(() => {
@@ -271,16 +284,22 @@ window.downloadAll = async (onMsg) => {
 };
 
 window.FAQ = [
-  { q: "BepInEx는 무엇이고, 어떤 판을 받아야 하나요?",
-    a: "모드를 게임에 불러오는 프로그램입니다. Windows용 <b>BepInEx 6 IL2CPP</b>를 받으세요. 모드마다 필요한 최소 판이 조금씩 다른데, <b>be.793 이상</b>이면 모든 모드가 됩니다. 이미 다른 모드를 쓰고 있다면 따로 설치하지 않아도 됩니다. <a href=\"https://builds.bepinex.dev/projects/bepinex_be\" target=\"_blank\" rel=\"noopener\">BepInEx 빌드 목록</a>에서 <b>#793</b>의 <code>BepInEx-Unity.IL2CPP-win-x64</code>로 시작하는 파일을 받으세요. 이름에 <i>Mono</i>가 들어간 파일은 FM27에서 안 됩니다." },
+  { q: "BepInEx를 먼저 설치해야 하나요?",
+    a: "BepInEx는 게임에 모드를 불러오는 프로그램입니다. Windows 64비트에서는 모드 ZIP을 풀고 <code>Install_FM27.cmd</code>를 실행하세요. BepInEx가 없으면 설치 파일이 준비합니다. 기존 설치가 오래됐거나 오류가 나면 모드별 설치 안내를 확인하세요. Mac은 아래 맥 안내를 참고하세요." },
   { q: "PC 게임패스(Xbox 앱)판에서도 되나요?",
-    a: "됩니다. 모든 모드의 설치 파일이 게임패스 게임 폴더(보통 <code>C:\\XboxGames\\Football Manager 27\\Content</code>)를 찾아 설치합니다. Xbox 앱에서 게임을 업데이트하거나 [확인 및 복구]를 하면 BepInEx가 지워질 수 있으니, 모드가 안 뜨면 BepInEx와 모드를 다시 넣어 주세요. BepInEx를 넣은 뒤 오류 창이 뜨면 <a href=\"https://github.com/wakoop/fm27-chore-butler-kr#readme\" target=\"_blank\" rel=\"noopener\">훈련 기초 자동화 안내</a>에 고치는 법이 있습니다." },
+    a: "모드에 따라 다릅니다. <a href=\"#compat\">호환성 표</a>에서 확인하세요. 지원하는 모드는 게임패스 게임 폴더(보통 <code>C:\\XboxGames\\Football Manager 27\\Content</code>)를 찾아 설치합니다. Xbox 앱에서 게임을 업데이트하거나 [확인 및 복구]를 하면 BepInEx가 지워질 수 있으니, 모드가 안 뜨면 BepInEx와 모드를 다시 넣어 주세요. BepInEx를 넣은 뒤 오류 창이 뜨면 <a href=\"https://github.com/wakoop/fm27-chore-butler-kr#readme\" target=\"_blank\" rel=\"noopener\">훈련 기초 자동화 안내</a>에 고치는 법이 있습니다." },
   { q: "맥에서도 되나요?",
-    a: "<b>훈련 기초 자동화</b>는 됩니다. 애플 실리콘 맥(M1 이상)의 Steam판과 Epic판에서 확인했습니다. <b>시즌 결산</b>도 v0.6.19부터 ZIP에 맥 설치 파일(<code>Install_Mac.command</code>)이 들어 있지만, 맥에서 아직 다 확인하지는 못했습니다. <b>임대 주전 경쟁</b>, <b>스탭 조언 끄기</b>, <b>Director of Football</b>도 맥 설치 파일이 들어 있지만 아직 확인하지 못했습니다. 써 보시고 버그 제보로 알려 주세요. 나머지 세 모드는 아직 맥에서 안 됩니다. 맥에서는 커뮤니티의 <a href=\"https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified\" target=\"_blank\" rel=\"noopener\">맥용 BepInEx</a>가 필요하고, 인텔 맥은 안 됩니다." },
+    a: "<b>훈련 기초 자동화</b>는 됩니다. 애플 실리콘 맥(M1 이상)의 Steam판과 Epic판에서 확인했습니다. <b>시즌 결산</b>도 v0.6.19부터 ZIP에 맥 설치 파일(<code>Install_Mac.command</code>)이 들어 있지만, 맥에서 아직 다 확인하지는 못했습니다. <b>임대 주전 경쟁</b>, <b>스탭 조언 끄기</b>, <b>Director of Football</b>도 맥 설치 파일이 들어 있지만 아직 확인하지 못했습니다. 써 보시고 버그 제보로 알려 주세요. 나머지 모드는 아직 맥에서 안 됩니다. 맥에서는 커뮤니티의 <a href=\"https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified\" target=\"_blank\" rel=\"noopener\">맥용 BepInEx</a>가 필요하고, 인텔 맥은 안 됩니다." },
   { q: "세이브가 망가지지는 않나요?",
     a: "이적시장 마감 알림, 시즌 결산, 임대 주전 경쟁은 게임을 읽기만 합니다. 출전시간 알림은 게임 메시지함에 알림을 넣고, 훈련 기초 자동화는 게임에서 직접 누르던 설정을 대신 누릅니다. <b>구단주 핫라인</b>은 예산을 옮기거나 감독을 내보낼 수 있고, 둘 다 설정에서 끌 수 있습니다. 어떤 모드든 중요한 세이브는 미리 복사해 두세요." },
   { q: "자동 업데이트는 무엇을 보내나요?",
     a: "보내는 정보는 없습니다. 게임을 켜면 GitHub에 새 판이 있는지 한 번 보고, 있으면 받아 두었다가 다음에 켤 때 적용합니다. 끄는 법은 모드마다 설치 안내에 있습니다." },
-  { q: "지우려면 어떻게 하나요?",
-    a: "게임을 끄고 게임 폴더의 <code>BepInEx\\plugins</code> 안에서 그 모드의 폴더를 지웁니다. 구단주 핫라인은 금고에 묶인 돈이 있으면 먼저 풀어야 하니 <a href=\"https://github.com/wakoop/fm27-hotline-kr#readme\" target=\"_blank\" rel=\"noopener\">핫라인 안내</a>의 지우기 부분을 읽어 주세요." }
+  { q: "모드별로 어떻게 지우나요?",
+    a: `<p><strong>구단주 핫라인</strong>은 먼저 금고를 확인하세요. 돈이 묶여 있다면 설정에서 <code>Vault = false</code>로 바꾸고 해당 세이브에서 돈이 돌아온 것을 확인한 뒤 저장하세요. <a href="https://github.com/wakoop/fm27-hotline-kr#readme">핫라인 삭제 안내</a></p>
+        <p>FM27을 종료한 뒤 게임 폴더의 <code>BepInEx/plugins</code>에서 아래 해당 폴더만 게임 폴더 밖으로 옮기세요. 세이브와 설정, 다른 모드는 그대로 두세요.</p>
+        <dl class="uninstall">${window.MODS.map(m=>{
+          const folder={playtime:"PromiseKeeper",chore:"FM27ChoreButler",transfer:"FM27TransferAlert",hotline:"Hotline",recap:"SeasonRecapKR",advice:"FM27StaffAdviceMute",loan:"FM27LoanFit",complaint:"FM27PlaytimeRules",dof:"FM27DirectorOfFootball"}[m.id];
+          return '<dt>'+m.name+'</dt><dd><code>'+(folder||"모드별 설치 안내 확인")+'</code>'+(m.id==="recap"?'<br><strong>추가로</strong> <code>BepInEx/patchers/SeasonRecapKR</code>도 게임 폴더 밖으로 옮겨 업데이트를 중지하세요.':'')+'</dd>';
+        }).join("")}</dl>
+        <p>게임을 다시 켜서 해당 모드만 빠졌는지 확인하세요. 다시 사용하려면 게임을 끄고 옮긴 폴더를 원래 위치로 돌려놓으세요.</p>` }
 ];

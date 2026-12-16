@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-16T07:34:35.616Z",
-  "total": 19405,
+  "updated": "2026-12-16T07:42:42.122Z",
+  "total": 19417,
   "mods": {
     "playtime": {
       "tag": "v0.47.1-beta",
@@ -13,12 +13,12 @@ window.MOD_DATA = {
         "메시지함의 출전시간 점검에도 생성 선수 사진이 나와요",
         "페이스팩 설정 파일에서 주석으로 빼 둔 사진은 이제 나오지 않아요"
       ],
-      "downloads": 3069,
+      "downloads": 3074,
       "versions": [
         {
           "tag": "v0.47.1-beta",
           "date": "2026-12-16T07:12:47Z",
-          "downloads": 11
+          "downloads": 16
         },
         {
           "tag": "v0.47.0-beta",
@@ -236,7 +236,7 @@ window.MOD_DATA = {
       "notes": [
         "아쉬운 점을 바로 남길 수 있어요: 업데이트 카드와 모드 창의 버튼을 누르면 홈페이지 창이 열려요"
       ],
-      "downloads": 8539,
+      "downloads": 8545,
       "versions": [
         {
           "tag": "v0.6.19-beta",
@@ -246,7 +246,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.6.18-beta",
           "date": "2026-12-16T05:55:09Z",
-          "downloads": 72
+          "downloads": 78
         },
         {
           "tag": "v0.6.17-beta",
@@ -366,7 +366,7 @@ window.MOD_DATA = {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
           "downloads": 6,
-          "updates": 69
+          "updates": 70
         },
         {
           "tag": "v1.1.0",
@@ -663,12 +663,12 @@ window.MOD_DATA = {
         "본 구단은 게임을 껐다 켜도 남아요. 하나씩 지우거나 모두 지울 수 있어요",
         "임대 제의가 이적으로 바뀌면 앞 임대 조건이 더는 남지 않아요. 예상 베스트 11에서 다른 자리로 옮긴 선수를 벤치로 밀려났다고 하지 않아요"
       ],
-      "downloads": 1681,
+      "downloads": 1682,
       "versions": [
         {
           "tag": "v0.5.0-beta",
           "date": "2026-12-16T00:57:13Z",
-          "downloads": 82
+          "downloads": 83
         },
         {
           "tag": "v0.4.1-beta",
@@ -733,18 +733,22 @@ window.MOD_DATA = {
       }
     },
     "complaint": {
-      "tag": "v0.3.0-beta",
-      "date": "2026-12-14T23:24:58Z",
-      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.3.0-beta/MOTTA-FM27-ComplaintTuner-v0.3.0-beta.zip",
-      "size": 1369135,
-      "file": "MOTTA-FM27-ComplaintTuner-v0.3.0-beta.zip",
+      "tag": "v0.3.1-beta",
+      "date": "2026-12-16T07:42:03Z",
+      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.3.1-beta/MOTTA-FM27-ComplaintTuner-v0.3.1-beta.zip",
+      "size": 1371393,
+      "file": "MOTTA-FM27-ComplaintTuner-v0.3.1-beta.zip",
       "notes": [
-        "새 기능 '빡빡한 일정 봐주기': 75분 이상 뛴 선수가 3일 안의 다음 경기를 쉬면 불만이 절반만 쌓여요(우리 구단만)",
-        "추천 설정 셋(현실적·균형·편하게): 설정 창 왼쪽 아래에서 세기 숫자와 추가 스위치를 한 번에 바꿔요",
-        "컵 골키퍼처럼 약속한 역할을 따지는 줄을 더했어요(컵 경기 봐주기 화면, 기본 끔)"
+        "아쉬운 점을 바로 남길 수 있어요: 업데이트 카드와 설정 창의 버튼을 누르면 홈페이지 창이 열려요",
+        "업데이트 카드가 설정 창을 덮고 있을 때 카드를 누르면 밑의 설정이 눌릴 수 있던 문제를 고쳤어요"
       ],
       "downloads": 2507,
       "versions": [
+        {
+          "tag": "v0.3.1-beta",
+          "date": "2026-12-16T07:42:03Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.3.0-beta",
           "date": "2026-12-14T23:24:58Z",

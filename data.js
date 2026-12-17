@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-17T01:04:31.174Z",
-  "total": 21030,
+  "updated": "2026-12-17T01:15:58.475Z",
+  "total": 21037,
   "mods": {
     "playtime": {
       "tag": "v0.48.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3285,
+      "downloads": 3290,
       "versions": [
         {
           "tag": "v0.48.0-beta",
           "date": "2026-12-17T01:04:10Z",
-          "downloads": 0
+          "downloads": 5
         },
         {
           "tag": "v0.47.1-beta",
@@ -857,12 +857,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 332,
+      "downloads": 334,
       "versions": [
         {
           "tag": "v1.9.0",
           "date": "2026-12-17T00:57:58Z",
-          "downloads": 0
+          "downloads": 2
         },
         {
           "tag": "v1.8.1",

@@ -156,8 +156,11 @@ function news(){
  };
  displayNews(false);
  const plans=MODS.flatMap(m=>(data(m.id).roadmap||[]).map(item=>({m,item})));
- el("roadmap").innerHTML="<h3>"+tr("개발 계획","Roadmap")+"</h3>"+(MODS.every(m=>Array.isArray(data(m.id).roadmap))?
- !plans.length?tr("현재 공개된 계획이 없습니다.","No public plans yet."):
+ const commonPlans="<section><h4>"+tr("모든 모드","All mods")+"</h4><ul>"+
+  "<li>"+tr("업데이트 안내 카드 켜기·끄기 기능 추가","Add an option to show or hide update cards")+"</li>"+
+  "<li>"+tr("각종 오류 수정","Fix various bugs")+"</li></ul></section>";
+ el("roadmap").innerHTML="<h3>"+tr("개발 계획","Roadmap")+"</h3>"+commonPlans+(MODS.every(m=>Array.isArray(data(m.id).roadmap))?
+ !plans.length?"":
  ["active","review"].filter(stage=>plans.some(x=>x.item.stage===stage)).map(stage=>{
   const rows=plans.filter(x=>x.item.stage===stage).map(({m,item})=>
    `<li><a href="${esc(item.url)}">${esc(m.name)} · ${esc(EN?item.titleEn||item.title:item.title)}</a></li>`);

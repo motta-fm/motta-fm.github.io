@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-16T21:52:55.720Z",
-  "total": 20930,
+  "updated": "2026-12-17T00:58:31.022Z",
+  "total": 21019,
   "mods": {
     "playtime": {
       "tag": "v0.47.1-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3268,
+      "downloads": 3281,
       "versions": [
         {
           "tag": "v0.47.1-beta",
           "date": "2026-12-16T07:12:47Z",
-          "downloads": 209
+          "downloads": 222
         },
         {
           "tag": "v0.47.0-beta",
@@ -240,12 +240,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 9027,
+      "downloads": 9052,
       "versions": [
         {
           "tag": "v0.6.19-beta",
           "date": "2026-12-16T07:34:13Z",
-          "downloads": 481
+          "downloads": 506
         },
         {
           "tag": "v0.6.18-beta",
@@ -375,7 +375,7 @@ window.MOD_DATA = {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
           "downloads": 12,
-          "updates": 179
+          "updates": 183
         },
         {
           "tag": "v1.1.0",
@@ -480,12 +480,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 687,
+      "downloads": 688,
       "versions": [
         {
           "tag": "v0.5.1-beta",
           "date": "2026-12-16T08:44:14Z",
-          "downloads": 70
+          "downloads": 71
         },
         {
           "tag": "v0.5.0-beta",
@@ -552,12 +552,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2054,
+      "downloads": 2061,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 182
+          "downloads": 189
         },
         {
           "tag": "v1.1.1",
@@ -647,12 +647,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 440,
+      "downloads": 441,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 96
+          "downloads": 97
         },
         {
           "tag": "v0.1.3-beta",
@@ -684,12 +684,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1859,
+      "downloads": 1873,
       "versions": [
         {
           "tag": "v0.6.0-beta",
           "date": "2026-12-16T12:01:26Z",
-          "downloads": 116
+          "downloads": 130
         },
         {
           "tag": "v0.5.0-beta",
@@ -770,12 +770,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2886,
+      "downloads": 2914,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-16T07:42:03Z",
-          "downloads": 377
+          "downloads": 405
         },
         {
           "tag": "v0.3.0-beta",
@@ -840,20 +840,25 @@ window.MOD_DATA = {
       }
     },
     "dof": {
-      "tag": "v1.8.1",
-      "date": "2026-12-14T23:00:00Z",
-      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.8.1/MOTTA-FM27-DirectorOfFootball-v1.8.1.zip",
-      "size": 3194723,
-      "file": "MOTTA-FM27-DirectorOfFootball-v1.8.1.zip",
+      "tag": "v1.9.0",
+      "date": "2026-12-17T00:57:58Z",
+      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.9.0/MOTTA-FM27-DirectorOfFootball-v1.9.0.zip",
+      "size": 3200008,
+      "file": "MOTTA-FM27-DirectorOfFootball-v1.9.0.zip",
       "notes": [
-        "감독 후보 명단에서 다른 나라 감독(예: K리그 감독)을 이름으로 찾을 때 안 나오던 경우를 고쳤습니다",
-        "검색 칸에 '명단에 없는 다른 나라·무직 감독도 이름을 치면 찾습니다' 안내를 넣었습니다",
-        "이름이 같은 선수가 많아도 감독과 코치를 먼저 찾고, 이름이 꼭 같은 사람을 맨 위에 보여 줍니다"
+        "메시지 목록에 단장이 볼 것과 감독이 볼 것을 나누는 꼬리표가 붙습니다",
+        "업데이트 알림을 끄고 켤 수 있습니다(설정 첫 쪽, 업데이트 카드의 [알림 끄기])",
+        "내 프로필에 '감독'으로 나오던 것을 '단장'으로 고쳤습니다"
       ],
       "notesEn": [],
       "roadmap": [],
       "downloads": 332,
       "versions": [
+        {
+          "tag": "v1.9.0",
+          "date": "2026-12-17T00:57:58Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.8.1",
           "date": "2026-12-14T23:00:00Z",

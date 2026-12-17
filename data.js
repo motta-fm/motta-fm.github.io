@@ -1,26 +1,31 @@
 window.MOD_DATA = {
-  "updated": "2026-12-17T00:58:31.022Z",
-  "total": 21019,
+  "updated": "2026-12-17T01:04:31.174Z",
+  "total": 21030,
   "mods": {
     "playtime": {
-      "tag": "v0.47.1-beta",
-      "date": "2026-12-16T07:12:47Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.47.1-beta/MOTTA-FM27-PlaytimeChat-v0.47.1-beta.zip",
-      "size": 2342255,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.47.1-beta.zip",
+      "tag": "v0.48.0-beta",
+      "date": "2026-12-17T01:04:10Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.48.0-beta/MOTTA-FM27-PlaytimeChat-v0.48.0-beta.zip",
+      "size": 2348035,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.48.0-beta.zip",
       "notes": [
-        "생성 선수(게임이 새로 만든 선수) 페이스팩을 쓰면 그 사진이 단톡방에도 나와요",
-        "메시지함의 출전시간 점검에도 생성 선수 사진이 나와요",
-        "페이스팩 설정 파일에서 주석으로 빼 둔 사진은 이제 나오지 않아요"
+        "국내 컵에서 빠진 선수가 단톡방에서 바로 불평하지 않아요. 컵이 아닌 다음 경기에서도 빠지면 그때 말해요",
+        "국내 컵에 못 뛴 것은 출전시간 비율과 선발 약속에서도 빼요(컵 골키퍼는 전처럼 계산해요)",
+        "국내 컵 경기 전에는 '빼면 주의'와 '빼면 약속을 어겨요' 알림이 나오지 않아요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3281,
+      "downloads": 3285,
       "versions": [
+        {
+          "tag": "v0.48.0-beta",
+          "date": "2026-12-17T01:04:10Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.47.1-beta",
           "date": "2026-12-16T07:12:47Z",
-          "downloads": 222
+          "downloads": 226
         },
         {
           "tag": "v0.47.0-beta",
@@ -240,12 +245,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 9052,
+      "downloads": 9054,
       "versions": [
         {
           "tag": "v0.6.19-beta",
           "date": "2026-12-16T07:34:13Z",
-          "downloads": 506
+          "downloads": 508
         },
         {
           "tag": "v0.6.18-beta",
@@ -375,7 +380,7 @@ window.MOD_DATA = {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
           "downloads": 12,
-          "updates": 183
+          "updates": 184
         },
         {
           "tag": "v1.1.0",
@@ -552,12 +557,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2061,
+      "downloads": 2062,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 189
+          "downloads": 190
         },
         {
           "tag": "v1.1.1",
@@ -647,12 +652,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 441,
+      "downloads": 442,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 97
+          "downloads": 98
         },
         {
           "tag": "v0.1.3-beta",
@@ -770,12 +775,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2914,
+      "downloads": 2917,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-16T07:42:03Z",
-          "downloads": 405
+          "downloads": 408
         },
         {
           "tag": "v0.3.0-beta",

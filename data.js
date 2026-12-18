@@ -1,26 +1,31 @@
 window.MOD_DATA = {
-  "updated": "2026-12-18T09:58:41.411Z",
-  "total": 21994,
+  "updated": "2026-12-18T10:03:38.345Z",
+  "total": 21998,
   "mods": {
     "playtime": {
-      "tag": "v0.50.0-beta",
-      "date": "2026-12-18T01:04:07Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.50.0-beta/MOTTA-FM27-PlaytimeChat-v0.50.0-beta.zip",
-      "size": 2351436,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.50.0-beta.zip",
+      "tag": "v0.51.0-beta",
+      "date": "2026-12-18T10:02:58Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.51.0-beta/MOTTA-FM27-PlaytimeChat-v0.51.0-beta.zip",
+      "size": 2361796,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.51.0-beta.zip",
       "notes": [
-        "이적료를 주고 데려온 선수가 유스 콜업 환영을 받던 것을 고쳤어요. 어릴 때 이적료 없이 온 선수만 받아요",
-        "같은 선수가 유스 콜업 환영을 두 번 받지 않아요",
-        "막내가 아닌 선수를 '막내'라고 부르지 않고, 새 선수보다 어린 동료가 형처럼 말하지 않아요"
+        "교체로 뛴 날은 출전시간 불평을 하지 않아요. 선발이 아니어도 뛰게 해 준 것으로 봐요",
+        "한동안 못 뛰다 교체로 들어간 선수가 고맙다는 DM을 보내기도 해요",
+        "먼저 안부를 물을 때 직접 써서 AI와 대화할 수 있어요(AI 대화를 켰을 때)"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3597,
+      "downloads": 3601,
       "versions": [
+        {
+          "tag": "v0.51.0-beta",
+          "date": "2026-12-18T10:02:58Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.50.0-beta",
           "date": "2026-12-18T01:04:07Z",
-          "downloads": 99
+          "downloads": 103
         },
         {
           "tag": "v0.48.0-beta",

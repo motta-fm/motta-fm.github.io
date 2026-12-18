@@ -1,26 +1,31 @@
 window.MOD_DATA = {
-  "updated": "2026-12-17T21:51:07.673Z",
-  "total": 21715,
+  "updated": "2026-12-18T01:04:55.979Z",
+  "total": 21774,
   "mods": {
     "playtime": {
-      "tag": "v0.48.0-beta",
-      "date": "2026-12-17T01:04:10Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.48.0-beta/MOTTA-FM27-PlaytimeChat-v0.48.0-beta.zip",
-      "size": 2348035,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.48.0-beta.zip",
+      "tag": "v0.50.0-beta",
+      "date": "2026-12-18T01:04:07Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.50.0-beta/MOTTA-FM27-PlaytimeChat-v0.50.0-beta.zip",
+      "size": 2351436,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.50.0-beta.zip",
       "notes": [
-        "국내 컵에서 빠진 선수가 단톡방에서 바로 불평하지 않아요. 컵이 아닌 다음 경기에서도 빠지면 그때 말해요",
-        "국내 컵에 못 뛴 것은 출전시간 비율과 선발 약속에서도 빼요(컵 골키퍼는 전처럼 계산해요)",
-        "국내 컵 경기 전에는 '빼면 주의'와 '빼면 약속을 어겨요' 알림이 나오지 않아요"
+        "이적료를 주고 데려온 선수가 유스 콜업 환영을 받던 것을 고쳤어요. 어릴 때 이적료 없이 온 선수만 받아요",
+        "같은 선수가 유스 콜업 환영을 두 번 받지 않아요",
+        "막내가 아닌 선수를 '막내'라고 부르지 않고, 새 선수보다 어린 동료가 형처럼 말하지 않아요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3485,
+      "downloads": 3498,
       "versions": [
+        {
+          "tag": "v0.50.0-beta",
+          "date": "2026-12-18T01:04:07Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.48.0-beta",
           "date": "2026-12-17T01:04:10Z",
-          "downloads": 199
+          "downloads": 212
         },
         {
           "tag": "v0.47.1-beta",
@@ -245,12 +250,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 9245,
+      "downloads": 9264,
       "versions": [
         {
           "tag": "v0.6.19-beta",
           "date": "2026-12-16T07:34:13Z",
-          "downloads": 698
+          "downloads": 717
         },
         {
           "tag": "v0.6.18-beta",
@@ -374,13 +379,13 @@ window.MOD_DATA = {
         "Clicks on the update card no longer go to the small 'TR' button or alert card underneath it"
       ],
       "roadmap": [],
-      "downloads": 382,
+      "downloads": 383,
       "versions": [
         {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
-          "downloads": 17,
-          "updates": 219
+          "downloads": 18,
+          "updates": 223
         },
         {
           "tag": "v1.1.0",
@@ -485,12 +490,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 703,
+      "downloads": 704,
       "versions": [
         {
           "tag": "v0.5.1-beta",
           "date": "2026-12-16T08:44:14Z",
-          "downloads": 86
+          "downloads": 87
         },
         {
           "tag": "v0.5.0-beta",
@@ -557,12 +562,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2104,
+      "downloads": 2107,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 232
+          "downloads": 235
         },
         {
           "tag": "v1.1.1",
@@ -652,12 +657,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 452,
+      "downloads": 455,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 108
+          "downloads": 111
         },
         {
           "tag": "v0.1.3-beta",
@@ -689,12 +694,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1943,
+      "downloads": 1950,
       "versions": [
         {
           "tag": "v0.6.0-beta",
           "date": "2026-12-16T12:01:26Z",
-          "downloads": 200
+          "downloads": 207
         },
         {
           "tag": "v0.5.0-beta",
@@ -775,12 +780,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3044,
+      "downloads": 3054,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-16T07:42:03Z",
-          "downloads": 535
+          "downloads": 545
         },
         {
           "tag": "v0.3.0-beta",
@@ -857,12 +862,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 357,
+      "downloads": 359,
       "versions": [
         {
           "tag": "v1.9.0",
           "date": "2026-12-17T00:57:58Z",
-          "downloads": 25
+          "downloads": 27
         },
         {
           "tag": "v1.8.1",

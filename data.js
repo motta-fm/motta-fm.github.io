@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-19T01:46:54.594Z",
-  "total": 22597,
+  "updated": "2026-12-19T02:20:19.336Z",
+  "total": 22641,
   "mods": {
     "playtime": {
       "tag": "v0.51.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3774,
+      "downloads": 3775,
       "versions": [
         {
           "tag": "v0.51.0-beta",
           "date": "2026-12-18T10:02:58Z",
-          "downloads": 172
+          "downloads": 173
         },
         {
           "tag": "v0.50.0-beta",
@@ -255,12 +255,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 9483,
+      "downloads": 9488,
       "versions": [
         {
           "tag": "v0.6.19-beta",
           "date": "2026-12-16T07:34:13Z",
-          "downloads": 930
+          "downloads": 935
         },
         {
           "tag": "v0.6.18-beta",
@@ -384,12 +384,12 @@ window.MOD_DATA = {
         "Clicks on the update card no longer go to the small 'TR' button or alert card underneath it"
       ],
       "roadmap": [],
-      "downloads": 392,
+      "downloads": 394,
       "versions": [
         {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
-          "downloads": 27,
+          "downloads": 29,
           "updates": 252
         },
         {
@@ -567,12 +567,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2161,
+      "downloads": 2165,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 289
+          "downloads": 293
         },
         {
           "tag": "v1.1.1",
@@ -662,12 +662,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 474,
+      "downloads": 475,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 130
+          "downloads": 131
         },
         {
           "tag": "v0.1.3-beta",
@@ -687,24 +687,29 @@ window.MOD_DATA = {
       }
     },
     "loan": {
-      "tag": "v0.6.0-beta",
-      "date": "2026-12-16T12:01:26Z",
-      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.6.0-beta/MOTTA-FM27-LoanFit-v0.6.0-beta.zip",
-      "size": 1402665,
-      "file": "MOTTA-FM27-LoanFit-v0.6.0-beta.zip",
+      "tag": "v0.7.0-beta",
+      "date": "2026-12-19T02:19:41Z",
+      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.7.0-beta/MOTTA-FM27-LoanFit-v0.7.0-beta.zip",
+      "size": 1408549,
+      "file": "MOTTA-FM27-LoanFit-v0.7.0-beta.zip",
       "notes": [
-        "같은 선수에게 제의한 구단이 둘 이상이면 '조건 비교'로 주전 판정과 기간·주급 분담·이용료·출전 약속을 한 표에서 견줘 볼 수 있어요",
-        "주급 분담을 게임처럼 뛸 때와 안 뛸 때 둘 다 보여 줘요: 80% (90%)",
-        "'주전 판정'과 '구단 비교', '임대 간 선수' 탭을 오가도 보던 선수가 그대로 남아요"
+        "'보낼 선수' 목록과 구단 비교에 이름 검색 칸이 생겼어요. 글자를 치는 동안에는 게임 단축키가 눌리지 않아요",
+        "임대 간 선수 탭에서 '약속보다 적음'을 누르면 약속보다 적게 뛰는 선수만 볼 수 있어요",
+        "조건 비교에서 '남은 구단 모두 읽기'를 누르면 아직 안 읽은 제의를 차례로 읽어요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2019,
+      "downloads": 2021,
       "versions": [
+        {
+          "tag": "v0.7.0-beta",
+          "date": "2026-12-19T02:19:41Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.6.0-beta",
           "date": "2026-12-16T12:01:26Z",
-          "downloads": 276
+          "downloads": 278
         },
         {
           "tag": "v0.5.0-beta",
@@ -785,17 +790,17 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3209,
+      "downloads": 3237,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-19T01:46:12Z",
-          "downloads": 0
+          "downloads": 27
         },
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-16T07:42:03Z",
-          "downloads": 700
+          "downloads": 701
         },
         {
           "tag": "v0.3.0-beta",
@@ -872,12 +877,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 368,
+      "downloads": 369,
       "versions": [
         {
           "tag": "v1.9.0",
           "date": "2026-12-17T00:57:58Z",
-          "downloads": 36
+          "downloads": 37
         },
         {
           "tag": "v1.8.1",

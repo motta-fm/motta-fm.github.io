@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-19T12:59:16.758Z",
-  "total": 23491,
+  "updated": "2026-12-19T15:16:17.291Z",
+  "total": 23654,
   "mods": {
     "playtime": {
       "tag": "v0.51.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3850,
+      "downloads": 3867,
       "versions": [
         {
           "tag": "v0.51.0-beta",
           "date": "2026-12-18T10:02:58Z",
-          "downloads": 248
+          "downloads": 265
         },
         {
           "tag": "v0.50.0-beta",
@@ -255,12 +255,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 9645,
+      "downloads": 9678,
       "versions": [
         {
           "tag": "v0.6.19-beta",
           "date": "2026-12-16T07:34:13Z",
-          "downloads": 1086
+          "downloads": 1117
         },
         {
           "tag": "v0.6.18-beta",
@@ -360,7 +360,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 230
+          "downloads": 232
         }
       ],
       "issues": {
@@ -384,13 +384,13 @@ window.MOD_DATA = {
         "Clicks on the update card no longer go to the small 'TR' button or alert card underneath it"
       ],
       "roadmap": [],
-      "downloads": 403,
+      "downloads": 405,
       "versions": [
         {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
-          "downloads": 38,
-          "updates": 271
+          "downloads": 40,
+          "updates": 281
         },
         {
           "tag": "v1.1.0",
@@ -495,12 +495,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 729,
+      "downloads": 734,
       "versions": [
         {
           "tag": "v0.5.1-beta",
           "date": "2026-12-16T08:44:14Z",
-          "downloads": 112
+          "downloads": 117
         },
         {
           "tag": "v0.5.0-beta",
@@ -567,12 +567,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2187,
+      "downloads": 2194,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 315
+          "downloads": 322
         },
         {
           "tag": "v1.1.1",
@@ -662,12 +662,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 489,
+      "downloads": 494,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 145
+          "downloads": 150
         },
         {
           "tag": "v0.1.3-beta",
@@ -699,12 +699,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2186,
+      "downloads": 2212,
       "versions": [
         {
           "tag": "v0.7.0-beta",
           "date": "2026-12-19T02:19:41Z",
-          "downloads": 165
+          "downloads": 191
         },
         {
           "tag": "v0.6.0-beta",
@@ -779,23 +779,27 @@ window.MOD_DATA = {
       }
     },
     "complaint": {
-      "tag": "v0.3.2-beta",
-      "date": "2026-12-19T01:46:12Z",
-      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.3.2-beta/MOTTA-FM27-ComplaintTuner-v0.3.2-beta.zip",
-      "size": 1373079,
-      "file": "MOTTA-FM27-ComplaintTuner-v0.3.2-beta.zip",
+      "tag": "v0.3.3-beta",
+      "date": "2026-12-19T15:15:46Z",
+      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.3.3-beta/MOTTA-FM27-ComplaintTuner-v0.3.3-beta.zip",
+      "size": 1373280,
+      "file": "MOTTA-FM27-ComplaintTuner-v0.3.3-beta.zip",
       "notes": [
-        "PC 게임패스에서 게임을 켠 뒤 기능 표시가 5분 동안 '확인 중'에 머물던 문제를 고쳤어요(고친 판을 실제 게임패스에서 켜 보지는 못했어요)",
-        "업데이트 알림을 끌 수 있어요: 업데이트 카드의 [알림 끄기]나 설정 창 위쪽의 '업데이트 알림' 스위치를 누르세요"
+        "설정 창의 숫자 8개마다 가장 큰 값과 가장 작은 값이 무슨 뜻인지 한 줄로 적었어요(예: 100% = 컵 불만 완전 면제, 0% = 끔)"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3624,
+      "downloads": 3692,
       "versions": [
+        {
+          "tag": "v0.3.3-beta",
+          "date": "2026-12-19T15:15:46Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-19T01:46:12Z",
-          "downloads": 414
+          "downloads": 482
         },
         {
           "tag": "v0.3.1-beta",

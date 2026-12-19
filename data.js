@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-19T01:15:29.592Z",
-  "total": 22573,
+  "updated": "2026-12-19T01:46:54.594Z",
+  "total": 22597,
   "mods": {
     "playtime": {
       "tag": "v0.51.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3771,
+      "downloads": 3774,
       "versions": [
         {
           "tag": "v0.51.0-beta",
           "date": "2026-12-18T10:02:58Z",
-          "downloads": 169
+          "downloads": 172
         },
         {
           "tag": "v0.50.0-beta",
@@ -255,12 +255,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 9476,
+      "downloads": 9483,
       "versions": [
         {
           "tag": "v0.6.19-beta",
           "date": "2026-12-16T07:34:13Z",
-          "downloads": 923
+          "downloads": 930
         },
         {
           "tag": "v0.6.18-beta",
@@ -495,12 +495,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 716,
+      "downloads": 717,
       "versions": [
         {
           "tag": "v0.5.1-beta",
           "date": "2026-12-16T08:44:14Z",
-          "downloads": 99
+          "downloads": 100
         },
         {
           "tag": "v0.5.0-beta",
@@ -567,12 +567,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2160,
+      "downloads": 2161,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 288
+          "downloads": 289
         },
         {
           "tag": "v1.1.1",
@@ -662,12 +662,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 473,
+      "downloads": 474,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 129
+          "downloads": 130
         },
         {
           "tag": "v0.1.3-beta",
@@ -699,12 +699,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2017,
+      "downloads": 2019,
       "versions": [
         {
           "tag": "v0.6.0-beta",
           "date": "2026-12-16T12:01:26Z",
-          "downloads": 274
+          "downloads": 276
         },
         {
           "tag": "v0.5.0-beta",
@@ -774,23 +774,28 @@ window.MOD_DATA = {
       }
     },
     "complaint": {
-      "tag": "v0.3.1-beta",
-      "date": "2026-12-16T07:42:03Z",
-      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.3.1-beta/MOTTA-FM27-ComplaintTuner-v0.3.1-beta.zip",
-      "size": 1371393,
-      "file": "MOTTA-FM27-ComplaintTuner-v0.3.1-beta.zip",
+      "tag": "v0.3.2-beta",
+      "date": "2026-12-19T01:46:12Z",
+      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.3.2-beta/MOTTA-FM27-ComplaintTuner-v0.3.2-beta.zip",
+      "size": 1373079,
+      "file": "MOTTA-FM27-ComplaintTuner-v0.3.2-beta.zip",
       "notes": [
-        "아쉬운 점을 바로 남길 수 있어요: 업데이트 카드와 설정 창의 버튼을 누르면 홈페이지 창이 열려요",
-        "업데이트 카드가 설정 창을 덮고 있을 때 카드를 누르면 밑의 설정이 눌릴 수 있던 문제를 고쳤어요"
+        "PC 게임패스에서 게임을 켠 뒤 기능 표시가 5분 동안 '확인 중'에 머물던 문제를 고쳤어요(고친 판을 실제 게임패스에서 켜 보지는 못했어요)",
+        "업데이트 알림을 끌 수 있어요: 업데이트 카드의 [알림 끄기]나 설정 창 위쪽의 '업데이트 알림' 스위치를 누르세요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3200,
+      "downloads": 3209,
       "versions": [
+        {
+          "tag": "v0.3.2-beta",
+          "date": "2026-12-19T01:46:12Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-16T07:42:03Z",
-          "downloads": 691
+          "downloads": 700
         },
         {
           "tag": "v0.3.0-beta",

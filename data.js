@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-19T15:45:25.667Z",
-  "total": 23712,
+  "updated": "2026-12-19T18:53:57.894Z",
+  "total": 23927,
   "mods": {
     "playtime": {
       "tag": "v0.51.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3872,
+      "downloads": 3885,
       "versions": [
         {
           "tag": "v0.51.0-beta",
           "date": "2026-12-18T10:02:58Z",
-          "downloads": 270
+          "downloads": 283
         },
         {
           "tag": "v0.50.0-beta",
@@ -255,12 +255,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 9683,
+      "downloads": 9716,
       "versions": [
         {
           "tag": "v0.6.19-beta",
           "date": "2026-12-16T07:34:13Z",
-          "downloads": 1122
+          "downloads": 1153
         },
         {
           "tag": "v0.6.18-beta",
@@ -360,7 +360,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 232
+          "downloads": 234
         }
       ],
       "issues": {
@@ -384,13 +384,13 @@ window.MOD_DATA = {
         "Clicks on the update card no longer go to the small 'TR' button or alert card underneath it"
       ],
       "roadmap": [],
-      "downloads": 405,
+      "downloads": 409,
       "versions": [
         {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
-          "downloads": 40,
-          "updates": 284
+          "downloads": 44,
+          "updates": 288
         },
         {
           "tag": "v1.1.0",
@@ -495,12 +495,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 735,
+      "downloads": 742,
       "versions": [
         {
           "tag": "v0.5.1-beta",
           "date": "2026-12-16T08:44:14Z",
-          "downloads": 118
+          "downloads": 125
         },
         {
           "tag": "v0.5.0-beta",
@@ -567,12 +567,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2194,
+      "downloads": 2206,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 322
+          "downloads": 334
         },
         {
           "tag": "v1.1.1",
@@ -662,12 +662,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 495,
+      "downloads": 503,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 151
+          "downloads": 159
         },
         {
           "tag": "v0.1.3-beta",
@@ -699,12 +699,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2220,
+      "downloads": 2240,
       "versions": [
         {
           "tag": "v0.7.0-beta",
           "date": "2026-12-19T02:19:41Z",
-          "downloads": 199
+          "downloads": 219
         },
         {
           "tag": "v0.6.0-beta",
@@ -789,12 +789,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3728,
+      "downloads": 3840,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-19T15:15:46Z",
-          "downloads": 33
+          "downloads": 145
         },
         {
           "tag": "v0.3.2-beta",
@@ -881,12 +881,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 380,
+      "downloads": 386,
       "versions": [
         {
           "tag": "v1.9.0",
           "date": "2026-12-17T00:57:58Z",
-          "downloads": 48
+          "downloads": 54
         },
         {
           "tag": "v1.8.1",

@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-20T13:03:05.529Z",
-  "total": 24828,
+  "updated": "2026-12-20T13:22:50.716Z",
+  "total": 24853,
   "mods": {
     "playtime": {
       "tag": "v0.51.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3959,
+      "downloads": 3960,
       "versions": [
         {
           "tag": "v0.51.0-beta",
           "date": "2026-12-18T10:02:58Z",
-          "downloads": 357
+          "downloads": 358
         },
         {
           "tag": "v0.50.0-beta",
@@ -245,22 +245,29 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.6.19-beta",
-      "date": "2026-12-16T07:34:13Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.6.19-beta/MOTTA-FM27-ChoreButler-v0.6.19-beta.zip",
-      "size": 1525480,
-      "file": "MOTTA-FM27-ChoreButler-v0.6.19-beta.zip",
+      "tag": "v0.7.0-beta",
+      "date": "2026-12-20T13:21:56Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.7.0-beta/MOTTA-FM27-ChoreButler-v0.7.0-beta.zip",
+      "size": 1545747,
+      "file": "MOTTA-FM27-ChoreButler-v0.7.0-beta.zip",
       "notes": [
-        "아쉬운 점을 바로 남길 수 있어요: 업데이트 카드와 모드 창의 버튼을 누르면 홈페이지 창이 열려요"
+        "멘토링: 버튼 하나로 효과가 날 짝을 먼저 골라 묶어요(윈도우에서는 게임이 쓰는 점수를 그대로 읽어 두 선수의 궁합까지 봐요). 이미 있는 그룹은 안 바꿔요",
+        "멘토링: 멘토 나이 기본이 24세 이상이 됐어요(게임은 멘토 나이를 24세까지만 쳐 줘요). 다친 선수는 멘토로 안 골라요",
+        "멘토링: 이미 있는 그룹에서 이번 달 효과가 없다고 나오는 어린 선수와 다친 선수를 창에서 알려 줘요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 9875,
+      "downloads": 9881,
       "versions": [
+        {
+          "tag": "v0.7.0-beta",
+          "date": "2026-12-20T13:21:56Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.6.19-beta",
           "date": "2026-12-16T07:34:13Z",
-          "downloads": 1308
+          "downloads": 1314
         },
         {
           "tag": "v0.6.18-beta",
@@ -390,7 +397,7 @@ window.MOD_DATA = {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
           "downloads": 62,
-          "updates": 306
+          "updates": 307
         },
         {
           "tag": "v1.1.0",
@@ -495,12 +502,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 758,
+      "downloads": 759,
       "versions": [
         {
           "tag": "v0.5.1-beta",
           "date": "2026-12-16T08:44:14Z",
-          "downloads": 141
+          "downloads": 142
         },
         {
           "tag": "v0.5.0-beta",
@@ -567,12 +574,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2240,
+      "downloads": 2241,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 368
+          "downloads": 369
         },
         {
           "tag": "v1.1.1",
@@ -662,12 +669,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 530,
+      "downloads": 531,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 186
+          "downloads": 187
         },
         {
           "tag": "v0.1.3-beta",
@@ -699,12 +706,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2321,
+      "downloads": 2325,
       "versions": [
         {
           "tag": "v0.7.0-beta",
           "date": "2026-12-19T02:19:41Z",
-          "downloads": 300
+          "downloads": 304
         },
         {
           "tag": "v0.6.0-beta",
@@ -789,12 +796,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4329,
+      "downloads": 4340,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-19T15:15:46Z",
-          "downloads": 634
+          "downloads": 645
         },
         {
           "tag": "v0.3.2-beta",

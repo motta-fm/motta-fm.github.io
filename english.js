@@ -30,9 +30,9 @@
    ["Review appointments, contracts and club policy.","Approve recruitment requests, scouting reports and commercial deals.","Negotiate budgets with the board and appoint a caretaker if needed."],
    ["Overview","Match report","Transfer recommendation","Dismissal notice"],
    "Requires the paid In-Game Editor. Its use is recorded in your save. Optional AI news may incur extra charges if additional usage is enabled on your Claude account."],
-  pk:["PK Tuner","Fewer Panenkas, or none at all.","Ctrl + P","Windows · BepInEx be.788+",
-   ["Set how often each of five penalty styles is taken, including the chip.","Set how many out of 100 are scored, for every club, your team, your opponents or both teams in your matches.","Leave everything on Game default and nothing changes. Saves and game files are untouched."],
-   ["Settings window"]]
+  pk:["PK Tuner","Adjust how often each penalty type is taken and scored.","Ctrl + P","Windows · BepInEx be.788+",
+   ["Set power shots, corners, low corners, regular shots and chips separately for penalties and shootouts. Set chip frequency to zero to disable Panenkas.","Apply your settings to all clubs, your team, your opponents or both teams in your matches.","Changes apply from the next penalty. You can restore the game defaults at any time."],
+   ["Penalty frequency and conversion settings"],"While Ctrl + P is assigned to PK Tuner, open FM Preferences from the game menu. You can change the shortcut in PK Tuner."]
  };
  // Never attach an old translation to a newer release.
  const releases={

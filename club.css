@@ -102,6 +102,7 @@ body{--blue:#73b3ff;--blue-chip:#192434;--blue-chip-on:#203249;--page:#101113;--
 .view-options label:hover{color:var(--text)}
 .card .artwork{padding:0;background:#141517;border-color:#303133}
 .artwork>span{width:84%;aspect-ratio:1672/941;background-image:url(img/matchday.webp);background-size:300% 300%;background-repeat:no-repeat}
+.pk-art>span{background-image:url(img/card-pk-800.webp);background-image:image-set(url(img/card-pk-400.webp) 1x,url(img/card-pk-800.webp) 2x);background-size:cover;background-position:center}
 @media(max-width:600px){.artwork>span{width:90%}.view-options label{font-size:13px}}
 
 #guide[hidden],#modPanel[hidden]{display:none}

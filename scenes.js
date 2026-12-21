@@ -10,7 +10,8 @@ const scenes = {
   loan:      ["loan-cover", 143, 127, 223, 95],
   complaint: ["complaint-cover", 24, 129, 99, 54],
   dof:       ["card-dof", 34, 180, 171, 69],
-  pk:        ["pk-1", 68, 50, 81, 67]
+  pk:        ["pk-1", 68, 50, 81, 67],
+  truth:     ["truth-1", 78, 20, 190, 95]
 };
 // 삽화는 한 파일로 받고 모드 ID로 좌표를 고정한다.
 const art = {

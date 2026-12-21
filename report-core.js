@@ -15,7 +15,8 @@
     loan: [/임대 주전 경쟁/, /Loan Fit/i],
     complaint: [/Complaint Tuner/i, /출전 불만 다듬기/],
     dof: [/Director of Football/i, /디렉터 오브 풋볼/],
-    pk: [/PK Tuner/i, /PK 조절/]
+    pk: [/PK Tuner/i, /PK 조절/],
+    truth: [/진실의 방/, /Truth Room/i]
   };
 
   // 사람 이름이 아닌 사용자 폴더

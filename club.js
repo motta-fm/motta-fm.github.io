@@ -1,6 +1,6 @@
 (()=>{
 const el=id=>document.getElementById(id);
-const group=EN?{playtime:"Players",chore:"Tools",transfer:"Transfers",hotline:"Immersion",recap:"Immersion",advice:"Tools",loan:"Transfers",complaint:"Players",dof:"Career",pk:"Matches"}:{playtime:"선수 관리",chore:"편의성",transfer:"이적시장",hotline:"몰입감",recap:"몰입감",advice:"편의성",loan:"이적시장",complaint:"선수 관리",dof:"새로운 플레이",pk:"경기"};
+const group=EN?{playtime:"Players",chore:"Tools",transfer:"Transfers",hotline:"Immersion",recap:"Immersion",advice:"Tools",loan:"Transfers",complaint:"Players",dof:"Career",pk:"Matches",truth:"Players"}:{playtime:"선수 관리",chore:"편의성",transfer:"이적시장",hotline:"몰입감",recap:"몰입감",advice:"편의성",loan:"이적시장",complaint:"선수 관리",dof:"새로운 플레이",pk:"경기",truth:"선수 관리"};
 for(const g of new Set(Object.values(group)))el("category").add(new Option(g,g));
 const cards=[...el("cards").children];
 const data=id=>window.MOD_DATA?.mods?.[id]||info[id]||{};

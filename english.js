@@ -32,7 +32,10 @@
    "Requires the paid In-Game Editor. Its use is recorded in your save. Optional AI news may incur extra charges if additional usage is enabled on your Claude account."],
   pk:["PK Tuner","Adjust how often each penalty type is taken and scored.","Ctrl + P","Windows · BepInEx be.788+",
    ["Set power shots, corners, low corners, regular shots and chips separately for penalties and shootouts. Set chip frequency to zero to disable Panenkas.","Apply your settings to all clubs, your team, your opponents or both teams in your matches.","Changes apply from the next penalty. You can restore the game defaults at any time."],
-   ["Penalty frequency and conversion settings"],"While Ctrl + P is assigned to PK Tuner, open FM Preferences from the game menu. You can change the shortcut in PK Tuner."]
+   ["Penalty frequency and conversion settings"],"While Ctrl + P is assigned to PK Tuner, open FM Preferences from the game menu. You can change the shortcut in PK Tuner."],
+  truth:["The Truth Room","Call one player in after a match and have a word.","Ctrl + B","Windows · BepInEx be.788+",
+   ["Pick one player from the match you just played. Speak quietly, confront him with the match record or pick up the bat, up to three times per talk.","Words read as encouragement, trust, criticism, disappointment or threat shift the odds of a lift, a slump or a backlash, depending on his personality and rating.","Connect a ChatGPT, Claude or Gemini account to have AI write the player's replies. Prepared lines are used without it."],
+   ["Settings"],"Talk outcomes change morale, motivation and unhappiness and stay in your save. The bat scene is dark comedy in which the manager threatens a player. AI replies use your own subscription's usage. The mod's interface is in Korean."]
  };
  // Never attach an old translation to a newer release.
  const releases={

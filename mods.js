@@ -215,6 +215,25 @@ window.MODS = [
     caution: "기본 단축키(Ctrl + P)를 쓰면 FM 환경 설정은 게임 메뉴에서 열어야 합니다. PK Tuner 설정 창에서 단축키를 바꿀 수 있습니다.",
     opens: "Ctrl + P", needs: "BepInEx be.788 이상, 윈도우판",
     compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "상관없음" }
+  },
+  {
+    id: "truth", repo: "fm27-truth-room-kr", asset: /TruthRoom.*\.zip$/i,
+    img: "truth-1", imgAlt: "진실의 방 설정 화면",
+    shots: [
+      { f: "truth-1", alt: "설정 화면: 모드 켜기·끄기, 단축키, 반발 세기, 업데이트 알림" }
+    ],
+    name: "진실의 방",
+    tag: "경기 뒤 선수를 불러 한마디, 각성일까 반발일까", searchAlias: "면담 선수 면담 빠따 사기 동기 AI 대화",
+    also: [{ id: "playtime", why: "선수단 분위기를 단톡방으로 봅니다" }, { id: "complaint", why: "선수의 출전 불만도 직접 조절합니다" }],
+    line: "경기 뒤 선수 한 명을 방으로 불러 직접 한마디 합니다. 결과는 각성, 그대로, 위축, 반발 가운데 하나입니다.",
+    points: [
+      "방금 치른 경기에 나온 선수 가운데 한 명을 부릅니다. 조용히 말하거나, 경기 기록을 들이밀거나, 빠따를 들 수 있습니다. 한 면담에 최대 세 번입니다.",
+      "격려, 신뢰, 질책, 실망, 협박으로 읽힌 말이 선수 성격과 그날 평점에 맞으면 각성이, 안 맞으면 위축이나 반발이 조금 더 잘 나옵니다.",
+      "AI 계정(ChatGPT, Claude, Gemini)을 연결하면 선수의 답을 AI가 씁니다. 연결하지 않아도 준비된 대사로 면담할 수 있습니다."
+    ],
+    caution: "면담 결과(사기·동기·불만)는 게임을 저장하면 세이브에 남습니다. [빠따 들기]에는 감독이 선수를 위협하는 블랙코미디 장면이 나옵니다. AI 대화는 내 구독 계정의 사용량을 씁니다.",
+    opens: "Ctrl + B", needs: "BepInEx be.788 이상, 윈도우판",
+    compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "한국어에서 확인" }
   }
 ];
 
@@ -317,7 +336,7 @@ window.FAQ = [
     a: `<p><strong>구단주 핫라인</strong>은 먼저 금고를 확인하세요. 돈이 묶여 있다면 설정에서 <code>Vault = false</code>로 바꾸고 해당 세이브에서 돈이 돌아온 것을 확인한 뒤 저장하세요. <a href="https://github.com/wakoop/fm27-hotline-kr#readme">핫라인 삭제 안내</a></p>
         <p>FM27을 종료한 뒤 게임 폴더의 <code>BepInEx/plugins</code>에서 아래 해당 폴더만 게임 폴더 밖으로 옮기세요. 세이브와 설정, 다른 모드는 그대로 두세요.</p>
         <dl class="uninstall">${window.MODS.map(m=>{
-          const folder={playtime:"PromiseKeeper",chore:"FM27ChoreButler",transfer:"FM27TransferAlert",hotline:"Hotline",recap:"SeasonRecapKR",advice:"FM27StaffAdviceMute",loan:"FM27LoanFit",complaint:"FM27PlaytimeRules",dof:"FM27DirectorOfFootball",pk:"FM27LessPanenka"}[m.id];
+          const folder={playtime:"PromiseKeeper",chore:"FM27ChoreButler",transfer:"FM27TransferAlert",hotline:"Hotline",recap:"SeasonRecapKR",advice:"FM27StaffAdviceMute",loan:"FM27LoanFit",complaint:"FM27PlaytimeRules",dof:"FM27DirectorOfFootball",pk:"FM27LessPanenka",truth:"FM27TruthRoom"}[m.id];
           return '<dt>'+m.name+'</dt><dd><code>'+(folder||"모드별 설치 안내 확인")+'</code>'+(m.id==="recap"?'<br><strong>추가로</strong> <code>BepInEx/patchers/SeasonRecapKR</code>도 게임 폴더 밖으로 옮겨 업데이트를 중지하세요.':'')+'</dd>';
         }).join("")}</dl>
         <p>게임을 다시 켜서 해당 모드만 빠졌는지 확인하세요. 다시 사용하려면 게임을 끄고 옮긴 폴더를 원래 위치로 돌려놓으세요.</p>` }

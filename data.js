@@ -1,26 +1,30 @@
 window.MOD_DATA = {
-  "updated": "2026-12-21T07:39:59.823Z",
-  "total": 25804,
+  "updated": "2026-12-21T10:12:04.958Z",
+  "total": 26016,
   "mods": {
     "playtime": {
-      "tag": "v0.51.0-beta",
-      "date": "2026-12-18T10:02:58Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.51.0-beta/MOTTA-FM27-PlaytimeChat-v0.51.0-beta.zip",
-      "size": 2361796,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.51.0-beta.zip",
+      "tag": "v0.51.1-beta",
+      "date": "2026-12-21T10:11:05Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.51.1-beta/MOTTA-FM27-PlaytimeChat-v0.51.1-beta.zip",
+      "size": 2361942,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.51.1-beta.zip",
       "notes": [
-        "교체로 뛴 날은 출전시간 불평을 하지 않아요. 선발이 아니어도 뛰게 해 준 것으로 봐요",
-        "한동안 못 뛰다 교체로 들어간 선수가 고맙다는 DM을 보내기도 해요",
-        "먼저 안부를 물을 때 직접 써서 AI와 대화할 수 있어요(AI 대화를 켰을 때)"
+        "업데이트 알림 스위치가 이 모드의 카드만 끄고 켜요. 전에는 다른 MOTTA 모드의 알림도 함께 꺼졌어요",
+        "전에 알림을 꺼 두었다면 꺼진 그대로 이어져요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4003,
+      "downloads": 4011,
       "versions": [
+        {
+          "tag": "v0.51.1-beta",
+          "date": "2026-12-21T10:11:05Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.51.0-beta",
           "date": "2026-12-18T10:02:58Z",
-          "downloads": 401
+          "downloads": 409
         },
         {
           "tag": "v0.50.0-beta",
@@ -257,12 +261,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 10467,
+      "downloads": 10601,
       "versions": [
         {
           "tag": "v0.7.1-beta",
           "date": "2026-12-21T02:52:05Z",
-          "downloads": 199
+          "downloads": 333
         },
         {
           "tag": "v0.7.0-beta",
@@ -396,13 +400,13 @@ window.MOD_DATA = {
         "Clicks on the update card no longer go to the small 'TR' button or alert card underneath it"
       ],
       "roadmap": [],
-      "downloads": 437,
+      "downloads": 440,
       "versions": [
         {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
-          "downloads": 72,
-          "updates": 327
+          "downloads": 75,
+          "updates": 331
         },
         {
           "tag": "v1.1.0",
@@ -507,12 +511,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 773,
+      "downloads": 777,
       "versions": [
         {
           "tag": "v0.5.1-beta",
           "date": "2026-12-16T08:44:14Z",
-          "downloads": 156
+          "downloads": 160
         },
         {
           "tag": "v0.5.0-beta",
@@ -579,12 +583,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2272,
+      "downloads": 2277,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 400
+          "downloads": 405
         },
         {
           "tag": "v1.1.1",
@@ -674,12 +678,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 552,
+      "downloads": 557,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 208
+          "downloads": 213
         },
         {
           "tag": "v0.1.3-beta",
@@ -711,12 +715,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2366,
+      "downloads": 2372,
       "versions": [
         {
           "tag": "v0.7.0-beta",
           "date": "2026-12-19T02:19:41Z",
-          "downloads": 345
+          "downloads": 351
         },
         {
           "tag": "v0.6.0-beta",
@@ -791,22 +795,28 @@ window.MOD_DATA = {
       }
     },
     "complaint": {
-      "tag": "v0.3.3-beta",
-      "date": "2026-12-19T15:15:46Z",
-      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.3.3-beta/MOTTA-FM27-ComplaintTuner-v0.3.3-beta.zip",
-      "size": 1373280,
-      "file": "MOTTA-FM27-ComplaintTuner-v0.3.3-beta.zip",
+      "tag": "v0.3.4-beta",
+      "date": "2026-12-21T10:11:11Z",
+      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.3.4-beta/MOTTA-FM27-ComplaintTuner-v0.3.4-beta.zip",
+      "size": 1373394,
+      "file": "MOTTA-FM27-ComplaintTuner-v0.3.4-beta.zip",
       "notes": [
-        "설정 창의 숫자 8개마다 가장 큰 값과 가장 작은 값이 무슨 뜻인지 한 줄로 적었어요(예: 100% = 컵 불만 완전 면제, 0% = 끔)"
+        "업데이트 알림 스위치가 이 모드의 카드만 끄고 켜요. 전에는 다른 MOTTA 모드의 알림도 함께 꺼졌어요",
+        "전에 알림을 꺼 두었다면 꺼진 그대로 이어져요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4491,
+      "downloads": 4508,
       "versions": [
+        {
+          "tag": "v0.3.4-beta",
+          "date": "2026-12-21T10:11:11Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-19T15:15:46Z",
-          "downloads": 796
+          "downloads": 813
         },
         {
           "tag": "v0.3.2-beta",
@@ -881,24 +891,28 @@ window.MOD_DATA = {
       }
     },
     "dof": {
-      "tag": "v1.9.0",
-      "date": "2026-12-17T00:57:58Z",
-      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.9.0/MOTTA-FM27-DirectorOfFootball-v1.9.0.zip",
-      "size": 3200008,
-      "file": "MOTTA-FM27-DirectorOfFootball-v1.9.0.zip",
+      "tag": "v1.9.1",
+      "date": "2026-12-21T10:11:08Z",
+      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.9.1/MOTTA-FM27-DirectorOfFootball-v1.9.1.zip",
+      "size": 3202166,
+      "file": "MOTTA-FM27-DirectorOfFootball-v1.9.1.zip",
       "notes": [
-        "메시지 목록에 단장이 볼 것과 감독이 볼 것을 나누는 꼬리표가 붙습니다",
-        "업데이트 알림을 끄고 켤 수 있습니다(설정 첫 쪽, 업데이트 카드의 [알림 끄기])",
-        "내 프로필에 '감독'으로 나오던 것을 '단장'으로 고쳤습니다"
+        "업데이트 알림 스위치가 이 모드의 카드만 끄고 켭니다.",
+        "전에 알림을 꺼 두었다면 꺼진 그대로 이어집니다"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 392,
+      "downloads": 393,
       "versions": [
+        {
+          "tag": "v1.9.1",
+          "date": "2026-12-21T10:11:08Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.9.0",
           "date": "2026-12-17T00:57:58Z",
-          "downloads": 60
+          "downloads": 61
         },
         {
           "tag": "v1.8.1",
@@ -980,12 +994,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 45,
+      "downloads": 62,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T02:25:31Z",
-          "downloads": 45
+          "downloads": 62
         }
       ],
       "issues": {
@@ -1007,12 +1021,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 6,
+      "downloads": 18,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T07:09:14Z",
-          "downloads": 6
+          "downloads": 18
         }
       ],
       "issues": {

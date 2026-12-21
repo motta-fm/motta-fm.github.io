@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-21T02:26:00.790Z",
-  "total": 25442,
+  "updated": "2026-12-21T02:52:42.300Z",
+  "total": 25454,
   "mods": {
     "playtime": {
       "tag": "v0.51.0-beta",
@@ -245,24 +245,29 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.7.0-beta",
-      "date": "2026-12-20T13:21:56Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.7.0-beta/MOTTA-FM27-ChoreButler-v0.7.0-beta.zip",
-      "size": 1545747,
-      "file": "MOTTA-FM27-ChoreButler-v0.7.0-beta.zip",
+      "tag": "v0.7.1-beta",
+      "date": "2026-12-21T02:52:05Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.7.1-beta/MOTTA-FM27-ChoreButler-v0.7.1-beta.zip",
+      "size": 1551988,
+      "file": "MOTTA-FM27-ChoreButler-v0.7.1-beta.zip",
       "notes": [
-        "멘토링: 버튼 하나로 효과가 날 짝을 먼저 골라 묶어요(윈도우에서는 게임이 쓰는 점수를 그대로 읽어 두 선수의 궁합까지 봐요). 이미 있는 그룹은 안 바꿔요",
-        "멘토링: 멘토 나이 기본이 24세 이상이 됐어요(게임은 멘토 나이를 24세까지만 쳐 줘요). 다친 선수는 멘토로 안 골라요",
-        "멘토링: 이미 있는 그룹에서 이번 달 효과가 없다고 나오는 어린 선수와 다친 선수를 창에서 알려 줘요"
+        "개인 훈련 때문에 불만이 뜰 만한 선수에게 '불만 주의'를 보여 줘요. 마우스를 올리면 까닭과 피하는 법이 나와요. 훈련은 그대로 넣어요",
+        "게임에서 직접 정한 훈련(공 소유·공 미소유 모두)은 [자동화 하기]와 [미소유 없음으로]가 건드리지 않아요",
+        "업데이트 뒤 '누가 정했는지 몰라 그대로 둠' 선수가 보이면, 직접 정한 게 아닐 때 [모드가 맞추게] 뒤 [자동화 하기]를 눌러요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 10258,
+      "downloads": 10264,
       "versions": [
+        {
+          "tag": "v0.7.1-beta",
+          "date": "2026-12-21T02:52:05Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.7.0-beta",
           "date": "2026-12-20T13:21:56Z",
-          "downloads": 375
+          "downloads": 381
         },
         {
           "tag": "v0.6.19-beta",
@@ -397,7 +402,7 @@ window.MOD_DATA = {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
           "downloads": 67,
-          "updates": 323
+          "updates": 324
         },
         {
           "tag": "v1.1.0",
@@ -574,12 +579,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2260,
+      "downloads": 2261,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 388
+          "downloads": 389
         },
         {
           "tag": "v1.1.1",
@@ -796,12 +801,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4449,
+      "downloads": 4452,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-19T15:15:46Z",
-          "downloads": 754
+          "downloads": 757
         },
         {
           "tag": "v0.3.2-beta",
@@ -975,12 +980,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 0,
+      "downloads": 2,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T02:25:31Z",
-          "downloads": 0
+          "downloads": 2
         }
       ],
       "issues": {

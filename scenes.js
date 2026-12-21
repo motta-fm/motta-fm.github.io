@@ -20,8 +20,8 @@ const art = {
   loan:"0% 100%", complaint:"50% 100%", dof:"100% 100%"
 };
 window.thumbnail = function(m, gameView=false) {
-  if (!gameView && m.id === "pk") {
-    return `<span class="th sample artwork pk-art" aria-hidden="true"><span></span></span>`;
+  if (!gameView && (m.id === "pk" || m.id === "truth")) {
+    return `<span class="th sample artwork ${m.id}-art" aria-hidden="true"><span></span></span>`;
   }
   if (!gameView && art[m.id]) {
     return `<span class="th sample artwork" aria-hidden="true"><span style="background-position:${art[m.id]}"></span></span>`;

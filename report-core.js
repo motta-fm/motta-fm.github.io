@@ -14,7 +14,8 @@
     advice: [/스탭 조언 끄기/, /Staff Advice Mute/i],
     loan: [/임대 주전 경쟁/, /Loan Fit/i],
     complaint: [/Complaint Tuner/i, /출전 불만 다듬기/],
-    dof: [/Director of Football/i, /디렉터 오브 풋볼/]
+    dof: [/Director of Football/i, /디렉터 오브 풋볼/],
+    pk: [/PK Tuner/i, /PK 조절/]
   };
 
   // 사람 이름이 아닌 사용자 폴더

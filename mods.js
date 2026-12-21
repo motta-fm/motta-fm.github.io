@@ -196,6 +196,24 @@ window.MODS = [
     caution: "게임의 인게임 에디터(유료 DLC)가 꼭 있어야 합니다. 없으면 설치하지 마세요. 감독 선임, 감독 대행, 협상 조건, 이사회 예산이 에디터로 움직이고, 그 세이브에 에디터를 쓴 기록이 남습니다. 언론 보도에 Claude를 쓰고 계정의 '추가 사용'을 켜 두었다면 한도를 넘긴 만큼 요금이 나갈 수 있습니다.",
     opens: "Ctrl + Shift + D", needs: "인게임 에디터(유료 DLC) · BepInEx be.788 이상",
     compat: { steam: "ok", gamepass: "wait", mac: "wait", lang: "한국어에서 확인" }
+  },
+  {
+    id: "pk", repo: "fm27-pk-tuner-kr", asset: /PkTuner.*\.zip$/i,
+    img: "pk-1", imgAlt: "PK Tuner 설정 창",
+    shots: [
+      { f: "pk-1", alt: "설정 창: PK 다섯 종류마다 빈도와 성공률을 정함" }
+    ],
+    name: "PK Tuner",
+    tag: "파넨카를 줄일까, 아예 안 차게 할까?", searchAlias: "페널티킥과 승부차기를 어떻게 찰지 정해요",
+    also: [{ id: "complaint", why: "선수의 출전 불만도 직접 조절합니다" }, { id: "recap", why: "승부차기까지 간 시즌을 결산으로 남깁니다" }],
+    line: "페널티킥과 승부차기를 어떤 방식으로 얼마나 자주 차고, 얼마나 넣을지 직접 정합니다.",
+    points: [
+      "PK 다섯 종류(강하게, 구석, 낮은 구석, 보통, 칩(파넨카))를 100번 중 몇 번 찰지 정합니다. 파넨카를 아예 안 차게 할 수 있습니다.",
+      "종류마다 100번 중 몇 번 넣을지 정합니다. 모든 구단, 우리 팀만, 상대 팀만, 내 경기 두 팀 가운데 누구에게 적용할지 고릅니다.",
+      "아무것도 정하지 않으면 게임 그대로입니다. 세이브와 게임 파일은 고치지 않습니다."
+    ],
+    opens: "Ctrl + P", needs: "BepInEx be.788 이상, 윈도우판",
+    compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "상관없음" }
   }
 ];
 
@@ -298,7 +316,7 @@ window.FAQ = [
     a: `<p><strong>구단주 핫라인</strong>은 먼저 금고를 확인하세요. 돈이 묶여 있다면 설정에서 <code>Vault = false</code>로 바꾸고 해당 세이브에서 돈이 돌아온 것을 확인한 뒤 저장하세요. <a href="https://github.com/wakoop/fm27-hotline-kr#readme">핫라인 삭제 안내</a></p>
         <p>FM27을 종료한 뒤 게임 폴더의 <code>BepInEx/plugins</code>에서 아래 해당 폴더만 게임 폴더 밖으로 옮기세요. 세이브와 설정, 다른 모드는 그대로 두세요.</p>
         <dl class="uninstall">${window.MODS.map(m=>{
-          const folder={playtime:"PromiseKeeper",chore:"FM27ChoreButler",transfer:"FM27TransferAlert",hotline:"Hotline",recap:"SeasonRecapKR",advice:"FM27StaffAdviceMute",loan:"FM27LoanFit",complaint:"FM27PlaytimeRules",dof:"FM27DirectorOfFootball"}[m.id];
+          const folder={playtime:"PromiseKeeper",chore:"FM27ChoreButler",transfer:"FM27TransferAlert",hotline:"Hotline",recap:"SeasonRecapKR",advice:"FM27StaffAdviceMute",loan:"FM27LoanFit",complaint:"FM27PlaytimeRules",dof:"FM27DirectorOfFootball",pk:"FM27LessPanenka"}[m.id];
           return '<dt>'+m.name+'</dt><dd><code>'+(folder||"모드별 설치 안내 확인")+'</code>'+(m.id==="recap"?'<br><strong>추가로</strong> <code>BepInEx/patchers/SeasonRecapKR</code>도 게임 폴더 밖으로 옮겨 업데이트를 중지하세요.':'')+'</dd>';
         }).join("")}</dl>
         <p>게임을 다시 켜서 해당 모드만 빠졌는지 확인하세요. 다시 사용하려면 게임을 끄고 옮긴 폴더를 원래 위치로 돌려놓으세요.</p>` }

@@ -29,7 +29,10 @@
   dof:["Director of Football","Hire the manager. Sign off on transfers. Run the club.","Ctrl + Shift + D","Paid In-Game Editor · BepInEx be.788+",
    ["Review appointments, contracts and club policy.","Approve recruitment requests, scouting reports and commercial deals.","Negotiate budgets with the board and appoint a caretaker if needed."],
    ["Overview","Match report","Transfer recommendation","Dismissal notice"],
-   "Requires the paid In-Game Editor. Its use is recorded in your save. Optional AI news may incur extra charges if additional usage is enabled on your Claude account."]
+   "Requires the paid In-Game Editor. Its use is recorded in your save. Optional AI news may incur extra charges if additional usage is enabled on your Claude account."],
+  pk:["PK Tuner","Fewer Panenkas, or none at all.","Ctrl + P","Windows · BepInEx be.788+",
+   ["Set how often each of five penalty styles is taken, including the chip.","Set how many out of 100 are scored, for every club, your team, your opponents or both teams in your matches.","Leave everything on Game default and nothing changes. Saves and game files are untouched."],
+   ["Settings window"]]
  };
  // Never attach an old translation to a newer release.
  const releases={

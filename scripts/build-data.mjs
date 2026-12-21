@@ -15,6 +15,7 @@ const MODS = [
   { id: "loan",     repo: "fm27-loan-fit-kr",      asset: /LoanFit.*\.zip$/i },
   { id: "complaint", repo: "fm27-complaint-tuner-kr", asset: /ComplaintTuner.*\.zip$/i },
   { id: "dof",      repo: "fm27-director-of-football-kr", asset: /DirectorOfFootball.*\.zip$/i },
+  { id: "pk",       repo: "fm27-pk-tuner-kr",      asset: /PkTuner.*\.zip$/i },
 ];
 
 const headers = { Accept: "application/vnd.github+json", "User-Agent": "motta-fm27-site" };

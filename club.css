@@ -75,6 +75,7 @@ body{--blue:#73b3ff;--blue-chip:#192434;--blue-chip-on:#203249;--page:#101113;--
 .card[data-id="loan"]{--ink:#8ed5ac;--mat:#182d25}
 .card[data-id="complaint"]{--ink:#c8acf8;--mat:#2b2338}
 .card[data-id="dof"]{--ink:#c9de95;--mat:#202e26}
+.card[data-id="pk"]{--ink:#7fdc9c;--mat:#16281e}
 .card .sample{display:grid;place-items:center;background:var(--mat);border:1px solid transparent;padding:0 4%}
 .sample-screen{display:block;position:relative;overflow:hidden;border-radius:3px}
 .card .sample-screen img{position:absolute;height:auto;max-width:none;filter:none}

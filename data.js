@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-21T01:43:22.385Z",
-  "total": 25427,
+  "updated": "2026-12-21T02:26:00.790Z",
+  "total": 25442,
   "mods": {
     "playtime": {
       "tag": "v0.51.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3989,
+      "downloads": 3990,
       "versions": [
         {
           "tag": "v0.51.0-beta",
           "date": "2026-12-18T10:02:58Z",
-          "downloads": 387
+          "downloads": 388
         },
         {
           "tag": "v0.50.0-beta",
@@ -257,12 +257,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 10251,
+      "downloads": 10258,
       "versions": [
         {
           "tag": "v0.7.0-beta",
           "date": "2026-12-20T13:21:56Z",
-          "downloads": 368
+          "downloads": 375
         },
         {
           "tag": "v0.6.19-beta",
@@ -391,12 +391,12 @@ window.MOD_DATA = {
         "Clicks on the update card no longer go to the small 'TR' button or alert card underneath it"
       ],
       "roadmap": [],
-      "downloads": 431,
+      "downloads": 432,
       "versions": [
         {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
-          "downloads": 66,
+          "downloads": 67,
           "updates": 323
         },
         {
@@ -502,12 +502,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 766,
+      "downloads": 767,
       "versions": [
         {
           "tag": "v0.5.1-beta",
           "date": "2026-12-16T08:44:14Z",
-          "downloads": 149
+          "downloads": 150
         },
         {
           "tag": "v0.5.0-beta",
@@ -574,12 +574,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2259,
+      "downloads": 2260,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 387
+          "downloads": 388
         },
         {
           "tag": "v1.1.1",
@@ -706,12 +706,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2350,
+      "downloads": 2351,
       "versions": [
         {
           "tag": "v0.7.0-beta",
           "date": "2026-12-19T02:19:41Z",
-          "downloads": 329
+          "downloads": 330
         },
         {
           "tag": "v0.6.0-beta",
@@ -796,12 +796,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4446,
+      "downloads": 4449,
       "versions": [
         {
           "tag": "v0.3.3-beta",
           "date": "2026-12-19T15:15:46Z",
-          "downloads": 751
+          "downloads": 754
         },
         {
           "tag": "v0.3.2-beta",
@@ -954,6 +954,33 @@ window.MOD_DATA = {
           "tag": "v1.0.0",
           "date": "2026-12-10T02:03:22Z",
           "downloads": 4
+        }
+      ],
+      "issues": {
+        "open": 0,
+        "closed": 0,
+        "recent": []
+      }
+    },
+    "pk": {
+      "tag": "v0.1.0-beta",
+      "date": "2026-12-21T02:25:31Z",
+      "url": "https://github.com/wakoop/fm27-pk-tuner-kr/releases/download/v0.1.0-beta/MOTTA-FM27-PkTuner-v0.1.0-beta.zip",
+      "size": 1327382,
+      "file": "MOTTA-FM27-PkTuner-v0.1.0-beta.zip",
+      "notes": [
+        "처음 판: PK 다섯 종류(강하게, 구석, 낮은 구석, 보통, 칩)를 100번 중 몇 번 찰지, 몇 번 넣을지 정할 수 있어요",
+        "Ctrl+P로 설정 창을 열어요. 바꾸면 다음 PK부터 적용되고, 단축키는 창에서 바꿀 수 있어요",
+        "모든 구단, 우리 팀만, 상대 팀만, 내 경기 두 팀 중에서 누구의 PK에 적용할지 골라요"
+      ],
+      "notesEn": [],
+      "roadmap": [],
+      "downloads": 0,
+      "versions": [
+        {
+          "tag": "v0.1.0-beta",
+          "date": "2026-12-21T02:25:31Z",
+          "downloads": 0
         }
       ],
       "issues": {

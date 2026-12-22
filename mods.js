@@ -30,12 +30,18 @@ window.MODS = [
   },
   {
     id: "chore", repo: "fm27-chore-butler-kr", asset: /ChoreButler.*\.zip$/i,
-    img: "chore-cover", imgAlt: "훈련 기초 자동화 소개 표지",
+    img: "chore-training", imgAlt: "훈련 기초 자동화 개인 훈련 화면",
     shots: [
-      { f: "chore-cover", alt: "훈련 기초 자동화 · 전술에 맞춰 개인 훈련을 한 번에 설정하세요" },
-      { f: "chore-1", alt: "개인 훈련: 전술 자리대로 역할을 정함" },
-      { f: "chore-2", alt: "멘토링: 유망주와 베테랑으로 그룹을 만듦" },
-      { f: "chore-3", alt: "스카우트: 기준보다 낮은 추천을 자동 폐기" }
+      { f: "chore-training", alt: "개인 훈련: 전술 자리대로 역할을 정함" },
+      { f: "chore-mentoring", alt: "멘토링: 유망주와 베테랑으로 그룹을 만듦" },
+      { f: "chore-scout", alt: "스카우트: 기준보다 낮은 추천을 자동 폐기" },
+      { f: "chore-progress", alt: "진행: 오래 걸리는 훈련이 얼마나 됐는지 봄" },
+      { f: "chore-intensity", alt: "강도: 부상에서 돌아온 선수의 훈련 강도를 낮춤" },
+      { f: "chore-training-large", alt: "개인 훈련 · 글자 크기 '아주 크게'" },
+      { f: "chore-mentoring-large", alt: "멘토링 · 글자 크기 '아주 크게'" },
+      { f: "chore-scout-large", alt: "스카우트 · 글자 크기 '아주 크게'" },
+      { f: "chore-progress-large", alt: "진행 · 글자 크기 '아주 크게'" },
+      { f: "chore-intensity-large", alt: "강도 · 글자 크기 '아주 크게'" }
     ],
     name: "훈련 기초 자동화",
     tag: "전술에 맞춰 개인 훈련과 멘토링을 한 번에", searchAlias: "전술별 역할과 멘토링 조를 정해요",

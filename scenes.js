@@ -2,7 +2,7 @@
 // 원본은 그대로 두고 400 × 250 기준으로 보여 줄 범위만 지정한다.
 const scenes = {
   playtime:  ["playtime-1", 28, 164, 118, 61],
-  chore:     ["chore-1", 26, 137, 141, 81],
+  chore:     ["chore-training", 67, 117, 146, 84],
   transfer:  ["transfer-cover", 219, 151, 157, 96],
   hotline:   ["hotline-cover", 36, 139, 242, 110],
   recap:     ["recap-story-4", 10, 50, 256, 76],

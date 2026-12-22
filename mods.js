@@ -227,6 +227,9 @@ window.MODS = [
     id: "truth", repo: "fm27-truth-room-kr", asset: /TruthRoom.*\.zip$/i,
     img: "truth-1", imgAlt: "진실의 방 설정 화면",
     shots: [
+      { f: "truth-2", alt: "선수 선택: 경기 기록과 반발 위험을 보고 부를 선수를 고름" },
+      { f: "truth-3", alt: "면담: 헬멧을 쓰고 들어온 선수에게 직접 말을 씀" },
+      { f: "truth-4", alt: "면담 결과: 심한 반발로 불만을 품고 사기가 떨어짐" },
       { f: "truth-1", alt: "설정 화면: 모드 켜기·끄기, 단축키, 반발 세기, 업데이트 알림" }
     ],
     name: "진실의 방",

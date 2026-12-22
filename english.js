@@ -35,7 +35,7 @@
    ["Penalty frequency and conversion settings"],"While Ctrl + P is assigned to PK Tuner, open FM Preferences from the game menu. You can change the shortcut in PK Tuner."],
   truth:["The Truth Room","A post-match talk can inspire a player or backfire.","Ctrl + B","Windows · BepInEx be.788+",
    ["After the match, press Ctrl + B, pick a player who took part and select 선수 부르기 (Call player). You can change the shortcut in 설정 (Settings).","Talk to one player per match and choose up to three remarks or actions in total. His personality, match rating and your tone affect how he responds.","Connect a ChatGPT, Claude or Gemini account to have AI write the player's replies. Prepared lines are used without it."],
-   ["Settings for the shortcut, backlash and update alerts"],"Talk outcomes change morale, motivation and unhappiness and stay in your save. The bat scene is dark comedy in which the manager threatens a player. AI replies use your own subscription's usage. The mod's interface is in Korean."]
+   ["Choosing a player by match record and backlash risk","Talking to a player who arrives wearing a helmet","A strong backlash that lowers morale","Settings for the shortcut, backlash and update alerts"],"Talk outcomes change morale, motivation and unhappiness and stay in your save. The bat scene is dark comedy in which the manager threatens a player. AI replies use your own subscription's usage. The mod's interface is in Korean."]
  };
  // Never attach an old translation to a newer release.
  const releases={

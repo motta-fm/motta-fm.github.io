@@ -9,7 +9,7 @@
    ["Overview","Individual roles","Mentoring groups","Scouting filters"]],
   transfer:["Deadline Alerts","Find a bargain before the window shuts.","F8","Tested with BepInEx be.793",
    ["Track players listed for sale or loan in the five major leagues.","Compare price drops before deadline day and open a player’s profile directly."],
-   ["Overview","Deadline list","Player details"]],
+   ["Overview","Today's players","Full list","Alert cards"]],
   hotline:["Owner Hotline","Meet the owner’s demands and earn a say in negotiations.","Ctrl + Shift + ;","BepInEx be.791+ · Korean required",
    ["The owner sets targets for results and playing time.","Meeting them earns trust. Repeated failures can carry penalties.","Use the in-game phone to manage requests and turn the mod off."],
    ["Overview","Targets and trust","Owner chat","Phone settings","Responding to rumours","Owner reply"],

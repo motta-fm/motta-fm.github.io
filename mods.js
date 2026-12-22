@@ -54,8 +54,9 @@ window.MODS = [
     img: "transfer-cover", imgAlt: "이적시장 마감 알림 소개 표지",
     shots: [
       { f: "transfer-cover", alt: "이적시장 마감 알림 · 마감 직전, 몸값이 떨어진 선수를 찾아보세요" },
-      { f: "transfer-1", alt: "알림 목록: 몸값이 떨어진 선수와 명단에 오른 선수" },
-      { f: "transfer-2", alt: "선수 카드: 능력치와 몸값 변화, 게임 선수 화면 열기" }
+      { f: "transfer-today", alt: "오늘 볼 선수: 마감까지 남은 날과 먼저 볼 선수 다섯 명" },
+      { f: "transfer-list", alt: "전체 목록: 몸값이 떨어진 선수와 명단에 오른 선수" },
+      { f: "transfer-alerts", alt: "알림 카드: 오늘 볼 선수와 찜한 선수 소식" }
     ],
     name: "이적시장 마감 알림",
     tag: "마감 직전 몸값이 뚝 떨어진 선수 찾기", searchAlias: "몸값이 급락한 선수를 찾아요",

@@ -1,25 +1,30 @@
 window.MOD_DATA = {
-  "updated": "2026-12-22T13:15:43.437Z",
-  "total": 28522,
+  "updated": "2026-12-22T13:57:12.392Z",
+  "total": 28631,
   "mods": {
     "playtime": {
-      "tag": "v0.51.1-beta",
-      "date": "2026-12-21T10:11:05Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.51.1-beta/MOTTA-FM27-PlaytimeChat-v0.51.1-beta.zip",
-      "size": 2361942,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.51.1-beta.zip",
+      "tag": "v0.51.2-beta",
+      "date": "2026-12-22T13:56:26Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.51.2-beta/MOTTA-FM27-PlaytimeChat-v0.51.2-beta.zip",
+      "size": 2364876,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.51.2-beta.zip",
       "notes": [
-        "업데이트 알림 스위치가 이 모드의 카드만 끄고 켜요. 전에는 다른 MOTTA 모드의 알림도 함께 꺼졌어요",
-        "전에 알림을 꺼 두었다면 꺼진 그대로 이어져요"
+        "아래쪽 방을 눌러도 왼쪽 방 목록이 맨 위로 올라가지 않아요. 보던 자리에 그대로 있어요",
+        "단톡방을 열어 둔 채 새 글이 와도 목록 자리가 그대로예요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4300,
+      "downloads": 4309,
       "versions": [
+        {
+          "tag": "v0.51.2-beta",
+          "date": "2026-12-22T13:56:26Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.51.1-beta",
           "date": "2026-12-21T10:11:05Z",
-          "downloads": 288
+          "downloads": 297
         },
         {
           "tag": "v0.51.0-beta",
@@ -261,12 +266,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 11502,
+      "downloads": 11543,
       "versions": [
         {
           "tag": "v0.7.2-beta",
           "date": "2026-12-22T05:45:14Z",
-          "downloads": 454
+          "downloads": 494
         },
         {
           "tag": "v0.7.1-beta",
@@ -381,7 +386,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 247
+          "downloads": 248
         }
       ],
       "issues": {
@@ -407,13 +412,13 @@ window.MOD_DATA = {
         "New [Easy] settings: choose positions, age and money to spend, and today's players follow them"
       ],
       "roadmap": [],
-      "downloads": 468,
+      "downloads": 470,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
-          "downloads": 4,
-          "updates": 82
+          "downloads": 6,
+          "updates": 104
         },
         {
           "tag": "v1.1.1",
@@ -524,12 +529,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 800,
+      "downloads": 803,
       "versions": [
         {
           "tag": "v0.5.1-beta",
           "date": "2026-12-16T08:44:14Z",
-          "downloads": 183
+          "downloads": 186
         },
         {
           "tag": "v0.5.0-beta",
@@ -596,12 +601,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2443,
+      "downloads": 2452,
       "versions": [
         {
           "tag": "v1.3.0",
           "date": "2026-12-22T05:44:04Z",
-          "downloads": 130
+          "downloads": 139
         },
         {
           "tag": "v1.2.0",
@@ -696,12 +701,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 589,
+      "downloads": 590,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 245
+          "downloads": 246
         },
         {
           "tag": "v0.1.3-beta",
@@ -733,12 +738,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2436,
+      "downloads": 2438,
       "versions": [
         {
           "tag": "v0.7.0-beta",
           "date": "2026-12-19T02:19:41Z",
-          "downloads": 415
+          "downloads": 417
         },
         {
           "tag": "v0.6.0-beta",
@@ -825,12 +830,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5359,
+      "downloads": 5392,
       "versions": [
         {
           "tag": "v0.3.5-beta",
           "date": "2026-12-22T07:42:43Z",
-          "downloads": 313
+          "downloads": 346
         },
         {
           "tag": "v0.3.4-beta",
@@ -926,12 +931,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 429,
+      "downloads": 431,
       "versions": [
         {
           "tag": "v1.9.1",
           "date": "2026-12-21T10:11:08Z",
-          "downloads": 35
+          "downloads": 37
         },
         {
           "tag": "v1.9.0",
@@ -1018,12 +1023,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 120,
+      "downloads": 122,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T02:25:31Z",
-          "downloads": 120
+          "downloads": 122
         }
       ],
       "issues": {
@@ -1045,12 +1050,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 76,
+      "downloads": 81,
       "versions": [
         {
           "tag": "v0.1.1-beta",
           "date": "2026-12-22T09:27:05Z",
-          "downloads": 23
+          "downloads": 28
         },
         {
           "tag": "v0.1.0-beta",

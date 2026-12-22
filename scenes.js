@@ -5,7 +5,7 @@ const scenes = {
   chore:     ["chore-1", 26, 137, 141, 81],
   transfer:  ["transfer-cover", 219, 151, 157, 96],
   hotline:   ["hotline-cover", 36, 139, 242, 110],
-  recap:     ["recap-2", 26, 150, 123, 55],
+  recap:     ["recap-story-4", 10, 50, 256, 76],
   advice:    ["card-advice", 6, 56, 269, 127],
   loan:      ["loan-cover", 143, 127, 223, 95],
   complaint: ["complaint-cover", 24, 129, 99, 54],

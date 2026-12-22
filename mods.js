@@ -95,11 +95,18 @@ window.MODS = [
   },
   {
     id: "recap", repo: "fm27-season-recap-kr", asset: /season-recap.*\.zip$/i,
-    img: "recap-cover", imgAlt: "시즌 결산 소개 표지",
+    img: "recap-story-1", imgAlt: "이야기 · 성적: 우승 트로피와 최종 순위표",
     shots: [
-      { f: "recap-cover", alt: "시즌 결산 · 순위부터 명경기까지, 한 시즌을 열 장에" },
-      { f: "recap-1", alt: "표지: 순위, 승점, 이사회 기대" },
-      { f: "recap-2", alt: "명경기와 기자단, 월별 시즌 흐름" }
+      { f: "recap-story-1", alt: "이야기 · 성적: 우승 트로피와 최종 순위표" },
+      { f: "recap-story-2", alt: "이야기 · 흐름: 한 시즌 경기를 한눈에" },
+      { f: "recap-story-3", alt: "이야기 · 선수: 시즌 MVP와 부문별 주인공" },
+      { f: "recap-story-4", alt: "이야기 · 명장면: 기억할 경기와 한 줄 메모" },
+      { f: "recap-story-5", alt: "이야기 · 다음 시즌: 임대 복귀와 계약 종료" },
+      { f: "recap-records-1", alt: "기록실 · 표지: 순위, 트로피, 성적" },
+      { f: "recap-records-2", alt: "기록실 · 명경기와 월별 시즌 흐름" },
+      { f: "recap-records-3", alt: "기록실 · 대회: 상대 전적과 홈 관중" },
+      { f: "recap-records-4", alt: "기록실 · 이적: 영입 성적표" },
+      { f: "recap-records-5", alt: "기록실 · 선수 기록과 다음 시즌 숙제" }
     ],
     name: "시즌 결산",
     tag: "지난 시즌보다 나아졌을까? 명경기부터 구단 기록까지", searchAlias: "명경기와 기록을 지난 시즌과 비교해요",

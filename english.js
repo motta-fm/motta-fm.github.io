@@ -16,7 +16,7 @@
    "This mod can move funds from the transfer budget to wages and dismiss the manager. Both options can be disabled. Read the setup instructions first."],
   recap:["Season Recap","How did this season stack up against the last?","Ctrl + F6 on the club screen","Includes loader setup on Windows",
    ["Review key matches, media coverage and monthly form.","Browse transfers, finances, injuries, honours and fan reactions.","Compare seasons and export to HTML with Ctrl + F11."],
-   ["Overview","League and board expectations","Season timeline"]],
+   ["Story: trophies and final table","Story: the season match by match","Story: season MVP and top performers","Story: a match to remember, with your own note","Story: loan returns and expiring contracts","Records: position, trophies and results","Records: key matches and monthly form","Records: head-to-head and home crowds","Records: how the signings performed","Records: player stats and next season’s to-do list"]],
   advice:["Mute Staff Advice","Skip the advice. Keep the rest of your inbox.","Automatic","BepInEx be.788+ · Korean required",
    ["Mark staff advice as read when the date advances.","Hide advice from the inbox without deleting it. Removing the mod restores the messages."],
    ["Inbox after filtering"]],

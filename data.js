@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-22T04:01:36.020Z",
-  "total": 27390,
+  "updated": "2026-12-22T05:44:39.919Z",
+  "total": 27441,
   "mods": {
     "playtime": {
       "tag": "v0.51.1-beta",
@@ -14,12 +14,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4240,
+      "downloads": 4247,
       "versions": [
         {
           "tag": "v0.51.1-beta",
           "date": "2026-12-21T10:11:05Z",
-          "downloads": 228
+          "downloads": 235
         },
         {
           "tag": "v0.51.0-beta",
@@ -261,12 +261,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 11029,
+      "downloads": 11043,
       "versions": [
         {
           "tag": "v0.7.1-beta",
           "date": "2026-12-21T02:52:05Z",
-          "downloads": 757
+          "downloads": 771
         },
         {
           "tag": "v0.7.0-beta",
@@ -406,7 +406,7 @@ window.MOD_DATA = {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
           "downloads": 93,
-          "updates": 345
+          "updates": 346
         },
         {
           "tag": "v1.1.0",
@@ -571,24 +571,29 @@ window.MOD_DATA = {
       }
     },
     "recap": {
-      "tag": "v1.2.0",
-      "date": "2026-12-16T04:24:35Z",
-      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v1.2.0/fm27-season-recap-kr-v1.2.0-release.zip",
-      "size": 4915415,
-      "file": "fm27-season-recap-kr-v1.2.0-release.zip",
+      "tag": "v1.3.0",
+      "date": "2026-12-22T05:44:04Z",
+      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v1.3.0/fm27-season-recap-kr-v1.3.0-release.zip",
+      "size": 5115451,
+      "file": "fm27-season-recap-kr-v1.3.0-release.zip",
       "notes": [
-        "유니폼 판매 순위 추가: 재정 페이지에 시즌 유니폼 판매량과 유니폼 판매 상위 선수가 나옵니다.",
-        "재정 숫자 수정: 6월에 결산을 열면 끝난 시즌이 아니라 다음 시즌의 수입과 지출이 나오던 문제를 고쳤습니다.",
-        "최종 결산 보호: 이 버전부터 저장한 최종 결산은, 그 뒤 시즌이 바뀌기 전에 경기를 더 치르면 그 결과까지 담아 다시 저장합니다."
+        "결산을 열면 시즌을 다섯 장으로 정리한 '이야기'가 먼저 나옵니다.",
+        "기록실에 상대 전적, 홈 관중, 영입 성적표, 다음 시즌 숙제가 새로 나옵니다.",
+        "표지와 명장면에 남길 장면을 직접 고르고, 장면마다 한 줄 메모를 쓸 수 있습니다."
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2310,
+      "downloads": 2312,
       "versions": [
+        {
+          "tag": "v1.3.0",
+          "date": "2026-12-22T05:44:04Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.2.0",
           "date": "2026-12-16T04:24:35Z",
-          "downloads": 438
+          "downloads": 440
         },
         {
           "tag": "v1.1.1",
@@ -715,12 +720,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2414,
+      "downloads": 2415,
       "versions": [
         {
           "tag": "v0.7.0-beta",
           "date": "2026-12-19T02:19:41Z",
-          "downloads": 393
+          "downloads": 394
         },
         {
           "tag": "v0.6.0-beta",
@@ -806,12 +811,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4992,
+      "downloads": 5013,
       "versions": [
         {
           "tag": "v0.3.4-beta",
           "date": "2026-12-21T10:11:11Z",
-          "downloads": 483
+          "downloads": 504
         },
         {
           "tag": "v0.3.3-beta",
@@ -902,12 +907,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 418,
+      "downloads": 419,
       "versions": [
         {
           "tag": "v1.9.1",
           "date": "2026-12-21T10:11:08Z",
-          "downloads": 24
+          "downloads": 25
         },
         {
           "tag": "v1.9.0",
@@ -994,12 +999,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 104,
+      "downloads": 106,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T02:25:31Z",
-          "downloads": 104
+          "downloads": 106
         }
       ],
       "issues": {
@@ -1021,12 +1026,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 50,
+      "downloads": 53,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T07:09:14Z",
-          "downloads": 50
+          "downloads": 53
         }
       ],
       "issues": {

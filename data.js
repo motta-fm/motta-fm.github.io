@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-22T05:44:39.919Z",
-  "total": 27441,
+  "updated": "2026-12-22T05:45:52.989Z",
+  "total": 27442,
   "mods": {
     "playtime": {
       "tag": "v0.51.1-beta",
@@ -14,12 +14,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4247,
+      "downloads": 4248,
       "versions": [
         {
           "tag": "v0.51.1-beta",
           "date": "2026-12-21T10:11:05Z",
-          "downloads": 235
+          "downloads": 236
         },
         {
           "tag": "v0.51.0-beta",
@@ -249,20 +249,25 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.7.1-beta",
-      "date": "2026-12-21T02:52:05Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.7.1-beta/MOTTA-FM27-ChoreButler-v0.7.1-beta.zip",
-      "size": 1551988,
-      "file": "MOTTA-FM27-ChoreButler-v0.7.1-beta.zip",
+      "tag": "v0.7.2-beta",
+      "date": "2026-12-22T05:45:14Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.7.2-beta/MOTTA-FM27-ChoreButler-v0.7.2-beta.zip",
+      "size": 1554126,
+      "file": "MOTTA-FM27-ChoreButler-v0.7.2-beta.zip",
       "notes": [
-        "개인 훈련 때문에 불만이 뜰 만한 선수에게 '불만 주의'를 보여 줘요. 마우스를 올리면 까닭과 피하는 법이 나와요. 훈련은 그대로 넣어요",
-        "게임에서 직접 정한 훈련(공 소유·공 미소유 모두)은 [자동화 하기]와 [미소유 없음으로]가 건드리지 않아요",
-        "업데이트 뒤 '누가 정했는지 몰라 그대로 둠' 선수가 보이면, 직접 정한 게 아닐 때 [모드가 맞추게] 뒤 [자동화 하기]를 눌러요"
+        "설치 파일: 처음 깔 때 BepInEx가 덜 들어갔거나 꺼져 있으면 게임을 켜기 전에 알려 주고, 고치는 순서를 보여 줘요",
+        "진단 파일: 게임이 안 켜질 때 까닭을 찾기 쉽게 BepInEx 파일 상태와 켜기 실패 기록을 함께 담아요",
+        "게임 안 기능은 0.7.1과 같아요. 이미 잘 쓰고 있으면 따로 할 일이 없어요"
       ],
       "notesEn": [],
       "roadmap": [],
       "downloads": 11043,
       "versions": [
+        {
+          "tag": "v0.7.2-beta",
+          "date": "2026-12-22T05:45:14Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.7.1-beta",
           "date": "2026-12-21T02:52:05Z",

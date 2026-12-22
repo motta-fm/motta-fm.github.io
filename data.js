@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-22T07:43:38.895Z",
-  "total": 27645,
+  "updated": "2026-12-22T09:27:50.969Z",
+  "total": 27877,
   "mods": {
     "playtime": {
       "tag": "v0.51.1-beta",
@@ -14,12 +14,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4261,
+      "downloads": 4266,
       "versions": [
         {
           "tag": "v0.51.1-beta",
           "date": "2026-12-21T10:11:05Z",
-          "downloads": 249
+          "downloads": 254
         },
         {
           "tag": "v0.51.0-beta",
@@ -261,12 +261,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 11155,
+      "downloads": 11252,
       "versions": [
         {
           "tag": "v0.7.2-beta",
           "date": "2026-12-22T05:45:14Z",
-          "downloads": 108
+          "downloads": 204
         },
         {
           "tag": "v0.7.1-beta",
@@ -381,7 +381,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 246
+          "downloads": 247
         }
       ],
       "issues": {
@@ -411,7 +411,7 @@ window.MOD_DATA = {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
           "downloads": 96,
-          "updates": 347
+          "updates": 349
         },
         {
           "tag": "v1.1.0",
@@ -516,12 +516,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 796,
+      "downloads": 797,
       "versions": [
         {
           "tag": "v0.5.1-beta",
           "date": "2026-12-16T08:44:14Z",
-          "downloads": 179
+          "downloads": 180
         },
         {
           "tag": "v0.5.0-beta",
@@ -588,12 +588,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2343,
+      "downloads": 2373,
       "versions": [
         {
           "tag": "v1.3.0",
           "date": "2026-12-22T05:44:04Z",
-          "downloads": 30
+          "downloads": 60
         },
         {
           "tag": "v1.2.0",
@@ -688,12 +688,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 584,
+      "downloads": 586,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 240
+          "downloads": 242
         },
         {
           "tag": "v0.1.3-beta",
@@ -725,12 +725,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2418,
+      "downloads": 2421,
       "versions": [
         {
           "tag": "v0.7.0-beta",
           "date": "2026-12-19T02:19:41Z",
-          "downloads": 397
+          "downloads": 400
         },
         {
           "tag": "v0.6.0-beta",
@@ -817,12 +817,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5046,
+      "downloads": 5134,
       "versions": [
         {
           "tag": "v0.3.5-beta",
           "date": "2026-12-22T07:42:43Z",
-          "downloads": 0
+          "downloads": 88
         },
         {
           "tag": "v0.3.4-beta",
@@ -918,12 +918,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 420,
+      "downloads": 425,
       "versions": [
         {
           "tag": "v1.9.1",
           "date": "2026-12-21T10:11:08Z",
-          "downloads": 26
+          "downloads": 31
         },
         {
           "tag": "v1.9.0",
@@ -1010,12 +1010,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 108,
+      "downloads": 109,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T02:25:31Z",
-          "downloads": 108
+          "downloads": 109
         }
       ],
       "issues": {
@@ -1025,20 +1025,25 @@ window.MOD_DATA = {
       }
     },
     "truth": {
-      "tag": "v0.1.0-beta",
-      "date": "2026-12-21T07:09:14Z",
-      "url": "https://github.com/wakoop/fm27-truth-room-kr/releases/download/v0.1.0-beta/MOTTA-FM27-TruthRoom-v0.1.0-beta.zip",
-      "size": 84152089,
-      "file": "MOTTA-FM27-TruthRoom-v0.1.0-beta.zip",
+      "tag": "v0.1.1-beta",
+      "date": "2026-12-22T09:27:05Z",
+      "url": "https://github.com/wakoop/fm27-truth-room-kr/releases/download/v0.1.1-beta/MOTTA-FM27-TruthRoom-v0.1.1-beta.zip",
+      "size": 84159779,
+      "file": "MOTTA-FM27-TruthRoom-v0.1.1-beta.zip",
       "notes": [
-        "경기 뒤 선수 한 명을 진실의 방으로 불러 직접 한마디 할 수 있어요",
-        "내가 쓴 말이 그 선수에게 맞으면 각성이, 안 맞으면 위축이나 반발이 조금 더 잘 나와요",
-        "AI 계정(ChatGPT · Claude · Gemini)을 연결하면 선수의 답을 AI가 써 줘요(선택)"
+        "경기에 들어간 뒤에도 방이 열리던 문제를 고쳤어요",
+        "단축키를 눌러도 방을 열 수 없을 때 까닭을 알려 줘요(경기 중, 날짜 진행 중, 세이브를 불러오기 전)",
+        "게임이 패치되면 면담 결과를 넣을 자리를 스스로 다시 찾아요. 확실하지 않으면 방을 열지 않아요"
       ],
       "notesEn": [],
       "roadmap": [],
       "downloads": 53,
       "versions": [
+        {
+          "tag": "v0.1.1-beta",
+          "date": "2026-12-22T09:27:05Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T07:09:14Z",

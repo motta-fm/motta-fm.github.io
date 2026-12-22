@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-22T13:57:12.392Z",
-  "total": 28631,
+  "updated": "2026-12-22T14:16:11.076Z",
+  "total": 28703,
   "mods": {
     "playtime": {
       "tag": "v0.51.2-beta",
@@ -14,17 +14,17 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4309,
+      "downloads": 4326,
       "versions": [
         {
           "tag": "v0.51.2-beta",
           "date": "2026-12-22T13:56:26Z",
-          "downloads": 0
+          "downloads": 15
         },
         {
           "tag": "v0.51.1-beta",
           "date": "2026-12-21T10:11:05Z",
-          "downloads": 297
+          "downloads": 299
         },
         {
           "tag": "v0.51.0-beta",
@@ -254,24 +254,29 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.7.2-beta",
-      "date": "2026-12-22T05:45:14Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.7.2-beta/MOTTA-FM27-ChoreButler-v0.7.2-beta.zip",
-      "size": 1554126,
-      "file": "MOTTA-FM27-ChoreButler-v0.7.2-beta.zip",
+      "tag": "v0.7.3-beta",
+      "date": "2026-12-22T14:15:03Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.7.3-beta/MOTTA-FM27-ChoreButler-v0.7.3-beta.zip",
+      "size": 1555747,
+      "file": "MOTTA-FM27-ChoreButler-v0.7.3-beta.zip",
       "notes": [
-        "설치 파일: 처음 깔 때 BepInEx가 덜 들어갔거나 꺼져 있으면 게임을 켜기 전에 알려 주고, 고치는 순서를 보여 줘요",
-        "진단 파일: 게임이 안 켜질 때 까닭을 찾기 쉽게 BepInEx 파일 상태와 켜기 실패 기록을 함께 담아요",
-        "게임 안 기능은 0.7.1과 같아요. 이미 잘 쓰고 있으면 따로 할 일이 없어요"
+        "설정 탭에 '글자 크기'가 생겼어요. 작게 · 보통 · 크게 · 아주 크게 가운데 골라요",
+        "'작게'는 창과 칸은 그대로 두고 글자만 줄여요. '크게'와 '아주 크게'는 창도 함께 커져요",
+        "선수 이름 칸을 넓혔어요. '멀티'나 '불만 주의'가 붙은 긴 이름이 전보다 더 많이 보여요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 11543,
+      "downloads": 11567,
       "versions": [
+        {
+          "tag": "v0.7.3-beta",
+          "date": "2026-12-22T14:15:03Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.7.2-beta",
           "date": "2026-12-22T05:45:14Z",
-          "downloads": 494
+          "downloads": 518
         },
         {
           "tag": "v0.7.1-beta",
@@ -412,13 +417,13 @@ window.MOD_DATA = {
         "New [Easy] settings: choose positions, age and money to spend, and today's players follow them"
       ],
       "roadmap": [],
-      "downloads": 470,
+      "downloads": 471,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
-          "downloads": 6,
-          "updates": 104
+          "downloads": 7,
+          "updates": 106
         },
         {
           "tag": "v1.1.1",
@@ -601,12 +606,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2452,
+      "downloads": 2460,
       "versions": [
         {
           "tag": "v1.3.0",
           "date": "2026-12-22T05:44:04Z",
-          "downloads": 139
+          "downloads": 147
         },
         {
           "tag": "v1.2.0",
@@ -830,12 +835,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5392,
+      "downloads": 5412,
       "versions": [
         {
           "tag": "v0.3.5-beta",
           "date": "2026-12-22T07:42:43Z",
-          "downloads": 346
+          "downloads": 366
         },
         {
           "tag": "v0.3.4-beta",
@@ -1050,12 +1055,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 81,
+      "downloads": 83,
       "versions": [
         {
           "tag": "v0.1.1-beta",
           "date": "2026-12-22T09:27:05Z",
-          "downloads": 28
+          "downloads": 30
         },
         {
           "tag": "v0.1.0-beta",

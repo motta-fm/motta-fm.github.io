@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-22T07:26:16.031Z",
-  "total": 27598,
+  "updated": "2026-12-22T07:43:38.895Z",
+  "total": 27645,
   "mods": {
     "playtime": {
       "tag": "v0.51.1-beta",
@@ -14,12 +14,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4257,
+      "downloads": 4261,
       "versions": [
         {
           "tag": "v0.51.1-beta",
           "date": "2026-12-21T10:11:05Z",
-          "downloads": 245
+          "downloads": 249
         },
         {
           "tag": "v0.51.0-beta",
@@ -261,12 +261,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 11132,
+      "downloads": 11155,
       "versions": [
         {
           "tag": "v0.7.2-beta",
           "date": "2026-12-22T05:45:14Z",
-          "downloads": 86
+          "downloads": 108
         },
         {
           "tag": "v0.7.1-beta",
@@ -381,7 +381,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 245
+          "downloads": 246
         }
       ],
       "issues": {
@@ -588,12 +588,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2333,
+      "downloads": 2343,
       "versions": [
         {
           "tag": "v1.3.0",
           "date": "2026-12-22T05:44:04Z",
-          "downloads": 20
+          "downloads": 30
         },
         {
           "tag": "v1.2.0",
@@ -805,23 +805,29 @@ window.MOD_DATA = {
       }
     },
     "complaint": {
-      "tag": "v0.3.4-beta",
-      "date": "2026-12-21T10:11:11Z",
-      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.3.4-beta/MOTTA-FM27-ComplaintTuner-v0.3.4-beta.zip",
-      "size": 1373394,
-      "file": "MOTTA-FM27-ComplaintTuner-v0.3.4-beta.zip",
+      "tag": "v0.3.5-beta",
+      "date": "2026-12-22T07:42:43Z",
+      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.3.5-beta/MOTTA-FM27-ComplaintTuner-v0.3.5-beta.zip",
+      "size": 1375661,
+      "file": "MOTTA-FM27-ComplaintTuner-v0.3.5-beta.zip",
       "notes": [
-        "업데이트 알림 스위치가 이 모드의 카드만 끄고 켜요. 전에는 다른 MOTTA 모드의 알림도 함께 꺼졌어요",
-        "전에 알림을 꺼 두었다면 꺼진 그대로 이어져요"
+        "독일 2군처럼 따로 된 2팀에서 뛰는 선수와 임대 보낸 선수도 이제 우리 선수로 쳐서, 다시 재계약을 조르는 것을 늦춰요(우리 구단과 계약한 선수)",
+        "재계약 조르기 줄이기는 한 번 조른 선수가 또 조르는 간격을 늘려요. 처음 하는 요구는 그대로 와요",
+        "추천 설정(현실적·균형·편하게)은 세기 숫자 6개만 바꿔요. 전에는 '기본 끔' 스위치 셋도 함께 바뀌었어요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5038,
+      "downloads": 5046,
       "versions": [
+        {
+          "tag": "v0.3.5-beta",
+          "date": "2026-12-22T07:42:43Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.3.4-beta",
           "date": "2026-12-21T10:11:11Z",
-          "downloads": 529
+          "downloads": 537
         },
         {
           "tag": "v0.3.3-beta",
@@ -1004,12 +1010,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 106,
+      "downloads": 108,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T02:25:31Z",
-          "downloads": 106
+          "downloads": 108
         }
       ],
       "issues": {

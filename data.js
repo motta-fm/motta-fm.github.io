@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-22T10:00:09.676Z",
-  "total": 27963,
+  "updated": "2026-12-22T10:30:09.832Z",
+  "total": 28048,
   "mods": {
     "playtime": {
       "tag": "v0.51.1-beta",
@@ -14,12 +14,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4271,
+      "downloads": 4276,
       "versions": [
         {
           "tag": "v0.51.1-beta",
           "date": "2026-12-21T10:11:05Z",
-          "downloads": 259
+          "downloads": 264
         },
         {
           "tag": "v0.51.0-beta",
@@ -261,12 +261,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 11284,
+      "downloads": 11311,
       "versions": [
         {
           "tag": "v0.7.2-beta",
           "date": "2026-12-22T05:45:14Z",
-          "downloads": 236
+          "downloads": 263
         },
         {
           "tag": "v0.7.1-beta",
@@ -391,26 +391,33 @@ window.MOD_DATA = {
       }
     },
     "transfer": {
-      "tag": "v1.1.1",
-      "date": "2026-12-16T00:55:30Z",
-      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.1.1/MOTTA-FM27TransferAlert-1.1.1.zip",
-      "size": 1572656,
-      "file": "MOTTA-FM27TransferAlert-1.1.1.zip",
+      "tag": "v1.2.0",
+      "date": "2026-12-22T10:29:31Z",
+      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.2.0/MOTTA-FM27TransferAlert-1.2.0.zip",
+      "size": 1596044,
+      "file": "MOTTA-FM27TransferAlert-1.2.0.zip",
       "notes": [
-        "아쉬운 점을 바로 남길 수 있어요: '업데이트됐어요' 카드와 모드 창의 버튼을 누르면 홈페이지 창이 열려요",
-        "업데이트 카드 밑에 깔린 작은 '이적' 버튼이나 알림 카드가 먼저 눌리던 것을 고쳤어요"
+        "첫 화면이 '오늘 볼 선수'로 바뀌었어요. 먼저 볼 선수 한 명과 그 까닭, 다음으로 볼 네 명을 골라 드려요",
+        "마감까지 남은 날과 구단 예산이 첫 화면에 나와요",
+        "[쉬운 설정]이 생겼어요. 자리·나이·쓸 돈을 정하면 오늘 볼 선수를 거기에 맞춰 골라요"
       ],
       "notesEn": [
-        "Send feedback in one click: buttons on the 'Updated' card and mod window open our web page (in Korean)",
-        "Clicks on the update card no longer go to the small 'TR' button or alert card underneath it"
+        "New first screen, 'Today's players': one player to see first, the reasons why, and four more to look at",
+        "Days left to the deadline and your club budget are on the first screen",
+        "New [Easy] settings: choose positions, age and money to spend, and today's players follow them"
       ],
       "roadmap": [],
-      "downloads": 462,
+      "downloads": 464,
       "versions": [
+        {
+          "tag": "v1.2.0",
+          "date": "2026-12-22T10:29:31Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.1.1",
           "date": "2026-12-16T00:55:30Z",
-          "downloads": 97,
+          "downloads": 99,
           "updates": 349
         },
         {
@@ -516,12 +523,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 797,
+      "downloads": 798,
       "versions": [
         {
           "tag": "v0.5.1-beta",
           "date": "2026-12-16T08:44:14Z",
-          "downloads": 180
+          "downloads": 181
         },
         {
           "tag": "v0.5.0-beta",
@@ -588,12 +595,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2385,
+      "downloads": 2392,
       "versions": [
         {
           "tag": "v1.3.0",
           "date": "2026-12-22T05:44:04Z",
-          "downloads": 72
+          "downloads": 79
         },
         {
           "tag": "v1.2.0",
@@ -688,12 +695,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 586,
+      "downloads": 587,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 242
+          "downloads": 243
         },
         {
           "tag": "v0.1.3-beta",
@@ -725,12 +732,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2423,
+      "downloads": 2424,
       "versions": [
         {
           "tag": "v0.7.0-beta",
           "date": "2026-12-19T02:19:41Z",
-          "downloads": 402
+          "downloads": 403
         },
         {
           "tag": "v0.6.0-beta",
@@ -817,12 +824,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5164,
+      "downloads": 5196,
       "versions": [
         {
           "tag": "v0.3.5-beta",
           "date": "2026-12-22T07:42:43Z",
-          "downloads": 118
+          "downloads": 150
         },
         {
           "tag": "v0.3.4-beta",
@@ -918,12 +925,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 425,
+      "downloads": 426,
       "versions": [
         {
           "tag": "v1.9.1",
           "date": "2026-12-21T10:11:08Z",
-          "downloads": 31
+          "downloads": 32
         },
         {
           "tag": "v1.9.0",
@@ -1010,12 +1017,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 109,
+      "downloads": 111,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T02:25:31Z",
-          "downloads": 109
+          "downloads": 111
         }
       ],
       "issues": {
@@ -1037,12 +1044,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 57,
+      "downloads": 63,
       "versions": [
         {
           "tag": "v0.1.1-beta",
           "date": "2026-12-22T09:27:05Z",
-          "downloads": 4
+          "downloads": 10
         },
         {
           "tag": "v0.1.0-beta",

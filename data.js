@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-23T10:00:38.856Z",
-  "total": 30075,
+  "updated": "2026-12-23T10:25:17.588Z",
+  "total": 30132,
   "mods": {
     "playtime": {
       "tag": "v0.52.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4555,
+      "downloads": 4562,
       "versions": [
         {
           "tag": "v0.52.0-beta",
           "date": "2026-12-23T03:38:34Z",
-          "downloads": 111
+          "downloads": 118
         },
         {
           "tag": "v0.51.2-beta",
@@ -272,12 +272,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 12177,
+      "downloads": 12205,
       "versions": [
         {
           "tag": "v0.7.4-beta",
           "date": "2026-12-23T07:10:42Z",
-          "downloads": 152
+          "downloads": 180
         },
         {
           "tag": "v0.7.3-beta",
@@ -434,7 +434,7 @@ window.MOD_DATA = {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
           "downloads": 15,
-          "updates": 191
+          "updates": 196
         },
         {
           "tag": "v1.1.1",
@@ -546,12 +546,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 843,
+      "downloads": 846,
       "versions": [
         {
           "tag": "v0.6.0-beta",
           "date": "2026-12-23T03:45:39Z",
-          "downloads": 37
+          "downloads": 40
         },
         {
           "tag": "v0.5.1-beta",
@@ -611,24 +611,29 @@ window.MOD_DATA = {
       }
     },
     "recap": {
-      "tag": "v1.3.0",
-      "date": "2026-12-22T05:44:04Z",
-      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v1.3.0/fm27-season-recap-kr-v1.3.0-release.zip",
-      "size": 5115451,
-      "file": "fm27-season-recap-kr-v1.3.0-release.zip",
+      "tag": "v1.4.0",
+      "date": "2026-12-23T10:24:45Z",
+      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v1.4.0/fm27-season-recap-kr-v1.4.0-release.zip",
+      "size": 6150460,
+      "file": "fm27-season-recap-kr-v1.4.0-release.zip",
       "notes": [
-        "결산을 열면 시즌을 다섯 장으로 정리한 '이야기'가 먼저 나옵니다.",
-        "기록실에 상대 전적, 홈 관중, 영입 성적표, 다음 시즌 숙제가 새로 나옵니다.",
-        "표지와 명장면에 남길 장면을 직접 고르고, 장면마다 한 줄 메모를 쓸 수 있습니다."
+        "이야기에 '평가'와 '억까' 장이 생겼습니다.",
+        "기록실에 '평가'와 '억까' 페이지가 생겼고, 대회 페이지에 공식전 합계가 나옵니다.",
+        "[글로 복사]를 누르면 시즌 성적이 글로 복사됩니다."
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2521,
+      "downloads": 2524,
       "versions": [
+        {
+          "tag": "v1.4.0",
+          "date": "2026-12-23T10:24:45Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.3.0",
           "date": "2026-12-22T05:44:04Z",
-          "downloads": 208
+          "downloads": 211
         },
         {
           "tag": "v1.2.0",
@@ -760,12 +765,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2575,
+      "downloads": 2585,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-23T00:49:19Z",
-          "downloads": 131
+          "downloads": 141
         },
         {
           "tag": "v0.7.0-beta",
@@ -857,12 +862,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5655,
+      "downloads": 5661,
       "versions": [
         {
           "tag": "v0.3.5-beta",
           "date": "2026-12-22T07:42:43Z",
-          "downloads": 609
+          "downloads": 615
         },
         {
           "tag": "v0.3.4-beta",

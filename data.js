@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-22T21:51:31.777Z",
-  "total": 29165,
+  "updated": "2026-12-23T00:50:30.305Z",
+  "total": 29283,
   "mods": {
     "playtime": {
       "tag": "v0.51.2-beta",
@@ -14,12 +14,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4397,
+      "downloads": 4421,
       "versions": [
         {
           "tag": "v0.51.2-beta",
           "date": "2026-12-22T13:56:26Z",
-          "downloads": 86
+          "downloads": 110
         },
         {
           "tag": "v0.51.1-beta",
@@ -266,12 +266,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 11794,
+      "downloads": 11843,
       "versions": [
         {
           "tag": "v0.7.3-beta",
           "date": "2026-12-22T14:15:03Z",
-          "downloads": 223
+          "downloads": 272
         },
         {
           "tag": "v0.7.2-beta",
@@ -417,13 +417,13 @@ window.MOD_DATA = {
         "New [Easy] settings: choose positions, age and money to spend, and today's players follow them"
       ],
       "roadmap": [],
-      "downloads": 475,
+      "downloads": 476,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
-          "downloads": 10,
-          "updates": 149
+          "downloads": 11,
+          "updates": 156
         },
         {
           "tag": "v1.1.1",
@@ -606,12 +606,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2489,
+      "downloads": 2495,
       "versions": [
         {
           "tag": "v1.3.0",
           "date": "2026-12-22T05:44:04Z",
-          "downloads": 176
+          "downloads": 182
         },
         {
           "tag": "v1.2.0",
@@ -731,20 +731,25 @@ window.MOD_DATA = {
       }
     },
     "loan": {
-      "tag": "v0.7.0-beta",
-      "date": "2026-12-19T02:19:41Z",
-      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.7.0-beta/MOTTA-FM27-LoanFit-v0.7.0-beta.zip",
-      "size": 1408549,
-      "file": "MOTTA-FM27-LoanFit-v0.7.0-beta.zip",
+      "tag": "v0.8.0-beta",
+      "date": "2026-12-23T00:49:19Z",
+      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.8.0-beta/MOTTA-FM27-LoanFit-v0.8.0-beta.zip",
+      "size": 1422092,
+      "file": "MOTTA-FM27-LoanFit-v0.8.0-beta.zip",
       "notes": [
-        "'보낼 선수' 목록과 구단 비교에 이름 검색 칸이 생겼어요. 글자를 치는 동안에는 게임 단축키가 눌리지 않아요",
-        "임대 간 선수 탭에서 '약속보다 적음'을 누르면 약속보다 적게 뛰는 선수만 볼 수 있어요",
-        "조건 비교에서 '남은 구단 모두 읽기'를 누르면 아직 안 읽은 제의를 차례로 읽어요"
+        "화면을 읽기 쉽게 바꿨어요. 창과 글자를 키우고, 판정은 색으로, 까닭은 한 줄에 하나씩 보여 줘요",
+        "'사용법' 탭이 생겼어요. 어떤 기능이 있고 언제 쓰면 좋은지 한 화면에서 볼 수 있어요",
+        "임대 간 선수가 전에 본 뒤로 몇 경기를 더 뛰었는지, 출전이 좋아졌는지 나빠졌는지 알려 줘요"
       ],
       "notesEn": [],
       "roadmap": [],
       "downloads": 2444,
       "versions": [
+        {
+          "tag": "v0.8.0-beta",
+          "date": "2026-12-23T00:49:19Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.7.0-beta",
           "date": "2026-12-19T02:19:41Z",
@@ -835,12 +840,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5523,
+      "downloads": 5558,
       "versions": [
         {
           "tag": "v0.3.5-beta",
           "date": "2026-12-22T07:42:43Z",
-          "downloads": 477
+          "downloads": 512
         },
         {
           "tag": "v0.3.4-beta",
@@ -936,12 +941,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 433,
+      "downloads": 435,
       "versions": [
         {
           "tag": "v1.9.1",
           "date": "2026-12-21T10:11:08Z",
-          "downloads": 39
+          "downloads": 41
         },
         {
           "tag": "v1.9.0",
@@ -1055,12 +1060,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 89,
+      "downloads": 90,
       "versions": [
         {
           "tag": "v0.1.1-beta",
           "date": "2026-12-22T09:27:05Z",
-          "downloads": 36
+          "downloads": 37
         },
         {
           "tag": "v0.1.0-beta",

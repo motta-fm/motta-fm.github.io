@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-23T03:39:21.171Z",
-  "total": 29456,
+  "updated": "2026-12-23T03:46:38.680Z",
+  "total": 29472,
   "mods": {
     "playtime": {
       "tag": "v0.52.0-beta",
@@ -15,7 +15,7 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4442,
+      "downloads": 4444,
       "versions": [
         {
           "tag": "v0.52.0-beta",
@@ -25,7 +25,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.51.2-beta",
           "date": "2026-12-22T13:56:26Z",
-          "downloads": 131
+          "downloads": 133
         },
         {
           "tag": "v0.51.1-beta",
@@ -272,12 +272,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 11918,
+      "downloads": 11924,
       "versions": [
         {
           "tag": "v0.7.3-beta",
           "date": "2026-12-22T14:15:03Z",
-          "downloads": 347
+          "downloads": 353
         },
         {
           "tag": "v0.7.2-beta",
@@ -429,7 +429,7 @@ window.MOD_DATA = {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
           "downloads": 11,
-          "updates": 165
+          "updates": 166
         },
         {
           "tag": "v1.1.1",
@@ -529,19 +529,25 @@ window.MOD_DATA = {
       }
     },
     "hotline": {
-      "tag": "v0.5.1-beta",
-      "date": "2026-12-16T08:44:14Z",
-      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.5.1-beta/MOTTA-FM27-Hotline-v0.5.1-beta.zip",
-      "size": 1640870,
-      "file": "MOTTA-FM27-Hotline-v0.5.1-beta.zip",
+      "tag": "v0.6.0-beta",
+      "date": "2026-12-23T03:45:39Z",
+      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.6.0-beta/MOTTA-FM27-Hotline-v0.6.0-beta.zip",
+      "size": 1674083,
+      "file": "MOTTA-FM27-Hotline-v0.6.0-beta.zip",
       "notes": [
-        "아쉬운 점을 바로 남길 수 있어요: 이 카드와 휴대폰 관리 화면의 버튼을 누르면 홈페이지 창이 열려요",
-        "업데이트 카드가 휴대폰 뒤에 깔리거나, 카드를 누를 때 밑의 휴대폰 버튼이 눌릴 수 있던 것을 고쳤어요"
+        "처음 하는 분에게 세 쪽짜리 안내가 나와요. 도움말은 요구 화면의 ?에서 볼 수 있어요",
+        "기용·승점 요구 카드에 '지금 할 일'과 못 지키면 생기는 일이 나와요",
+        "시즌 첫 경기가 끝나면 구단주가 첫 요구를 보내요(못 지켜도 어김은 없어요)"
       ],
       "notesEn": [],
       "roadmap": [],
       "downloads": 806,
       "versions": [
+        {
+          "tag": "v0.6.0-beta",
+          "date": "2026-12-23T03:45:39Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.5.1-beta",
           "date": "2026-12-16T08:44:14Z",
@@ -749,12 +755,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2488,
+      "downloads": 2494,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-23T00:49:19Z",
-          "downloads": 44
+          "downloads": 50
         },
         {
           "tag": "v0.7.0-beta",
@@ -846,12 +852,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5578,
+      "downloads": 5580,
       "versions": [
         {
           "tag": "v0.3.5-beta",
           "date": "2026-12-22T07:42:43Z",
-          "downloads": 532
+          "downloads": 534
         },
         {
           "tag": "v0.3.4-beta",

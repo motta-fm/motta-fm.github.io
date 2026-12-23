@@ -3,7 +3,7 @@
  const copy = {
   playtime:["Playing Time & Squad Chat","Who needs minutes this weekend?","Ctrl + Shift + F4","BepInEx be.793+",
    ["Inbox reminders flag players who need more minutes.","Use fitness-based suggestions to rotate your squad.","Read the squad chat and private messages from unhappy players."],
-   ["Overview","Squad group chat","Rotation settings","Playing time review"]],
+   ["Overview","Squad group chat","Rotation settings","Playing time review","A player offers the manager a friendly bet","A scorer recalls the manager's advice","Team traditions that carry over to the next season"]],
   chore:["Training Assistant","New tactic? Set training and mentoring in one go.","Ctrl + Shift + F8","BepInEx be.788+ · Korean required",
    ["Assign roles and individual training to match your tactic.","Group two prospects with a veteran in the same position.","Automatically discard scouting recommendations below your chosen grade."],
    ["Individual roles","Mentoring groups","Scouting filters","Training progress","Workload after injury","Individual roles, extra large text","Mentoring groups, extra large text","Scouting filters, extra large text","Training progress, extra large text","Workload after injury, extra large text"]],

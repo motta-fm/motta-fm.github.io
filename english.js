@@ -27,8 +27,8 @@
    ["Adjust how missed cup matches affect playing time.","Set a grace period after injury or rest.","Extend the interval between contract requests. The effect is still being tested."],
    ["Overview","Preferences","Cup and contract settings","Test results"]],
   dof:["Director of Football","Hire the manager. Sign off on transfers. Run the club.","Ctrl + Shift + D","Paid In-Game Editor · BepInEx be.788+",
-   ["Review appointments, contracts and club policy.","Approve recruitment requests, scouting reports and commercial deals.","Negotiate budgets with the board and appoint a caretaker if needed."],
-   ["Overview","Match report","Transfer recommendation","Dismissal notice"],
+   ["Review appointments, contracts and club policy.","Approve recruitment requests, scouting reports and commercial deals.","Negotiate budgets with the board and appoint a caretaker if needed.","Build a career record season by season, and commit to a three-year plan the board reviews every year."],
+   ["Overview","Career record with finished seasons","The board asks for a three-year plan","A submitted plan with this season's progress","Match report","Transfer recommendation","Dismissal notice"],
    "Requires the paid In-Game Editor. Its use is recorded in your save. Optional AI news may incur extra charges if additional usage is enabled on your Claude account."],
   pk:["PK Tuner","Adjust how often each penalty type is taken and scored.","Ctrl + P","Windows · BepInEx be.788+",
    ["Set power shots, corners, low corners, regular shots and chips separately for penalties and shootouts. Set chip frequency to zero to disable Panenkas.","Apply your settings to all clubs, your team, your opponents or both teams in your matches.","Changes apply from the next penalty. You can restore the game defaults at any time."],
@@ -47,7 +47,7 @@
   advice:["v0.1.4-beta","Filtering runs only on the home and inbox screens to reduce delays."],
   loan:["v0.8.0-beta","A clearer layout with larger text, colour-coded verdicts and one reason per line.","A new guide tab shows what each feature does and when to use it.","Loaned players now show what has changed since you last looked."],
   complaint:["v0.3.1-beta","New feedback links and a fix for clicks passing through the update card."],
-  dof:["v1.8.1","Manager searches now include more foreign candidates and rank exact matches first."]
+  dof:["v1.10.0","New career record: your seasons and the players you signed.","Submit a three-year plan and have the board review it every year.","Fixed manager trust dropping when you had not changed the lineup.","Fixed inflated amounts when wages are shown per month or year."]
  };
  window.englishNotes=(m,d)=>{
   const [version,...notes]=releases[m.id]||[];

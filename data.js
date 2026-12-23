@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-23T07:24:19.715Z",
-  "total": 29788,
+  "updated": "2026-12-23T09:28:59.669Z",
+  "total": 30022,
   "mods": {
     "playtime": {
       "tag": "v0.52.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4509,
+      "downloads": 4548,
       "versions": [
         {
           "tag": "v0.52.0-beta",
           "date": "2026-12-23T03:38:34Z",
-          "downloads": 65
+          "downloads": 104
         },
         {
           "tag": "v0.51.2-beta",
@@ -272,17 +272,17 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 12039,
+      "downloads": 12148,
       "versions": [
         {
           "tag": "v0.7.4-beta",
           "date": "2026-12-23T07:10:42Z",
-          "downloads": 15
+          "downloads": 123
         },
         {
           "tag": "v0.7.3-beta",
           "date": "2026-12-22T14:15:03Z",
-          "downloads": 453
+          "downloads": 454
         },
         {
           "tag": "v0.7.2-beta",
@@ -428,13 +428,13 @@ window.MOD_DATA = {
         "New [Easy] settings: choose positions, age and money to spend, and today's players follow them"
       ],
       "roadmap": [],
-      "downloads": 477,
+      "downloads": 480,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
-          "downloads": 12,
-          "updates": 180
+          "downloads": 15,
+          "updates": 189
         },
         {
           "tag": "v1.1.1",
@@ -546,12 +546,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 829,
+      "downloads": 840,
       "versions": [
         {
           "tag": "v0.6.0-beta",
           "date": "2026-12-23T03:45:39Z",
-          "downloads": 23
+          "downloads": 34
         },
         {
           "tag": "v0.5.1-beta",
@@ -623,12 +623,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2513,
+      "downloads": 2520,
       "versions": [
         {
           "tag": "v1.3.0",
           "date": "2026-12-22T05:44:04Z",
-          "downloads": 200
+          "downloads": 207
         },
         {
           "tag": "v1.2.0",
@@ -723,12 +723,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 593,
+      "downloads": 595,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 249
+          "downloads": 251
         },
         {
           "tag": "v0.1.3-beta",
@@ -760,12 +760,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2540,
+      "downloads": 2571,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-23T00:49:19Z",
-          "downloads": 96
+          "downloads": 127
         },
         {
           "tag": "v0.7.0-beta",
@@ -857,12 +857,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5624,
+      "downloads": 5650,
       "versions": [
         {
           "tag": "v0.3.5-beta",
           "date": "2026-12-22T07:42:43Z",
-          "downloads": 578
+          "downloads": 604
         },
         {
           "tag": "v0.3.4-beta",
@@ -947,19 +947,25 @@ window.MOD_DATA = {
       }
     },
     "dof": {
-      "tag": "v1.9.1",
-      "date": "2026-12-21T10:11:08Z",
-      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.9.1/MOTTA-FM27-DirectorOfFootball-v1.9.1.zip",
-      "size": 3202166,
-      "file": "MOTTA-FM27-DirectorOfFootball-v1.9.1.zip",
+      "tag": "v1.10.0",
+      "date": "2026-12-23T09:27:27Z",
+      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.10.0/MOTTA-FM27-DirectorOfFootball-v1.10.0.zip",
+      "size": 3239943,
+      "file": "MOTTA-FM27-DirectorOfFootball-v1.10.0.zip",
       "notes": [
-        "업데이트 알림 스위치가 이 모드의 카드만 끄고 켭니다.",
-        "전에 알림을 꺼 두었다면 꺼진 그대로 이어집니다"
+        "단장실에 '경력'이 생겼습니다.",
+        "이사회에 3년 계획을 내고 해마다 평가받습니다.",
+        "선발에 손대지 않았는데 바꾼 것으로 세어 감독 신뢰도가 깎일 때가 있던 것을 고쳤습니다"
       ],
       "notesEn": [],
       "roadmap": [],
       "downloads": 435,
       "versions": [
+        {
+          "tag": "v1.10.0",
+          "date": "2026-12-23T09:27:27Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.9.1",
           "date": "2026-12-21T10:11:08Z",
@@ -1050,12 +1056,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 125,
+      "downloads": 127,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T02:25:31Z",
-          "downloads": 125
+          "downloads": 127
         }
       ],
       "issues": {
@@ -1077,12 +1083,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 104,
+      "downloads": 108,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-23T05:44:13Z",
-          "downloads": 11
+          "downloads": 15
         },
         {
           "tag": "v0.1.1-beta",

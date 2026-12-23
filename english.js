@@ -22,7 +22,7 @@
    ["Inbox after filtering"]],
   loan:["Loan Playing Time","Will he start there or warm the bench?","Ctrl + Shift + L","BepInEx be.788+ · Tested in Korean",
    ["Compare the player with potential teammates in the same position.","See whether a starting spot is likely, contested or at risk.","Check whether players already on loan are getting their promised minutes."],
-   ["Overview","Offer details","Actual minutes","Depth chart"]],
+   ["Overview","Starting chances and depth chart","Offer details","Club comparison","Promised and actual minutes","Quick guide"]],
   complaint:["Player Requests","Rotate for the cup and ease injured players back in.","Ctrl + Shift + B","Windows · BepInEx be.788+",
    ["Adjust how missed cup matches affect playing time.","Set a grace period after injury or rest.","Extend the interval between contract requests. The effect is still being tested."],
    ["Overview","Preferences","Cup and contract settings","Test results"]],
@@ -45,7 +45,7 @@
   hotline:["v0.5.1-beta","Send feedback from the phone settings or update card.","Fixed overlapping controls on the phone."],
   recap:["v1.3.0","The recap now opens with a five-page story of your season. The existing pages are under Records.","New records: head-to-head results, home crowds, how signings performed and next season’s to-do list."],
   advice:["v0.1.4-beta","Filtering runs only on the home and inbox screens to reduce delays."],
-  loan:["v0.6.0-beta","Compare offers side by side, including playing time, wage splits and fees.","Keep the same player selected across tabs."],
+  loan:["v0.8.0-beta","A clearer layout with larger text, colour-coded verdicts and one reason per line.","A new guide tab shows what each feature does and when to use it.","Loaned players now show what has changed since you last looked."],
   complaint:["v0.3.1-beta","New feedback links and a fix for clicks passing through the update card."],
   dof:["v1.8.1","Manager searches now include more foreign candidates and rank exact matches first."]
  };

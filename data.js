@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-23T05:45:29.127Z",
-  "total": 29636,
+  "updated": "2026-12-23T07:11:48.549Z",
+  "total": 29756,
   "mods": {
     "playtime": {
       "tag": "v0.52.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4486,
+      "downloads": 4505,
       "versions": [
         {
           "tag": "v0.52.0-beta",
           "date": "2026-12-23T03:38:34Z",
-          "downloads": 42
+          "downloads": 61
         },
         {
           "tag": "v0.51.2-beta",
@@ -260,24 +260,29 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.7.3-beta",
-      "date": "2026-12-22T14:15:03Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.7.3-beta/MOTTA-FM27-ChoreButler-v0.7.3-beta.zip",
-      "size": 1555747,
-      "file": "MOTTA-FM27-ChoreButler-v0.7.3-beta.zip",
+      "tag": "v0.7.4-beta",
+      "date": "2026-12-23T07:10:42Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.7.4-beta/MOTTA-FM27-ChoreButler-v0.7.4-beta.zip",
+      "size": 1558460,
+      "file": "MOTTA-FM27-ChoreButler-v0.7.4-beta.zip",
       "notes": [
-        "설정 탭에 '글자 크기'가 생겼어요. 작게 · 보통 · 크게 · 아주 크게 가운데 골라요",
-        "'작게'는 창과 칸은 그대로 두고 글자만 줄여요. '크게'와 '아주 크게'는 창도 함께 커져요",
-        "선수 이름 칸을 넓혔어요. '멀티'나 '불만 주의'가 붙은 긴 이름이 전보다 더 많이 보여요"
+        "모드 창에서 선수 이름을 우클릭한 뒤 창을 좌클릭하면 게임이 꺼질 수 있던 문제를 고쳤어요",
+        "저장하지 않고 세이브를 다시 열면 [자동화 하기]가 여러 선수를 건너뛰던 문제를 고쳤어요",
+        "전에 건너뛴 선수는, 직접 정한 훈련이 아니면 [모드가 맞추게] 뒤 [자동화 하기]를 눌러 주세요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 11984,
+      "downloads": 12024,
       "versions": [
+        {
+          "tag": "v0.7.4-beta",
+          "date": "2026-12-23T07:10:42Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.7.3-beta",
           "date": "2026-12-22T14:15:03Z",
-          "downloads": 413
+          "downloads": 453
         },
         {
           "tag": "v0.7.2-beta",
@@ -429,7 +434,7 @@ window.MOD_DATA = {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
           "downloads": 12,
-          "updates": 171
+          "updates": 179
         },
         {
           "tag": "v1.1.1",
@@ -541,12 +546,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 819,
+      "downloads": 826,
       "versions": [
         {
           "tag": "v0.6.0-beta",
           "date": "2026-12-23T03:45:39Z",
-          "downloads": 13
+          "downloads": 20
         },
         {
           "tag": "v0.5.1-beta",
@@ -618,12 +623,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2510,
+      "downloads": 2513,
       "versions": [
         {
           "tag": "v1.3.0",
           "date": "2026-12-22T05:44:04Z",
-          "downloads": 197
+          "downloads": 200
         },
         {
           "tag": "v1.2.0",
@@ -718,12 +723,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 592,
+      "downloads": 593,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 248
+          "downloads": 249
         },
         {
           "tag": "v0.1.3-beta",
@@ -755,12 +760,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2518,
+      "downloads": 2536,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-23T00:49:19Z",
-          "downloads": 74
+          "downloads": 92
         },
         {
           "tag": "v0.7.0-beta",
@@ -852,12 +857,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5598,
+      "downloads": 5622,
       "versions": [
         {
           "tag": "v0.3.5-beta",
           "date": "2026-12-22T07:42:43Z",
-          "downloads": 552
+          "downloads": 576
         },
         {
           "tag": "v0.3.4-beta",
@@ -1045,12 +1050,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 124,
+      "downloads": 125,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T02:25:31Z",
-          "downloads": 124
+          "downloads": 125
         }
       ],
       "issues": {
@@ -1072,12 +1077,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 93,
+      "downloads": 100,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-23T05:44:13Z",
-          "downloads": 0
+          "downloads": 7
         },
         {
           "tag": "v0.1.1-beta",

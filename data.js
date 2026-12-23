@@ -1,25 +1,31 @@
 window.MOD_DATA = {
-  "updated": "2026-12-23T01:23:27.038Z",
-  "total": 29327,
+  "updated": "2026-12-23T03:39:21.171Z",
+  "total": 29456,
   "mods": {
     "playtime": {
-      "tag": "v0.51.2-beta",
-      "date": "2026-12-22T13:56:26Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.51.2-beta/MOTTA-FM27-PlaytimeChat-v0.51.2-beta.zip",
-      "size": 2364876,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.51.2-beta.zip",
+      "tag": "v0.52.0-beta",
+      "date": "2026-12-23T03:38:34Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.52.0-beta/MOTTA-FM27-PlaytimeChat-v0.52.0-beta.zip",
+      "size": 2457970,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.52.0-beta.zip",
       "notes": [
-        "아래쪽 방을 눌러도 왼쪽 방 목록이 맨 위로 올라가지 않아요. 보던 자리에 그대로 있어요",
-        "단톡방을 열어 둔 채 새 글이 와도 목록 자리가 그대로예요"
+        "선수들이 몇 경기에 걸쳐 벌칙 내기를 해요. 진 선수는 커피나 노래 같은 벌칙을 해요",
+        "선수가 감독님께 내기를 걸기도 해요. 거절하거나 답하지 않아도 불이익이 없어요",
+        "벌칙은 봐주기, 대신하기, 두 배 걸기로 이어지기도 해요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4426,
+      "downloads": 4442,
       "versions": [
+        {
+          "tag": "v0.52.0-beta",
+          "date": "2026-12-23T03:38:34Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.51.2-beta",
           "date": "2026-12-22T13:56:26Z",
-          "downloads": 115
+          "downloads": 131
         },
         {
           "tag": "v0.51.1-beta",
@@ -266,12 +272,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 11862,
+      "downloads": 11918,
       "versions": [
         {
           "tag": "v0.7.3-beta",
           "date": "2026-12-22T14:15:03Z",
-          "downloads": 291
+          "downloads": 347
         },
         {
           "tag": "v0.7.2-beta",
@@ -423,7 +429,7 @@ window.MOD_DATA = {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
           "downloads": 11,
-          "updates": 158
+          "updates": 165
         },
         {
           "tag": "v1.1.1",
@@ -534,12 +540,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 805,
+      "downloads": 806,
       "versions": [
         {
           "tag": "v0.5.1-beta",
           "date": "2026-12-16T08:44:14Z",
-          "downloads": 188
+          "downloads": 189
         },
         {
           "tag": "v0.5.0-beta",
@@ -606,12 +612,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2498,
+      "downloads": 2505,
       "versions": [
         {
           "tag": "v1.3.0",
           "date": "2026-12-22T05:44:04Z",
-          "downloads": 185
+          "downloads": 192
         },
         {
           "tag": "v1.2.0",
@@ -743,12 +749,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2455,
+      "downloads": 2488,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-23T00:49:19Z",
-          "downloads": 11
+          "downloads": 44
         },
         {
           "tag": "v0.7.0-beta",
@@ -840,12 +846,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5563,
+      "downloads": 5578,
       "versions": [
         {
           "tag": "v0.3.5-beta",
           "date": "2026-12-22T07:42:43Z",
-          "downloads": 517
+          "downloads": 532
         },
         {
           "tag": "v0.3.4-beta",
@@ -1060,12 +1066,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 91,
+      "downloads": 92,
       "versions": [
         {
           "tag": "v0.1.1-beta",
           "date": "2026-12-22T09:27:05Z",
-          "downloads": 38
+          "downloads": 39
         },
         {
           "tag": "v0.1.0-beta",

@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-23T04:03:31.787Z",
-  "total": 29498,
+  "updated": "2026-12-23T05:45:29.127Z",
+  "total": 29636,
   "mods": {
     "playtime": {
       "tag": "v0.52.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4454,
+      "downloads": 4486,
       "versions": [
         {
           "tag": "v0.52.0-beta",
           "date": "2026-12-23T03:38:34Z",
-          "downloads": 10
+          "downloads": 42
         },
         {
           "tag": "v0.51.2-beta",
@@ -272,12 +272,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 11931,
+      "downloads": 11984,
       "versions": [
         {
           "tag": "v0.7.3-beta",
           "date": "2026-12-22T14:15:03Z",
-          "downloads": 360
+          "downloads": 413
         },
         {
           "tag": "v0.7.2-beta",
@@ -423,13 +423,13 @@ window.MOD_DATA = {
         "New [Easy] settings: choose positions, age and money to spend, and today's players follow them"
       ],
       "roadmap": [],
-      "downloads": 476,
+      "downloads": 477,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
-          "downloads": 11,
-          "updates": 167
+          "downloads": 12,
+          "updates": 171
         },
         {
           "tag": "v1.1.1",
@@ -541,12 +541,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 812,
+      "downloads": 819,
       "versions": [
         {
           "tag": "v0.6.0-beta",
           "date": "2026-12-23T03:45:39Z",
-          "downloads": 6
+          "downloads": 13
         },
         {
           "tag": "v0.5.1-beta",
@@ -618,12 +618,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2507,
+      "downloads": 2510,
       "versions": [
         {
           "tag": "v1.3.0",
           "date": "2026-12-22T05:44:04Z",
-          "downloads": 194
+          "downloads": 197
         },
         {
           "tag": "v1.2.0",
@@ -755,12 +755,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2494,
+      "downloads": 2518,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-23T00:49:19Z",
-          "downloads": 50
+          "downloads": 74
         },
         {
           "tag": "v0.7.0-beta",
@@ -852,12 +852,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5581,
+      "downloads": 5598,
       "versions": [
         {
           "tag": "v0.3.5-beta",
           "date": "2026-12-22T07:42:43Z",
-          "downloads": 535
+          "downloads": 552
         },
         {
           "tag": "v0.3.4-beta",
@@ -1060,24 +1060,29 @@ window.MOD_DATA = {
       }
     },
     "truth": {
-      "tag": "v0.1.1-beta",
-      "date": "2026-12-22T09:27:05Z",
-      "url": "https://github.com/wakoop/fm27-truth-room-kr/releases/download/v0.1.1-beta/MOTTA-FM27-TruthRoom-v0.1.1-beta.zip",
-      "size": 84159779,
-      "file": "MOTTA-FM27-TruthRoom-v0.1.1-beta.zip",
+      "tag": "v0.2.0-beta",
+      "date": "2026-12-23T05:44:13Z",
+      "url": "https://github.com/wakoop/fm27-truth-room-kr/releases/download/v0.2.0-beta/MOTTA-FM27-TruthRoom-v0.2.0-beta.zip",
+      "size": 84192139,
+      "file": "MOTTA-FM27-TruthRoom-v0.2.0-beta.zip",
       "notes": [
-        "경기에 들어간 뒤에도 방이 열리던 문제를 고쳤어요",
-        "단축키를 눌러도 방을 열 수 없을 때 까닭을 알려 줘요(경기 중, 날짜 진행 중, 세이브를 불러오기 전)",
-        "게임이 패치되면 면담 결과를 넣을 자리를 스스로 다시 찾아요. 확실하지 않으면 방을 열지 않아요"
+        "면담이 끝나면 [각서 받기]로 선수에게 다음 경기 약속을 받을 수 있어요(심한 반발이면 쓰지 않아요)",
+        "선수가 다음에 뛴 경기 뒤에 각서를 지켰는지 한 번 알려 줘요",
+        "각서를 어긴 선수를 다시 부르면 그 각서를 들이밀 수 있어요. 선수는 변명을 해요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 92,
+      "downloads": 93,
       "versions": [
+        {
+          "tag": "v0.2.0-beta",
+          "date": "2026-12-23T05:44:13Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.1.1-beta",
           "date": "2026-12-22T09:27:05Z",
-          "downloads": 39
+          "downloads": 40
         },
         {
           "tag": "v0.1.0-beta",

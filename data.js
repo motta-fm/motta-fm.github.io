@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-24T14:29:25.250Z",
-  "total": 32054,
+  "updated": "2026-12-24T15:28:29.343Z",
+  "total": 32152,
   "mods": {
     "playtime": {
       "tag": "v0.52.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4763,
+      "downloads": 4772,
       "versions": [
         {
           "tag": "v0.52.0-beta",
           "date": "2026-12-23T03:38:34Z",
-          "downloads": 319
+          "downloads": 328
         },
         {
           "tag": "v0.51.2-beta",
@@ -272,12 +272,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 13111,
+      "downloads": 13162,
       "versions": [
         {
           "tag": "v0.7.5-beta",
           "date": "2026-12-24T08:34:49Z",
-          "downloads": 352
+          "downloads": 403
         },
         {
           "tag": "v0.7.4-beta",
@@ -433,13 +433,13 @@ window.MOD_DATA = {
         "New [Easy] settings: choose positions, age and money to spend, and today's players follow them"
       ],
       "roadmap": [],
-      "downloads": 494,
+      "downloads": 495,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
-          "downloads": 29,
-          "updates": 278
+          "downloads": 30,
+          "updates": 283
         },
         {
           "tag": "v1.1.1",
@@ -551,12 +551,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 908,
+      "downloads": 911,
       "versions": [
         {
           "tag": "v0.6.0-beta",
           "date": "2026-12-23T03:45:39Z",
-          "downloads": 102
+          "downloads": 105
         },
         {
           "tag": "v0.5.1-beta",
@@ -628,12 +628,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2757,
+      "downloads": 2762,
       "versions": [
         {
           "tag": "v1.4.0",
           "date": "2026-12-23T10:24:45Z",
-          "downloads": 233
+          "downloads": 238
         },
         {
           "tag": "v1.3.0",
@@ -733,12 +733,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 615,
+      "downloads": 616,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 271
+          "downloads": 272
         },
         {
           "tag": "v0.1.3-beta",
@@ -770,12 +770,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2760,
+      "downloads": 2766,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-23T00:49:19Z",
-          "downloads": 316
+          "downloads": 322
         },
         {
           "tag": "v0.7.0-beta",
@@ -867,12 +867,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5899,
+      "downloads": 5913,
       "versions": [
         {
           "tag": "v0.3.5-beta",
           "date": "2026-12-22T07:42:43Z",
-          "downloads": 853
+          "downloads": 867
         },
         {
           "tag": "v0.3.4-beta",
@@ -969,12 +969,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 463,
+      "downloads": 470,
       "versions": [
         {
           "tag": "v1.10.1",
           "date": "2026-12-24T14:28:48Z",
-          "downloads": 0
+          "downloads": 7
         },
         {
           "tag": "v1.10.0",
@@ -1086,24 +1086,29 @@ window.MOD_DATA = {
       }
     },
     "truth": {
-      "tag": "v0.2.0-beta",
-      "date": "2026-12-23T05:44:13Z",
-      "url": "https://github.com/wakoop/fm27-truth-room-kr/releases/download/v0.2.0-beta/MOTTA-FM27-TruthRoom-v0.2.0-beta.zip",
-      "size": 84192139,
-      "file": "MOTTA-FM27-TruthRoom-v0.2.0-beta.zip",
+      "tag": "v0.3.0-beta",
+      "date": "2026-12-24T15:27:27Z",
+      "url": "https://github.com/wakoop/fm27-truth-room-kr/releases/download/v0.3.0-beta/MOTTA-FM27-TruthRoom-v0.3.0-beta.zip",
+      "size": 89416361,
+      "file": "MOTTA-FM27-TruthRoom-v0.3.0-beta.zip",
       "notes": [
-        "면담이 끝나면 [각서 받기]로 선수에게 다음 경기 약속을 받을 수 있어요(심한 반발이면 쓰지 않아요)",
-        "선수가 다음에 뛴 경기 뒤에 각서를 지켰는지 한 번 알려 줘요",
-        "각서를 어긴 선수를 다시 부르면 그 각서를 들이밀 수 있어요. 선수는 변명을 해요"
+        "빠따로 때리면 맞는 장면이 나오고 헬멧에 금이 가요. 한 대 더 때리면 헬멧이 깨지고 붕대를 감아요",
+        "선수의 대답을 읽고 알맞은 말을 하면 각성하기 쉬워지고, 어긋난 말을 하면 어려워져요",
+        "못한 날 빠따가 거의 늘 통하던 것을 줄였어요. 이제 선수 성격에 따라 더 잘 통하는 방법이 달라요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 139,
+      "downloads": 140,
       "versions": [
+        {
+          "tag": "v0.3.0-beta",
+          "date": "2026-12-24T15:27:27Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-23T05:44:13Z",
-          "downloads": 46
+          "downloads": 47
         },
         {
           "tag": "v0.1.1-beta",

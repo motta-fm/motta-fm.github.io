@@ -59,6 +59,13 @@ dialog.rp::backdrop{background:rgba(0,0,0,.62)}
 .rp-hint{margin-top:10px;font-size:13.5px;color:var(--faint);display:flex;gap:10px;align-items:center;justify-content:space-between}
 .rp-hint span{min-width:0}
 
+.rp-when{margin-top:10px;font-size:14px;color:#F0D9A8}
+.rp-nofile{margin-top:8px;text-align:right}
+.rp-why{background:var(--cell);border:1px solid var(--line-strong);border-radius:8px;padding:14px}
+.rp-why-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:8px}
+.rp-why-h b{font-size:15px}
+.rp-why p{font-size:14px;color:#F0D9A8;margin-top:12px;line-height:1.55}
+
 .rp-chips{display:flex;flex-wrap:wrap;gap:8px}
 .rp-chip{position:relative;cursor:pointer}
 .rp-chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}

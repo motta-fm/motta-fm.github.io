@@ -173,9 +173,9 @@ const REPORT_URL = "https://motta-fm-report.motta-fm.workers.dev";
 window.REPORT_URL = REPORT_URL;
 let reportParts;
 const loadReport = () => reportParts || (reportParts = new Promise((ok, no) => {
-  const css = document.createElement("link"); css.rel = "stylesheet"; css.href = "report.css?v=club28"; document.head.appendChild(css);
+  const css = document.createElement("link"); css.rel = "stylesheet"; css.href = "report.css?v=log1"; document.head.appendChild(css);
   const add = (src, next) => { const s = document.createElement("script"); s.src = src; s.onload = next; s.onerror = () => { reportParts = null; no(); }; document.head.appendChild(s); };
-  add("report-core.js", () => add("report.js?v=club27", ok));
+  add("report-core.js", () => add("report.js?v=log1", ok));
 }));
 document.addEventListener("click", e => {
   const a = e.target.closest && e.target.closest("a[data-report]");

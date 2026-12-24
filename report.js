@@ -1,4 +1,5 @@
 // 홈페이지 제보 창 (A안: 로그 먼저). MottaReport.open("모드 id") 로 띄운다.
+// 버그 제보에는 로그나 진단 파일이 하나는 있어야 한다. 넣을 수 없으면 까닭을 고르게 하고, 그 까닭을 글 끝에 붙여 보낸다(2026-12-24).
 // 창 하나에 탭이 둘이다: 'bug' 버그 제보, 'idea' 아쉬운 점·바라는 점(글 한 칸만 꼭). open("모드 id", { topic: 'idea', version: '0.6.15' })
 // 모드 id 를 비우면(홈페이지 맨 위 버튼) 창 첫 칸에서 모드를 고르게 한다.
 // 필요한 것: report-core.js(이름 가리기·로그 읽기), report.css, window.MODS·OWNER(mods.js), window.REPORT_URL(접수 서버 주소).
@@ -97,13 +98,18 @@
     "그 밖에": "Other"
 };
   function label(k) { return english ? translations[k] || k : k; }
-  var ZIP_HINT = local('설치 ZIP을 푼 폴더의 Collect_Diagnostics.cmd를 실행하면 바탕화면에 진단 ZIP이 생깁니다. 그 ZIP도 넣어 주시면 더 빨리 찾습니다.', 'Run Collect_Diagnostics.cmd in the extracted folder. Review the diagnostic ZIP on your desktop before attaching it.');
+  // [아직 파일이 없을 때, 로그를 이미 넣었을 때]
+  var ZIP_HINT = [local('설치 ZIP을 푼 폴더의 Collect_Diagnostics.cmd를 실행하면 바탕화면에 진단 ZIP이 생깁니다. 로그 대신 이 ZIP을 넣어도 됩니다.', 'You can attach a diagnostic ZIP instead of the log. Run Collect_Diagnostics.cmd in the extracted folder, then review the ZIP on your desktop.'),
+    local('설치 ZIP을 푼 폴더의 Collect_Diagnostics.cmd를 실행하면 바탕화면에 진단 ZIP이 생깁니다. 그 ZIP도 넣어 주시면 더 빨리 찾습니다.', 'Run Collect_Diagnostics.cmd in the extracted folder. Review the diagnostic ZIP on your desktop before attaching it.')];
   var DIAG = {
     playtime: ZIP_HINT, chore: ZIP_HINT, recap: ZIP_HINT, dof: ZIP_HINT,
-    transfer: local('창의 [설정] → [진단 저장]을 누르면 BepInEx\\TransferAlert\\diagnostics.txt가 생깁니다. 그 파일도 넣어 주시면 더 빨리 찾습니다.', 'Use Settings → Save diagnostics and attach BepInEx\\TransferAlert\\diagnostics.txt after reviewing it.')
+    transfer: [local('창의 [설정] → [진단 저장]을 누르면 BepInEx\\TransferAlert\\diagnostics.txt가 생깁니다. 로그 대신 이 파일을 넣어도 됩니다.', 'You can attach BepInEx\\TransferAlert\\diagnostics.txt instead of the log. Create it with Settings → Save diagnostics.'),
+      local('창의 [설정] → [진단 저장]을 누르면 BepInEx\\TransferAlert\\diagnostics.txt가 생깁니다. 그 파일도 넣어 주시면 더 빨리 찾습니다.', 'Use Settings → Save diagnostics and attach BepInEx\\TransferAlert\\diagnostics.txt after reviewing it.')]
   };
   // 아쉬운 점의 종류(안 골라도 된다)
   var IDEAS = ['쓰기 불편함', '있었으면 하는 기능', '쓰다가 지움', '그 밖에'];
+  // 로그를 넣을 수 없는 까닭. 앞의 한국어가 제보에 적힌다.
+  var NO_FILE = [['지금 휴대폰이에요', "I'm on my phone"], ['파일을 못 찾겠어요', "I can't find the file"], ['게임을 다시 켜서 로그가 바뀌었어요', 'I restarted the game and the log was replaced'], ['그 밖에', 'Other']];
   var EDITIONS = [['steam', 'Steam'], ['gamepass', local('게임패스', 'Game Pass')], ['mac', local('맥', 'Mac')]];
 
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
@@ -111,7 +117,7 @@
   var modOf = function (id) { return (window.MODS || []).filter(function (m) { return m.id === id; })[0]; };
 
   var dlg, S;
-  function fresh(mod) { return { choose: false, topic: 'bug', version: '', idea: '', mod: mod, kind: '', log: null, diag: null, shot: null, sending: false }; }
+  function fresh(mod) { return { choose: false, topic: 'bug', version: '', idea: '', mod: mod, kind: '', log: null, diag: null, shot: null, noFile: false, why: '', reading: 0, sending: false }; }
   var q = function (sel) { return dlg.querySelector(sel); };
 
   function build() {
@@ -135,12 +141,13 @@
           (window.MODS || []).map(function (m) { return '<label class="rp-chip"><input type="radio" name="rpMod" value="' + esc(m.id) + '"><span>' + esc(m.name) + '</span></label>'; }).join('') +
         '</div></fieldset>' +
         '<div class="rp-f" data-for="bug">' +
-          local('<div class="rp-l"><span>로그 파일</span><small data-log-side>넣으면 나머지를 알아서 채웁니다</small></div>', '<div class="rp-l"><span>Log file</span><small data-log-side>Attach to fill in details</small></div>') +
+          local('<div class="rp-l"><span>로그 파일<i class="rp-need" data-log-need>꼭</i></span><small data-log-side>이 파일이 있어야 원인을 찾습니다</small></div>', '<div class="rp-l"><span>Log file<i class="rp-need" data-log-need>Required</i></span><small data-log-side>Needed to find the cause</small></div>') +
           '<div data-log-empty>' +
             local('<div class="rp-drop" data-zone="log" role="button" tabindex="0" aria-label="로그 파일 고르기">', '<div class="rp-drop" data-zone="log" role="button" tabindex="0" aria-label="Choose a log">') +
-              local('<b>LogOutput.log를 여기에 끌어다 놓으세요</b><span>또는 눌러서 고르기 · 게임을 끈 직후의 파일이 가장 좋습니다</span>', '<b>Drop LogOutput.log here</b><span>Or click to select a file after closing FM27</span>') +
+              local('<b>LogOutput.log를 여기에 끌어다 놓으세요</b><span>또는 눌러서 고르기</span>', '<b>Drop LogOutput.log here</b><span>Or click to select a file</span>') +
               local('<div class="rp-path" data-nopick><code>(게임 폴더)\\BepInEx\\LogOutput.log</code><button type="button" class="rp-mini" data-how aria-expanded="false">폴더 여는 법</button></div>', '<div class="rp-path" data-nopick><code>(game folder)\\BepInEx\\LogOutput.log</code><button type="button" class="rp-mini" data-how aria-expanded="false">Find this folder</button></div>') +
             '</div>' +
+            local('<p class="rp-when">게임을 다시 켜면 로그가 새로 써집니다. 문제가 생긴 뒤 다시 켜기 전에 넣어 주세요.</p>', '<p class="rp-when">Starting the game again replaces the log. Attach it before you restart.</p>') +
             '<div class="rp-how" data-howbox hidden><dl>' +
               local('<dt>Steam</dt><dd>라이브러리에서 Football Manager 27을 오른쪽 클릭 → 관리 → 로컬 파일 보기. 열린 폴더의 <code>BepInEx</code> 안에 있습니다.</dd>', '<dt>Steam</dt><dd>Right-click FM27 in your library → Manage → Browse local files. Open <code>BepInEx</code> </dd>') +
               local('<dt>게임패스</dt><dd><code>XboxGames\\Football Manager 27\\Content\\BepInEx</code> 안에 있습니다. 보통 C 드라이브입니다.</dd>', '<dt>Game Pass</dt><dd><code>XboxGames\\Football Manager 27\\Content\\BepInEx</code> Usually on drive C.</dd>') +
@@ -150,6 +157,13 @@
           '<div data-log-full hidden></div>' +
           '<div data-diag-full hidden></div>' +
           local('<p class="rp-hint" data-diag-hint hidden><span data-diag-text></span><button type="button" class="rp-mini" data-pickfile="log">파일 고르기</button></p>', '<p class="rp-hint" data-diag-hint hidden><span data-diag-text></span><button type="button" class="rp-mini" data-pickfile="log">Choose file</button></p>') +
+          '<p class="rp-nofile" data-nofile-open><button type="button" class="rp-take" data-nofile="1">' + local('파일을 넣을 수 없어요', "I can't attach a file") + '</button></p>' +
+          '<div class="rp-why" data-whybox hidden><div class="rp-why-h"><b id="rpWhyName">' + local('왜 넣을 수 없나요?', "Why can't you attach it?") + '</b><button type="button" class="rp-take" data-nofile="">' + local('파일 넣기', 'Attach a file') + '</button></div>' +
+            '<div class="rp-chips" role="radiogroup" aria-labelledby="rpWhyName">' +
+              NO_FILE.map(function (w) { return '<label class="rp-chip"><input type="radio" name="rpWhy" value="' + w[0] + '"><span>' + local(w[0], w[1]) + '</span></label>'; }).join('') +
+            '</div>' +
+            local('<p>로그가 없으면 원인을 못 찾을 수도 있습니다. 아래 ‘더 알려 주기’에 이메일을 적어 주시면 필요할 때 여쭤보겠습니다.</p>', '<p>Without a log, we may not find the cause. Add your email under ‘More details’ so we can ask if needed.</p>') +
+          '</div>' +
           '<input type="file" data-file="log" accept=".log,.txt,.zip" multiple hidden>' +
         '</div>' +
 
@@ -198,7 +212,7 @@
       if (z && e.target === z && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); pick(z.dataset.zone); }
     });
     dlg.addEventListener('change', onChange);
-    dlg.addEventListener('input', function (e) { if (e.target.id === 'rpText' || e.target.id === 'rpEmail') { e.target.classList.remove('rp-bad'); paintSend(); } });
+    dlg.addEventListener('input', function (e) { if (e.target.id === 'rpText' || e.target.id === 'rpEmail') { if (e.target.classList.contains('rp-bad')) { e.target.classList.remove('rp-bad'); showErr(''); } paintSend(); } });
     dlg.addEventListener('paste', function (e) {
       var items = (e.clipboardData && e.clipboardData.files) || [];
       var imgs = [].filter.call(items, function (f) { return /^image\//.test(f.type); });
@@ -243,6 +257,14 @@
       paintFiles(); paintSend();
       return;
     }
+    var nf = t.closest('[data-nofile]');
+    if (nf) {
+      S.noFile = !!nf.dataset.nofile;
+      showErr('');
+      paintFiles(); paintSend();
+      (S.noFile ? q('input[name="rpWhy"]') : q('[data-zone="log"]')).focus();
+      return;
+    }
     var z = t.closest('[data-zone]');
     if (z && !t.closest('[data-nopick]')) pick(z.dataset.zone);
   }
@@ -253,6 +275,7 @@
     if (t.matches('[data-file]')) { if (t.files && t.files.length) take(t.files); t.value = ''; return; }
     if (t.name === 'rpMod') { setMod(t.value); showErr(''); return; }
     if (t.name === 'rpIdea') { S.idea = t.value; return; }
+    if (t.name === 'rpWhy') { S.why = t.value; paintSend(); showErr(''); return; }
     if (t.name === 'rpKind') { S.kind = t.value; paintSend(); showErr(''); }
   }
 
@@ -264,7 +287,8 @@
     if (S.sending) return;
     // 먼저 따로 담아 둔다. 고르는 칸을 비우거나 끌어다 놓기가 끝나면 원래 목록은 비어 버린다.
     fileList = [].slice.call(fileList);
-    var problems = [];
+    var problems = [], mine = S, topic = S.topic;
+    mine.reading++; paintSend(); // 다 읽기 전에 보내면 파일도 까닭도 빠진다
     for (var i = 0; i < fileList.length; i++) {
       var f = fileList[i];
       try {
@@ -275,11 +299,13 @@
         else await takeText(f);
       } catch (err) { problems.push(err.message || local('파일을 읽지 못했습니다.', 'Could not read file.')); }
     }
+    mine.reading--;
     paintFiles(); paintSend();
-    showErr(problems.join(' '));
+    if (mine === S && topic === S.topic) showErr(problems.join(' ')); // 읽는 사이 다른 탭으로 갔으면 거기에 띄우지 않는다
   }
 
   async function takeText(f) {
+    if (!f.size) throw new Error(f.name + local(': 빈 파일입니다. 다른 파일을 넣어 주세요.', ' — Empty file. Choose another file.'));
     if (f.size > 200 * MB) throw new Error(f.name + local(': 파일이 너무 큽니다.', ' — File too large.'));
     var raw = await f.text();
     if (raw.slice(0, 2000).indexOf('\u0000') !== -1) throw new Error(f.name + local(': 받을 수 없는 파일입니다. LogOutput.log, 진단 파일, 그림만 넣어 주세요.', ' — Choose LogOutput.log, diagnostics or an image.'));
@@ -351,10 +377,15 @@
   function paintFiles() {
     var m = modOf(S.mod);
     // 로그
-    q('[data-log-empty]').hidden = !!S.log;
+    var has = !!(S.log || S.diag);
+    if (has) S.noFile = false; // 까닭을 고르다가 파일을 넣으면 그 파일로 보낸다
+    q('[data-log-empty]').hidden = !!S.log || S.noFile;
+    q('[data-nofile-open]').hidden = has || S.noFile;
+    q('[data-whybox]').hidden = !S.noFile;
     var full = q('[data-log-full]');
     full.hidden = !S.log;
-    q('[data-log-side]').hidden = !!S.log;
+    q('[data-log-side]').hidden = has || S.noFile;
+    q('[data-log-need]').hidden = !!S.diag && !S.log; // 진단 파일이 있으면 비어 있는 로그 칸은 안 채워도 된다
     if (S.log) {
       var L = S.log, info = L.info, mine = m && Core.findMod(info.plugins, S.mod);
       var others = info.plugins.filter(function (p) { return p !== mine; });
@@ -362,7 +393,7 @@
       if (info.isBepInExLog) {
         html += local('<div class="rp-read"><h4>로그에서 읽은 것</h4><dl>', '<div class="rp-read"><h4>Log summary</h4><dl>') +
           local('<dt>모드 버전</dt><dd>', '<dt>Mod version</dt><dd>') + (mine ? esc(m.name + ' ' + mine.version) : m ? local('이 로그에는 없습니다', 'Missing from log') : local('모드를 고르면 나옵니다', 'Choose a mod')) + '</dd>' +
-          '<dt>BepInEx</dt><dd>' + esc([info.bepinex || local('모름', 'Unknown'), info.platform].filter(Boolean).join(' · ')) + '</dd>' +
+          '<dt>BepInEx</dt><dd>' + esc([info.bepinex || local('모름', 'Unknown'), english ? { '윈도우': 'Windows', '맥': 'Mac', '리눅스': 'Linux' }[info.platform] || info.platform : info.platform].filter(Boolean).join(' · ')) + '</dd>' +
           local('<dt>같이 쓰는 모드</dt><dd>', '<dt>Other mods</dt><dd>') + (others.length ? others.length + local('개 (', ' (') + esc(others.slice(0, 2).map(function (p) { return p.name + ' ' + p.version; }).join(', ')) + (others.length > 2 ? ' …' : '') + ')' : local('없음', 'None')) + '</dd>' +
           '</dl></div>';
         if (m && !mine) html += local('<p class="rp-note">이 로그에는 ', '<p class="rp-note">No startup entry for ') + esc(m.name) + local('이(가) 켜진 기록이 없습니다. 다른 게임 폴더의 로그이거나 모드가 설치되지 않았을 수 있습니다. 그래도 보낼 수 있습니다.</p>', '. Check the game folder and mod installation. You can still send this report.</p>');
@@ -376,8 +407,8 @@
     d.hidden = !S.diag;
     d.innerHTML = S.diag ? fileRow('diag', S.diag.name, local('진단 파일 · ', 'Diagnostics · ') + kb(S.diag.bytes) + maskNote(S.diag.masked)) : '';
     var hint = q('[data-diag-hint]');
-    hint.hidden = !DIAG[S.mod] || !!S.diag;
-    q('[data-diag-text]').textContent = DIAG[S.mod] || '';
+    hint.hidden = !DIAG[S.mod] || !!S.diag || S.noFile;
+    q('[data-diag-text]').textContent = DIAG[S.mod] ? DIAG[S.mod][S.log ? 1 : 0] : '';
     // 스크린샷
     q('[data-shot-empty]').hidden = !!S.shot;
     var sf = q('[data-shot-full]');
@@ -405,7 +436,7 @@
   function paintFoot() {
     var m = modOf(S.mod);
     q('[data-foot]').innerHTML = S.topic === 'idea' ? local('로그인 없이 보내고, 만든 사람만 봅니다.', 'No sign-in. Only the developer sees your submission.')
-      : local("'꼭' ", "Complete ") + (S.choose ? local('세', 'three') : local('두', 'two')) + local(' 칸을 채우면 보낼 수 있습니다.<br>로그인 없이 보내고, 만든 사람만 봅니다. ', '  required fields before sending.<br>No sign-in. Only the developer sees your submission. ') +
+      : local("'꼭' ", "Complete ") + (S.choose ? local('네', 'four') : local('세', 'three')) + local(' 칸을 채우면 보낼 수 있습니다.<br>로그인 없이 보내고, 만든 사람만 봅니다. ', '  required fields before sending.<br>No sign-in. Only the developer sees your submission. ') +
         (m ? '<a href="https://github.com/' + esc(window.OWNER) + '/' + esc(m.repo) + local('/issues/new/choose" target="_blank" rel="noopener">GitHub에 쓰기</a>', '/issues/new/choose" target="_blank" rel="noopener">Post on GitHub</a>') : '');
   }
 
@@ -431,12 +462,21 @@
     paintMod(); paintFiles(); paintSend();
   }
 
+  // 파일 없이 보낼 때 글 끝에 붙는 줄
+  function noFileLine() { return S.log || S.diag ? '' : '\n\n[로그 없음: ' + S.why + ']'; }
+
   function missing() {
     var idea = S.topic === 'idea';
     if (!S.mod) return { el: q('input[name="rpMod"]'), msg: local('어떤 모드인지 골라 주세요.', 'Choose a mod.') };
+    if (!idea && S.reading) return { el: q('[data-send]'), msg: local('파일을 읽는 중입니다. 잠시 뒤에 다시 눌러 주세요.', 'Still reading the file. Try again in a moment.') };
+    if (!idea && !S.log && !S.diag) {
+      if (!S.noFile) return { el: q('[data-zone="log"]'), msg: local("로그 파일을 넣어 주세요. 없으면 '파일을 넣을 수 없어요'를 눌러 주세요.", "Attach the log file. If you can't, choose \"I can't attach a file\".") };
+      if (!S.why) return { el: q('input[name="rpWhy"]'), msg: local('파일을 넣을 수 없는 까닭을 골라 주세요.', "Choose why you can't attach a file.") };
+    }
     if (!idea && !S.kind) return { el: q('input[name="rpKind"]'), msg: local('어떤 문제인지 골라 주세요.', 'Choose a problem.') };
     var text = q('#rpText');
     if (text.value.trim().length < 5) return { el: text, msg: idea ? local('아쉬웠던 것을 조금만 더 적어 주세요.', 'Enter at least five characters.') : local('생긴 일을 적어 주세요.', 'Describe what happened in at least five characters.') };
+    if (!idea && text.value.length + noFileLine().length > CFG.textMax) return { el: text, msg: local('글이 조금 깁니다. ', 'Your message is slightly too long. Remove ') + (text.value.length + noFileLine().length - CFG.textMax) + local('자만 줄여 주세요.', ' characters.') };
     var email = q('#rpEmail');
     if (email.value.trim() && !/^[^\s@<>()]+@[^\s@<>()]+\.[^\s@<>()]{2,}$/.test(email.value.trim())) return { el: email, msg: local('이메일 주소를 다시 확인해 주세요.', 'Check your email address.'), open: true };
     return null;
@@ -494,10 +534,12 @@
       if (miss.open) q('[data-more]').open = true;
       if (miss.el.classList.contains('rp-in') || miss.el.classList.contains('rp-ta')) miss.el.classList.add('rp-bad');
       miss.el.focus();
+      miss.el.scrollIntoView({ block: 'center' });
       return;
     }
     showErr('');
     var idea = S.topic === 'idea';
+    var text = q('#rpText').value + (idea ? '' : noFileLine()); // 검사한 그대로 보낸다(보내는 사이 고쳐도 안 바뀜)
     S.sending = true; paintSend(); step(local('보내는 중…', 'Sending…'));
     try {
       var token = await checkToken();
@@ -516,7 +558,7 @@
       var ed = q('input[name="rpEdition"]:checked');
       var email = q('#rpEmail').value.trim();
       var out = st.ticket ? await post('/send', JSON.stringify({
-        topic: S.topic, mod: S.mod, kind: idea ? S.idea : S.kind, text: q('#rpText').value,
+        topic: S.topic, mod: S.mod, kind: idea ? S.idea : S.kind, text: text,
         edition: ed && !idea ? ed.value : '', fmVersion: idea ? '' : q('#rpFm').value.trim(), email: email,
         summary: S.log && !idea ? Core.summarize(S.log.info, S.mod) : S.version ? { modVersion: S.version } : null,
         files: files
@@ -558,7 +600,7 @@
       // 처음이거나 방금 보낸 뒤: 빈 창으로
       S = fresh(id);
       q('#rpText').value = ''; q('#rpFm').value = ''; q('#rpEmail').value = ''; q('[data-hp]').value = '';
-      [].forEach.call(dlg.querySelectorAll('input[name="rpEdition"],input[name="rpIdea"]'), function (r) { r.checked = false; });
+      [].forEach.call(dlg.querySelectorAll('input[name="rpEdition"],input[name="rpIdea"],input[name="rpWhy"]'), function (r) { r.checked = false; });
       q('[data-more]').open = false;
       q('[data-howbox]').hidden = true;
       q('#rpTitle').innerHTML = '<em data-mod></em>';
@@ -569,6 +611,8 @@
     } else if (S.mod !== id) {
       S.mod = id; S.kind = ''; S.version = '';
     }
+    showErr(''); // 닫기 전에 뜬 안내가 다른 탭에 남지 않게
+    [].forEach.call(dlg.querySelectorAll('.rp-bad'), function (x) { x.classList.remove('rp-bad'); });
     S.choose = choose;
     S.topic = opt.topic === 'idea' ? 'idea' : 'bug';
     if (opt.version) S.version = String(opt.version);

@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-24T07:24:55.015Z",
-  "total": 31429,
+  "updated": "2026-12-24T08:35:50.649Z",
+  "total": 31475,
   "mods": {
     "playtime": {
       "tag": "v0.52.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4724,
+      "downloads": 4728,
       "versions": [
         {
           "tag": "v0.52.0-beta",
           "date": "2026-12-23T03:38:34Z",
-          "downloads": 280
+          "downloads": 284
         },
         {
           "tag": "v0.51.2-beta",
@@ -260,24 +260,29 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.7.4-beta",
-      "date": "2026-12-23T07:10:42Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.7.4-beta/MOTTA-FM27-ChoreButler-v0.7.4-beta.zip",
-      "size": 1558460,
-      "file": "MOTTA-FM27-ChoreButler-v0.7.4-beta.zip",
+      "tag": "v0.7.5-beta",
+      "date": "2026-12-24T08:34:49Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.7.5-beta/MOTTA-FM27-ChoreButler-v0.7.5-beta.zip",
+      "size": 1566313,
+      "file": "MOTTA-FM27-ChoreButler-v0.7.5-beta.zip",
       "notes": [
-        "모드 창에서 선수 이름을 우클릭한 뒤 창을 좌클릭하면 게임이 꺼질 수 있던 문제를 고쳤어요",
-        "저장하지 않고 세이브를 다시 열면 [자동화 하기]가 여러 선수를 건너뛰던 문제를 고쳤어요",
-        "전에 건너뛴 선수는, 직접 정한 훈련이 아니면 [모드가 맞추게] 뒤 [자동화 하기]를 눌러 주세요"
+        "규칙을 바꾸면 규칙과 다른 선수가 몇 명인지 바로 아래에 나오고, 그 자리에서 바꿀 수 있어요",
+        "바꿀 선수를 한 명씩 체크로 골라요. 내가 직접 고른 선수는 체크가 꺼져 있어 그냥은 안 바뀌어요",
+        "추가 집중 목록을 못 읽은 선수는 한 번 더 읽어요. 그래도 안 되면 [다시 읽기]가 나와요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 12741,
+      "downloads": 12757,
       "versions": [
+        {
+          "tag": "v0.7.5-beta",
+          "date": "2026-12-24T08:34:49Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.7.4-beta",
           "date": "2026-12-23T07:10:42Z",
-          "downloads": 711
+          "downloads": 727
         },
         {
           "tag": "v0.7.3-beta",
@@ -428,13 +433,13 @@ window.MOD_DATA = {
         "New [Easy] settings: choose positions, age and money to spend, and today's players follow them"
       ],
       "roadmap": [],
-      "downloads": 491,
+      "downloads": 492,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
-          "downloads": 26,
-          "updates": 256
+          "downloads": 27,
+          "updates": 257
         },
         {
           "tag": "v1.1.1",
@@ -623,12 +628,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2698,
+      "downloads": 2710,
       "versions": [
         {
           "tag": "v1.4.0",
           "date": "2026-12-23T10:24:45Z",
-          "downloads": 174
+          "downloads": 186
         },
         {
           "tag": "v1.3.0",
@@ -728,12 +733,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 609,
+      "downloads": 610,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 265
+          "downloads": 266
         },
         {
           "tag": "v0.1.3-beta",
@@ -765,12 +770,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2722,
+      "downloads": 2724,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-23T00:49:19Z",
-          "downloads": 278
+          "downloads": 280
         },
         {
           "tag": "v0.7.0-beta",
@@ -862,12 +867,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5824,
+      "downloads": 5833,
       "versions": [
         {
           "tag": "v0.3.5-beta",
           "date": "2026-12-22T07:42:43Z",
-          "downloads": 778
+          "downloads": 787
         },
         {
           "tag": "v0.3.4-beta",
@@ -1061,12 +1066,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 137,
+      "downloads": 138,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T02:25:31Z",
-          "downloads": 137
+          "downloads": 138
         }
       ],
       "issues": {

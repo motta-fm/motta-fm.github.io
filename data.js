@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-25T09:58:36.054Z",
-  "total": 32846,
+  "updated": "2026-12-25T10:09:31.628Z",
+  "total": 32848,
   "mods": {
     "playtime": {
       "tag": "v0.52.0-beta",
@@ -260,20 +260,25 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.7.5-beta",
-      "date": "2026-12-24T08:34:49Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.7.5-beta/MOTTA-FM27-ChoreButler-v0.7.5-beta.zip",
-      "size": 1566313,
-      "file": "MOTTA-FM27-ChoreButler-v0.7.5-beta.zip",
+      "tag": "v0.8.0-beta",
+      "date": "2026-12-25T10:08:45Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.8.0-beta/MOTTA-FM27-ChoreButler-v0.8.0-beta.zip",
+      "size": 1626945,
+      "file": "MOTTA-FM27-ChoreButler-v0.8.0-beta.zip",
       "notes": [
-        "규칙을 바꾸면 규칙과 다른 선수가 몇 명인지 바로 아래에 나오고, 그 자리에서 바꿀 수 있어요",
-        "바꿀 선수를 한 명씩 체크로 골라요. 내가 직접 고른 선수는 체크가 꺼져 있어 그냥은 안 바뀌어요",
-        "추가 집중 목록을 못 읽은 선수는 한 번 더 읽어요. 그래도 안 되면 [다시 읽기]가 나와요"
+        "자동 관리가 생겼어요. 커리어마다 한 번 켜면 창을 안 열어도 훈련을 맞춰요. 켜기 전에는 전처럼 버튼을 누를 때만 보내요",
+        "선수의 칸마다 자동과 고정을 골라요. 고정한 칸은 정한 대로 두고, 직접 관리하는 선수는 안 건드려요",
+        "게임에서 바꾼 훈련은 되돌리지 않아요. 모드가 맞추는 칸이면 고정할지 다시 자동으로 할지 물어봐요"
       ],
       "notesEn": [],
       "roadmap": [],
       "downloads": 13540,
       "versions": [
+        {
+          "tag": "v0.8.0-beta",
+          "date": "2026-12-25T10:08:45Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.7.5-beta",
           "date": "2026-12-24T08:34:49Z",
@@ -439,7 +444,7 @@ window.MOD_DATA = {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
           "downloads": 38,
-          "updates": 302
+          "updates": 303
         },
         {
           "tag": "v1.1.1",
@@ -770,12 +775,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2808,
+      "downloads": 2809,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-23T00:49:19Z",
-          "downloads": 364
+          "downloads": 365
         },
         {
           "tag": "v0.7.0-beta",
@@ -969,12 +974,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 489,
+      "downloads": 490,
       "versions": [
         {
           "tag": "v1.10.1",
           "date": "2026-12-24T14:28:48Z",
-          "downloads": 26
+          "downloads": 27
         },
         {
           "tag": "v1.10.0",

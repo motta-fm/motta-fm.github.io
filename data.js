@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-25T10:38:36.358Z",
-  "total": 32892,
+  "updated": "2026-12-25T11:03:04.895Z",
+  "total": 32954,
   "mods": {
     "playtime": {
       "tag": "v0.52.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4820,
+      "downloads": 4821,
       "versions": [
         {
           "tag": "v0.52.0-beta",
           "date": "2026-12-23T03:38:34Z",
-          "downloads": 376
+          "downloads": 377
         },
         {
           "tag": "v0.51.2-beta",
@@ -272,12 +272,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 13576,
+      "downloads": 13613,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-25T10:08:45Z",
-          "downloads": 31
+          "downloads": 68
         },
         {
           "tag": "v0.7.5-beta",
@@ -544,24 +544,29 @@ window.MOD_DATA = {
       }
     },
     "hotline": {
-      "tag": "v0.6.0-beta",
-      "date": "2026-12-23T03:45:39Z",
-      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.6.0-beta/MOTTA-FM27-Hotline-v0.6.0-beta.zip",
-      "size": 1674083,
-      "file": "MOTTA-FM27-Hotline-v0.6.0-beta.zip",
+      "tag": "v0.7.0-beta",
+      "date": "2026-12-25T11:01:58Z",
+      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.7.0-beta/MOTTA-FM27-Hotline-v0.7.0-beta.zip",
+      "size": 1713607,
+      "file": "MOTTA-FM27-Hotline-v0.7.0-beta.zip",
       "notes": [
-        "처음 하는 분에게 세 쪽짜리 안내가 나와요. 도움말은 요구 화면의 ?에서 볼 수 있어요",
-        "기용·승점 요구 카드에 '지금 할 일'과 못 지키면 생기는 일이 나와요",
-        "시즌 첫 경기가 끝나면 구단주가 첫 요구를 보내요(못 지켜도 어김은 없어요)"
+        "협상권 쓸 곳이 다섯으로 늘었어요: 요구 바꾸기, 기한 연장, 설득력 강화, 요구 철회, 구단주 특별 면담",
+        "요구 카드의 '협상권 쓰기'를 누르면 값과 지금 못 쓰는 까닭이 나오고, 쓰기 전에 한 번 더 물어요",
+        "같은 유망주 기용 요구가 줄줄이 이어지던 것을 줄였어요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 923,
+      "downloads": 925,
       "versions": [
+        {
+          "tag": "v0.7.0-beta",
+          "date": "2026-12-25T11:01:58Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.6.0-beta",
           "date": "2026-12-23T03:45:39Z",
-          "downloads": 117
+          "downloads": 119
         },
         {
           "tag": "v0.5.1-beta",
@@ -633,12 +638,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2802,
+      "downloads": 2803,
       "versions": [
         {
           "tag": "v1.4.0",
           "date": "2026-12-23T10:24:45Z",
-          "downloads": 278
+          "downloads": 279
         },
         {
           "tag": "v1.3.0",
@@ -775,12 +780,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2811,
+      "downloads": 2829,
       "versions": [
         {
           "tag": "v0.8.1-beta",
           "date": "2026-12-25T10:37:58Z",
-          "downloads": 0
+          "downloads": 18
         },
         {
           "tag": "v0.8.0-beta",
@@ -877,12 +882,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 6006,
+      "downloads": 6009,
       "versions": [
         {
           "tag": "v0.3.5-beta",
           "date": "2026-12-22T07:42:43Z",
-          "downloads": 960
+          "downloads": 963
         },
         {
           "tag": "v0.3.4-beta",

@@ -6,7 +6,7 @@
    ["Overview","Squad group chat","Rotation settings","Playing time review","A player offers the manager a friendly bet","A scorer recalls the manager's advice","Team traditions that carry over to the next season"]],
   chore:["Training Assistant","New tactic? Set training and mentoring in one go.","Ctrl + Shift + F8","BepInEx be.788+ · Korean required",
    ["Assign roles and individual training to match your tactic.","Group two prospects with a veteran in the same position.","Automatically discard scouting recommendations below your chosen grade."],
-   ["Individual roles","Mentoring groups","Scouting filters","Training progress","Workload after injury","Individual roles, extra large text","Mentoring groups, extra large text","Scouting filters, extra large text","Training progress, extra large text","Workload after injury, extra large text"]],
+   ["Individual training, kept in line with your tactic every day","Tactic board: who trains which role","Player details: asks first when training was changed in the game","Rules for new players, loan returns and tactic changes","First setup: see who will change before you turn it on","Mentoring groups (previous version)","Scouting filters: pauses for your check when the grade changes","Training progress","Workload after injury (previous version)"]],
   transfer:["Deadline Alerts","Find a bargain before the window shuts.","F8","Tested with BepInEx be.793",
    ["Track players listed for sale or loan in the five major leagues.","Compare price drops before deadline day and open a player’s profile directly."],
    ["Overview","Today's players","Full list","Alert cards"]],

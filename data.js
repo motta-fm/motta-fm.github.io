@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-25T11:57:41.996Z",
-  "total": 33075,
+  "updated": "2026-12-25T12:53:51.064Z",
+  "total": 33210,
   "mods": {
     "playtime": {
       "tag": "v0.52.1-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4828,
+      "downloads": 4862,
       "versions": [
         {
           "tag": "v0.52.1-beta",
           "date": "2026-12-25T11:57:07Z",
-          "downloads": 0
+          "downloads": 34
         },
         {
           "tag": "v0.52.0-beta",
@@ -277,12 +277,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 13670,
+      "downloads": 13725,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-25T10:08:45Z",
-          "downloads": 124
+          "downloads": 179
         },
         {
           "tag": "v0.7.5-beta",
@@ -449,7 +449,7 @@ window.MOD_DATA = {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
           "downloads": 41,
-          "updates": 304
+          "updates": 306
         },
         {
           "tag": "v1.1.1",
@@ -561,12 +561,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 941,
+      "downloads": 952,
       "versions": [
         {
           "tag": "v0.7.0-beta",
           "date": "2026-12-25T11:01:58Z",
-          "downloads": 13
+          "downloads": 24
         },
         {
           "tag": "v0.6.0-beta",
@@ -785,12 +785,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2850,
+      "downloads": 2874,
       "versions": [
         {
           "tag": "v0.8.1-beta",
           "date": "2026-12-25T10:37:58Z",
-          "downloads": 39
+          "downloads": 63
         },
         {
           "tag": "v0.8.0-beta",
@@ -875,24 +875,29 @@ window.MOD_DATA = {
       }
     },
     "complaint": {
-      "tag": "v0.3.5-beta",
-      "date": "2026-12-22T07:42:43Z",
-      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.3.5-beta/MOTTA-FM27-ComplaintTuner-v0.3.5-beta.zip",
-      "size": 1375661,
-      "file": "MOTTA-FM27-ComplaintTuner-v0.3.5-beta.zip",
+      "tag": "v0.4.0-beta",
+      "date": "2026-12-25T12:53:08Z",
+      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.4.0-beta/MOTTA-FM27-ComplaintTuner-v0.4.0-beta.zip",
+      "size": 1377778,
+      "file": "MOTTA-FM27-ComplaintTuner-v0.4.0-beta.zip",
       "notes": [
-        "독일 2군처럼 따로 된 2팀에서 뛰는 선수와 임대 보낸 선수도 이제 우리 선수로 쳐서, 다시 재계약을 조르는 것을 늦춰요(우리 구단과 계약한 선수)",
-        "재계약 조르기 줄이기는 한 번 조른 선수가 또 조르는 간격을 늘려요. 처음 하는 요구는 그대로 와요",
-        "추천 설정(현실적·균형·편하게)은 세기 숫자 6개만 바꿔요. 전에는 '기본 끔' 스위치 셋도 함께 바뀌었어요"
+        "설정 창을 새로 배치했어요: 여섯 화면의 크기가 같고, 지금 숫자면 어떻게 되는지 '적용 예시'로 바로 보여요",
+        "국내 컵 보호의 처음 값을 100%에서 70%로 바꿨어요. 이미 쓰던 분의 값은 그대로예요",
+        "추천 설정 '현실적'과 '균형'의 숫자를 바꿨어요. 전에 고른 숫자는 그대로 두고 '직접 설정'으로 보여요. 마우스를 올리면 바뀔 숫자가 미리 보여요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 6017,
+      "downloads": 6024,
       "versions": [
+        {
+          "tag": "v0.4.0-beta",
+          "date": "2026-12-25T12:53:08Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.3.5-beta",
           "date": "2026-12-22T07:42:43Z",
-          "downloads": 971
+          "downloads": 978
         },
         {
           "tag": "v0.3.4-beta",
@@ -989,12 +994,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 492,
+      "downloads": 495,
       "versions": [
         {
           "tag": "v1.10.1",
           "date": "2026-12-24T14:28:48Z",
-          "downloads": 29
+          "downloads": 32
         },
         {
           "tag": "v1.10.0",
@@ -1118,12 +1123,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 176,
+      "downloads": 177,
       "versions": [
         {
           "tag": "v0.3.0-beta",
           "date": "2026-12-24T15:27:27Z",
-          "downloads": 36
+          "downloads": 37
         },
         {
           "tag": "v0.2.0-beta",

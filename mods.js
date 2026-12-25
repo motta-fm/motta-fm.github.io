@@ -178,8 +178,8 @@ window.MODS = [
     img: "complaint-cover", imgAlt: "출전 불만·재계약 요구 줄이기 소개 표지",
     shots: [
       { f: "complaint-cover", alt: "출전 불만·재계약 요구 줄이기 · 컵 경기 휴식과 부상 복귀 때 불만을 줄여요" },
-      { f: "complaint-1", alt: "설정 창: 기능 넷과 부상 복귀 봐주기 화면" },
-      { f: "complaint-2", alt: "컵 경기와 재계약 화면: 숫자를 직접 정함" },
+      { f: "complaint-1", alt: "설정 창: 기능 여섯과 부상 복귀 보호 화면" },
+      { f: "complaint-2", alt: "컵 경기 결장 보호와 재계약 요구 간격 화면: 숫자를 직접 정함" },
       { f: "complaint-3", alt: "모드를 끄고 한 번, 켜고 한 번 돌린 결과" }
     ],
     name: "출전, 재계약 요구 줄이기",

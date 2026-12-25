@@ -192,7 +192,7 @@ window.MODS = [
       "에이전트가 재계약을 다시 요구하러 오는 간격을 늘립니다(효과 확인 중). 컵 보호 정도, 부상·징계 보호 기간, 재계약 간격은 설정 창에서 바꿀 수 있습니다."
     ],
     opens: "Ctrl + Shift + B", needs: "BepInEx be.788 이상, 윈도우판",
-    compat: { steam: "ok", gamepass: "no", mac: "no", lang: "상관없음" }
+    compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "상관없음" }
   },
   {
     id: "dof", editorRequired: true, repo: "fm27-director-of-football-kr", asset: /DirectorOfFootball.*\.zip$/i,

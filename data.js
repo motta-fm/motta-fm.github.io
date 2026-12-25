@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-25T14:01:07.061Z",
-  "total": 33399,
+  "updated": "2026-12-25T14:50:29.241Z",
+  "total": 33539,
   "mods": {
     "playtime": {
       "tag": "v0.52.1-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4890,
+      "downloads": 4913,
       "versions": [
         {
           "tag": "v0.52.1-beta",
           "date": "2026-12-25T11:57:07Z",
-          "downloads": 62
+          "downloads": 85
         },
         {
           "tag": "v0.52.0-beta",
@@ -277,12 +277,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 13782,
+      "downloads": 13828,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-25T10:08:45Z",
-          "downloads": 236
+          "downloads": 281
         },
         {
           "tag": "v0.7.5-beta",
@@ -417,7 +417,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 256
+          "downloads": 257
         }
       ],
       "issues": {
@@ -449,7 +449,7 @@ window.MOD_DATA = {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
           "downloads": 41,
-          "updates": 308
+          "updates": 309
         },
         {
           "tag": "v1.1.1",
@@ -561,12 +561,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 956,
+      "downloads": 962,
       "versions": [
         {
           "tag": "v0.7.0-beta",
           "date": "2026-12-25T11:01:58Z",
-          "downloads": 28
+          "downloads": 34
         },
         {
           "tag": "v0.6.0-beta",
@@ -643,12 +643,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2812,
+      "downloads": 2813,
       "versions": [
         {
           "tag": "v1.4.0",
           "date": "2026-12-23T10:24:45Z",
-          "downloads": 288
+          "downloads": 289
         },
         {
           "tag": "v1.3.0",
@@ -785,12 +785,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2892,
+      "downloads": 2911,
       "versions": [
         {
           "tag": "v0.8.1-beta",
           "date": "2026-12-25T10:37:58Z",
-          "downloads": 81
+          "downloads": 100
         },
         {
           "tag": "v0.8.0-beta",
@@ -887,12 +887,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 6099,
+      "downloads": 6140,
       "versions": [
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-25T12:53:08Z",
-          "downloads": 75
+          "downloads": 116
         },
         {
           "tag": "v0.3.5-beta",
@@ -1111,20 +1111,25 @@ window.MOD_DATA = {
       }
     },
     "truth": {
-      "tag": "v0.3.0-beta",
-      "date": "2026-12-24T15:27:27Z",
-      "url": "https://github.com/wakoop/fm27-truth-room-kr/releases/download/v0.3.0-beta/MOTTA-FM27-TruthRoom-v0.3.0-beta.zip",
-      "size": 89416361,
-      "file": "MOTTA-FM27-TruthRoom-v0.3.0-beta.zip",
+      "tag": "v0.3.1-beta",
+      "date": "2026-12-25T14:49:42Z",
+      "url": "https://github.com/wakoop/fm27-truth-room-kr/releases/download/v0.3.1-beta/MOTTA-FM27-TruthRoom-v0.3.1-beta.zip",
+      "size": 89427063,
+      "file": "MOTTA-FM27-TruthRoom-v0.3.1-beta.zip",
       "notes": [
-        "빠따로 때리면 맞는 장면이 나오고 헬멧에 금이 가요. 한 대 더 때리면 헬멧이 깨지고 붕대를 감아요",
-        "선수의 대답을 읽고 알맞은 말을 하면 각성하기 쉬워지고, 어긋난 말을 하면 어려워져요",
-        "못한 날 빠따가 거의 늘 통하던 것을 줄였어요. 이제 선수 성격에 따라 더 잘 통하는 방법이 달라요"
+        "빠따로 맞은 뒤 그림에서 유니폼 소매 색이 바뀌고 무늬가 밀리던 것을 고쳤어요",
+        "어깨와 옆구리에 서던 줄, 깃 둘레의 점, 가슴의 방패 자국처럼 유니폼에 남던 흠을 지웠어요",
+        "골키퍼 유니폼도 맞기 전과 뒤에 같은 옷으로 보이고, 가슴의 구단 문장이 또렷해졌어요"
       ],
       "notesEn": [],
       "roadmap": [],
       "downloads": 179,
       "versions": [
+        {
+          "tag": "v0.3.1-beta",
+          "date": "2026-12-25T14:49:42Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.3.0-beta",
           "date": "2026-12-24T15:27:27Z",
@@ -1165,12 +1170,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 0,
+      "downloads": 4,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-25T13:59:34Z",
-          "downloads": 0
+          "downloads": 4
         }
       ],
       "issues": {

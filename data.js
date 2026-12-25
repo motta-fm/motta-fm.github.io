@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-25T13:05:37.179Z",
-  "total": 33242,
+  "updated": "2026-12-25T14:01:07.061Z",
+  "total": 33399,
   "mods": {
     "playtime": {
       "tag": "v0.52.1-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 4867,
+      "downloads": 4890,
       "versions": [
         {
           "tag": "v0.52.1-beta",
           "date": "2026-12-25T11:57:07Z",
-          "downloads": 39
+          "downloads": 62
         },
         {
           "tag": "v0.52.0-beta",
@@ -277,12 +277,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 13736,
+      "downloads": 13782,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-25T10:08:45Z",
-          "downloads": 190
+          "downloads": 236
         },
         {
           "tag": "v0.7.5-beta",
@@ -561,12 +561,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 952,
+      "downloads": 956,
       "versions": [
         {
           "tag": "v0.7.0-beta",
           "date": "2026-12-25T11:01:58Z",
-          "downloads": 24
+          "downloads": 28
         },
         {
           "tag": "v0.6.0-beta",
@@ -748,12 +748,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 629,
+      "downloads": 630,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 285
+          "downloads": 286
         },
         {
           "tag": "v0.1.3-beta",
@@ -785,12 +785,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2878,
+      "downloads": 2892,
       "versions": [
         {
           "tag": "v0.8.1-beta",
           "date": "2026-12-25T10:37:58Z",
-          "downloads": 67
+          "downloads": 81
         },
         {
           "tag": "v0.8.0-beta",
@@ -887,12 +887,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 6031,
+      "downloads": 6099,
       "versions": [
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-25T12:53:08Z",
-          "downloads": 7
+          "downloads": 75
         },
         {
           "tag": "v0.3.5-beta",
@@ -1123,12 +1123,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 178,
+      "downloads": 179,
       "versions": [
         {
           "tag": "v0.3.0-beta",
           "date": "2026-12-24T15:27:27Z",
-          "downloads": 38
+          "downloads": 39
         },
         {
           "tag": "v0.2.0-beta",
@@ -1144,6 +1144,33 @@ window.MOD_DATA = {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T07:09:14Z",
           "downloads": 53
+        }
+      ],
+      "issues": {
+        "open": 0,
+        "closed": 0,
+        "recent": []
+      }
+    },
+    "tabs": {
+      "tag": "v0.2.0-beta",
+      "date": "2026-12-25T13:59:34Z",
+      "url": "https://github.com/wakoop/fm27-work-tabs-kr/releases/download/v0.2.0-beta/MOTTA-FM27-WorkTabs-v0.2.0-beta.zip",
+      "size": 108050,
+      "file": "MOTTA-FM27-WorkTabs-v0.2.0-beta.zip",
+      "notes": [
+        "게임 화면 위에 인터넷 창 같은 탭 줄이 생겨요. 보던 선수, 전술, 훈련 화면을 탭으로 남겨 두고 오갈 수 있어요",
+        "선수나 구단 이름, 메뉴를 마우스 휠로 누르거나 Ctrl을 누른 채 클릭하면 새 탭으로 열려요",
+        "단축키는 웹 브라우저와 같아요. Ctrl+T 새 탭, Ctrl+W 닫기, Ctrl+Shift+T 다시 열기, Ctrl+Tab 옆 탭"
+      ],
+      "notesEn": [],
+      "roadmap": [],
+      "downloads": 0,
+      "versions": [
+        {
+          "tag": "v0.2.0-beta",
+          "date": "2026-12-25T13:59:34Z",
+          "downloads": 0
         }
       ],
       "issues": {

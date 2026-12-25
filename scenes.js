@@ -7,7 +7,7 @@ const scenes = {
   hotline:   ["hotline-cover", 36, 139, 242, 110],
   recap:     ["recap-story-5", 10, 50, 256, 76],
   advice:    ["card-advice", 6, 56, 269, 127],
-  loan:      ["loan-cover", 159, 131, 220, 94],
+  loan:      ["loan-cover", 159, 124, 220, 99],
   complaint: ["complaint-cover", 24, 129, 99, 54],
   dof:       ["card-dof", 34, 180, 171, 69],
   pk:        ["pk-1", 68, 50, 81, 67],

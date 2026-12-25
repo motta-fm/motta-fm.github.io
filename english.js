@@ -12,7 +12,7 @@
    ["Overview","Today's players","Full list","Alert cards"]],
   hotline:["Owner Hotline","Meet the owner’s demands and earn a say in negotiations.","Ctrl + Shift + ;","BepInEx be.791+ · Korean required",
    ["The owner sets targets for results and playing time.","Meeting them earns trust. Repeated failures can carry penalties.","Use the in-game phone to manage requests and turn the mod off."],
-   ["Overview","Targets and trust","Owner chat","Phone settings","Responding to rumours","Owner reply"],
+   ["Overview","Current demand and next step","Spending negotiation tokens","Special meeting with the owner","End-of-season meeting","Owner personality"],
    "This mod can move funds from the transfer budget to wages and dismiss the manager. Both options can be disabled. Read the setup instructions first."],
   recap:["Season Recap","How did this season stack up against the last?","Ctrl + F6 on the club screen","Includes loader setup on Windows",
    ["Relive the season in seven story pages, in your club’s colours: results, form, players, grades, a key match, your unluckiest match and what comes next.","Dig into twelve record pages, from all-competition totals, head-to-head results and home crowds to signings, finances and injuries.","Pick the moment for the cover, add your own note, copy the season as text or export to HTML with Ctrl + F11."],

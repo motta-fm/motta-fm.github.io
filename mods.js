@@ -205,8 +205,8 @@ window.MODS = [
       { f: "dof-2", alt: "판매 의견서: 선수를 팔기 전에 감독에게 묻고 답을 받음" },
       { f: "dof-3", alt: "감독 해임 통보서: 도장을 찍으면 감독이 떠남" }
     ],
-    name: "Director of Football",
-    tag: "이번엔 단장으로. 감독을 뽑고 영입 요청에 사인하세요", searchAlias: "감독을 뽑고 영입 요청을 결재해요",
+    name: "단장 모드",
+    tag: "이번엔 단장으로. 감독을 뽑고 영입 요청에 사인하세요", searchAlias: "감독을 뽑고 영입 요청을 결재해요 Director of Football",
     also: [{ id: "hotline", why: "구단주의 요구까지 함께 받습니다" }, { id: "recap", why: "단장으로 보낸 시즌을 결산으로 남깁니다" }],
     line: "단장으로서 감독을 선임하고, 영입 요청서와 스카우트 보고서를 검토해 데려올 선수를 정합니다.",
     points: [
@@ -222,12 +222,12 @@ window.MODS = [
   },
   {
     id: "pk", repo: "fm27-pk-tuner-kr", asset: /PkTuner.*\.zip$/i,
-    img: "pk-1", imgAlt: "PK Tuner 설정 창",
+    img: "pk-1", imgAlt: "PK 조절기 설정 창",
     shots: [
       { f: "pk-1", alt: "설정 창: PK 다섯 종류마다 빈도와 성공률을 정함" }
     ],
-    name: "PK Tuner",
-    tag: "파넨카부터 강슛까지, 빈도와 성공률 조절", searchAlias: "페널티킥 패널티킥 승부차기 파넨카 칩슛",
+    name: "PK 조절기",
+    tag: "파넨카부터 강슛까지, 빈도와 성공률 조절", searchAlias: "페널티킥 패널티킥 승부차기 파넨카 칩슛 피케이 PK Tuner",
     also: [{ id: "complaint", why: "선수의 출전 불만도 직접 조절합니다" }, { id: "recap", why: "승부차기까지 간 시즌을 결산으로 남깁니다" }],
     line: "페널티킥과 승부차기에서 킥 종류별로 시도 빈도와 성공률을 정합니다.",
     points: [
@@ -235,7 +235,7 @@ window.MODS = [
       "모든 구단, 우리 팀만, 상대 팀만, 내 경기 두 팀 중에서 적용 대상을 고릅니다.",
       "바꾼 값은 다음 페널티킥부터 적용됩니다. ‘모두 게임대로’를 누르면 게임 기본값으로 돌아갑니다."
     ],
-    caution: "기본 단축키(Ctrl + P)를 쓰면 FM 환경 설정은 게임 메뉴에서 열어야 합니다. PK Tuner 설정 창에서 단축키를 바꿀 수 있습니다.",
+    caution: "기본 단축키(Ctrl + P)를 쓰면 FM 환경 설정은 게임 메뉴에서 열어야 합니다. PK 조절기 설정 창에서 단축키를 바꿀 수 있습니다.",
     opens: "Ctrl + P", needs: "BepInEx be.788 이상, 윈도우판",
     compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "상관없음" }
   },
@@ -378,7 +378,7 @@ window.FAQ = [
   { q: "PC 게임패스(Xbox 앱)판에서도 되나요?",
     a: "모드에 따라 다릅니다. <a href=\"#compat\">호환성 표</a>에서 확인하세요. 지원하는 모드는 게임패스 게임 폴더(보통 <code>C:\\XboxGames\\Football Manager 27\\Content</code>)를 찾아 설치합니다. Xbox 앱에서 게임을 업데이트하거나 [확인 및 복구]를 하면 BepInEx가 지워질 수 있으니, 모드가 안 뜨면 BepInEx와 모드를 다시 넣어 주세요. BepInEx를 넣은 뒤 오류 창이 뜨면 <a href=\"https://github.com/wakoop/fm27-chore-butler-kr#readme\" target=\"_blank\" rel=\"noopener\">훈련 기초 자동화 안내</a>에 고치는 법이 있습니다." },
   { q: "맥에서도 되나요?",
-    a: "<b>훈련 기초 자동화</b>는 됩니다. 애플 실리콘 맥(M1 이상)의 Steam판과 Epic판에서 확인했습니다. <b>시즌 결산</b>도 v0.6.19부터 ZIP에 맥 설치 파일(<code>Install_Mac.command</code>)이 들어 있지만, 맥에서 아직 다 확인하지는 못했습니다. <b>임대 주전 경쟁</b>, <b>스탭 조언 끄기</b>, <b>Director of Football</b>, <b>작업 탭</b>도 맥 설치 파일이 들어 있지만 아직 확인하지 못했습니다. 써 보시고 버그 제보로 알려 주세요. 나머지 모드는 아직 맥에서 안 됩니다. 맥에서는 커뮤니티의 <a href=\"https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified\" target=\"_blank\" rel=\"noopener\">맥용 BepInEx</a>가 필요하고, 인텔 맥은 안 됩니다." },
+    a: "<b>훈련 기초 자동화</b>는 됩니다. 애플 실리콘 맥(M1 이상)의 Steam판과 Epic판에서 확인했습니다. <b>시즌 결산</b>도 v0.6.19부터 ZIP에 맥 설치 파일(<code>Install_Mac.command</code>)이 들어 있지만, 맥에서 아직 다 확인하지는 못했습니다. <b>임대 주전 경쟁</b>, <b>스탭 조언 끄기</b>, <b>단장 모드</b>, <b>작업 탭</b>도 맥 설치 파일이 들어 있지만 아직 확인하지 못했습니다. 써 보시고 버그 제보로 알려 주세요. 나머지 모드는 아직 맥에서 안 됩니다. 맥에서는 커뮤니티의 <a href=\"https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified\" target=\"_blank\" rel=\"noopener\">맥용 BepInEx</a>가 필요하고, 인텔 맥은 안 됩니다." },
   { q: "세이브가 망가지지는 않나요?",
     a: "이적시장 마감 알림, 시즌 결산, 임대 주전 경쟁은 게임을 읽기만 합니다. 출전시간 알림은 게임 메시지함에 알림을 넣고, 훈련 기초 자동화는 게임에서 직접 누르던 설정을 대신 누릅니다. <b>구단주 핫라인</b>은 예산을 옮기거나 감독을 내보낼 수 있고, 둘 다 설정에서 끌 수 있습니다. 어떤 모드든 중요한 세이브는 미리 복사해 두세요." },
   { q: "자동 업데이트는 무엇을 보내나요?",

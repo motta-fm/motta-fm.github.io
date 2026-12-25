@@ -17,6 +17,7 @@ const MODS = [
   { id: "dof",      repo: "fm27-director-of-football-kr", asset: /DirectorOfFootball.*\.zip$/i },
   { id: "pk",       repo: "fm27-pk-tuner-kr",      asset: /PkTuner.*\.zip$/i },
   { id: "truth",    repo: "fm27-truth-room-kr",    asset: /TruthRoom.*\.zip$/i },
+  { id: "tabs",     repo: "fm27-work-tabs-kr",     asset: /WorkTabs.*\.zip$/i },
 ];
 
 const headers = { Accept: "application/vnd.github+json", "User-Agent": "motta-fm27-site" };

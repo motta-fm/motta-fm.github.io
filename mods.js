@@ -264,6 +264,28 @@ window.MODS = [
     caution: "면담 결과(사기·동기·불만)는 게임을 저장하면 세이브에 남습니다. [빠따로 때리기]에는 감독이 선수의 헬멧을 때리는 블랙코미디 장면이 나옵니다. AI 대화는 내 구독 계정의 사용량을 씁니다.",
     opens: "Ctrl + B", needs: "BepInEx be.788 이상, 윈도우판",
     compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "한국어에서 확인" }
+  },
+  {
+    id: "tabs", repo: "fm27-work-tabs-kr", asset: /WorkTabs.*\.zip$/i,
+    img: "tabs-1", imgAlt: "게임 화면 위의 탭 줄",
+    shots: [
+      { f: "tabs-1", alt: "선수단, 선수, 전술을 탭으로 열어 둔 화면" },
+      { f: "tabs-2", alt: "전술 탭: 보던 화면을 그대로 두고 옮겨 옴" },
+      { f: "tabs-3", alt: "탭을 오른쪽 클릭한 메뉴: 고정, 복제, 닫기, 다시 열기" }
+    ],
+    name: "작업 탭",
+    tag: "선수도 전술도 인터넷 창처럼 탭으로", searchAlias: "탭 새 탭 브라우저 창 화면 전환 단축키 Ctrl+Tab Work Tabs",
+    also: [{ id: "transfer", why: "영입 후보를 찾아 탭으로 열어 비교합니다" }, { id: "advice", why: "받은 편지함도 덜 어수선해집니다" }],
+    line: "게임 화면 위에 탭 줄을 넣습니다. 보던 선수, 전술, 훈련 화면을 남겨 두고 오갈 수 있습니다.",
+    points: [
+      "선수나 구단 이름, 메뉴를 마우스 휠로 누르거나 Ctrl을 누른 채 클릭하면 새 탭으로 열립니다. 지금 보는 화면은 Alt + P로 새 탭에 엽니다.",
+      "단축키는 웹 브라우저와 같습니다. Ctrl + Tab으로 넘기고 Ctrl + W로 닫고 Ctrl + Shift + T로 다시 엽니다.",
+      "자주 보는 화면은 탭을 오른쪽 클릭해서 고정합니다. 다른 메뉴를 눌러도 그대로 남습니다.",
+      "게임을 껐다 켜도 그 세이브의 탭이 돌아옵니다. 탭 줄은 Ctrl + Shift + Y로 끄고 켭니다."
+    ],
+    caution: "베타입니다. 탭은 열두 개까지이고, 경기 중에는 탭 줄이 숨습니다. 게임 기본 스킨, 그록, 네로에서 확인했습니다. 사진 속 스킨과 선수 얼굴은 들어 있지 않습니다.",
+    opens: "Ctrl + Shift + Y", needs: "BepInEx be.788 이상",
+    compat: { steam: "ok", gamepass: "wait", mac: "wait", lang: "한국어에서 확인" }
   }
 ];
 
@@ -357,7 +379,7 @@ window.FAQ = [
   { q: "PC 게임패스(Xbox 앱)판에서도 되나요?",
     a: "모드에 따라 다릅니다. <a href=\"#compat\">호환성 표</a>에서 확인하세요. 지원하는 모드는 게임패스 게임 폴더(보통 <code>C:\\XboxGames\\Football Manager 27\\Content</code>)를 찾아 설치합니다. Xbox 앱에서 게임을 업데이트하거나 [확인 및 복구]를 하면 BepInEx가 지워질 수 있으니, 모드가 안 뜨면 BepInEx와 모드를 다시 넣어 주세요. BepInEx를 넣은 뒤 오류 창이 뜨면 <a href=\"https://github.com/wakoop/fm27-chore-butler-kr#readme\" target=\"_blank\" rel=\"noopener\">훈련 기초 자동화 안내</a>에 고치는 법이 있습니다." },
   { q: "맥에서도 되나요?",
-    a: "<b>훈련 기초 자동화</b>는 됩니다. 애플 실리콘 맥(M1 이상)의 Steam판과 Epic판에서 확인했습니다. <b>시즌 결산</b>도 v0.6.19부터 ZIP에 맥 설치 파일(<code>Install_Mac.command</code>)이 들어 있지만, 맥에서 아직 다 확인하지는 못했습니다. <b>임대 주전 경쟁</b>, <b>스탭 조언 끄기</b>, <b>Director of Football</b>도 맥 설치 파일이 들어 있지만 아직 확인하지 못했습니다. 써 보시고 버그 제보로 알려 주세요. 나머지 모드는 아직 맥에서 안 됩니다. 맥에서는 커뮤니티의 <a href=\"https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified\" target=\"_blank\" rel=\"noopener\">맥용 BepInEx</a>가 필요하고, 인텔 맥은 안 됩니다." },
+    a: "<b>훈련 기초 자동화</b>는 됩니다. 애플 실리콘 맥(M1 이상)의 Steam판과 Epic판에서 확인했습니다. <b>시즌 결산</b>도 v0.6.19부터 ZIP에 맥 설치 파일(<code>Install_Mac.command</code>)이 들어 있지만, 맥에서 아직 다 확인하지는 못했습니다. <b>임대 주전 경쟁</b>, <b>스탭 조언 끄기</b>, <b>Director of Football</b>, <b>작업 탭</b>도 맥 설치 파일이 들어 있지만 아직 확인하지 못했습니다. 써 보시고 버그 제보로 알려 주세요. 나머지 모드는 아직 맥에서 안 됩니다. 맥에서는 커뮤니티의 <a href=\"https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified\" target=\"_blank\" rel=\"noopener\">맥용 BepInEx</a>가 필요하고, 인텔 맥은 안 됩니다." },
   { q: "세이브가 망가지지는 않나요?",
     a: "이적시장 마감 알림, 시즌 결산, 임대 주전 경쟁은 게임을 읽기만 합니다. 출전시간 알림은 게임 메시지함에 알림을 넣고, 훈련 기초 자동화는 게임에서 직접 누르던 설정을 대신 누릅니다. <b>구단주 핫라인</b>은 예산을 옮기거나 감독을 내보낼 수 있고, 둘 다 설정에서 끌 수 있습니다. 어떤 모드든 중요한 세이브는 미리 복사해 두세요." },
   { q: "자동 업데이트는 무엇을 보내나요?",
@@ -366,7 +388,7 @@ window.FAQ = [
     a: `<p><strong>구단주 핫라인</strong>은 먼저 금고를 확인하세요. 돈이 묶여 있다면 설정에서 <code>Vault = false</code>로 바꾸고 해당 세이브에서 돈이 돌아온 것을 확인한 뒤 저장하세요. <a href="https://github.com/wakoop/fm27-hotline-kr#readme">핫라인 삭제 안내</a></p>
         <p>FM27을 종료한 뒤 게임 폴더의 <code>BepInEx/plugins</code>에서 아래 해당 폴더만 게임 폴더 밖으로 옮기세요. 세이브와 설정, 다른 모드는 그대로 두세요.</p>
         <dl class="uninstall">${window.MODS.map(m=>{
-          const folder={playtime:"PromiseKeeper",chore:"FM27ChoreButler",transfer:"FM27TransferAlert",hotline:"Hotline",recap:"SeasonRecapKR",advice:"FM27StaffAdviceMute",loan:"FM27LoanFit",complaint:"FM27PlaytimeRules",dof:"FM27DirectorOfFootball",pk:"FM27LessPanenka",truth:"FM27TruthRoom"}[m.id];
+          const folder={playtime:"PromiseKeeper",chore:"FM27ChoreButler",transfer:"FM27TransferAlert",hotline:"Hotline",recap:"SeasonRecapKR",advice:"FM27StaffAdviceMute",loan:"FM27LoanFit",complaint:"FM27PlaytimeRules",dof:"FM27DirectorOfFootball",pk:"FM27LessPanenka",truth:"FM27TruthRoom",tabs:"FM27WorkTabs"}[m.id];
           return '<dt>'+m.name+'</dt><dd><code>'+(folder||"모드별 설치 안내 확인")+'</code>'+(m.id==="recap"?'<br><strong>추가로</strong> <code>BepInEx/patchers/SeasonRecapKR</code>도 게임 폴더 밖으로 옮겨 업데이트를 중지하세요.':'')+'</dd>';
         }).join("")}</dl>
         <p>게임을 다시 켜서 해당 모드만 빠졌는지 확인하세요. 다시 사용하려면 게임을 끄고 옮긴 폴더를 원래 위치로 돌려놓으세요.</p>` }

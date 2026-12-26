@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-26T01:23:10.542Z",
-  "total": 34315,
+  "updated": "2026-12-26T02:31:41.070Z",
+  "total": 34430,
   "mods": {
     "playtime": {
       "tag": "v0.52.1-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5013,
+      "downloads": 5028,
       "versions": [
         {
           "tag": "v0.52.1-beta",
           "date": "2026-12-25T11:57:07Z",
-          "downloads": 185
+          "downloads": 199
         },
         {
           "tag": "v0.52.0-beta",
@@ -55,7 +55,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.47.1-beta",
           "date": "2026-12-16T07:12:47Z",
-          "downloads": 227
+          "downloads": 228
         },
         {
           "tag": "v0.47.0-beta",
@@ -277,12 +277,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 14067,
+      "downloads": 14105,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-25T10:08:45Z",
-          "downloads": 517
+          "downloads": 555
         },
         {
           "tag": "v0.7.5-beta",
@@ -443,13 +443,13 @@ window.MOD_DATA = {
         "New [Easy] settings: choose positions, age and money to spend, and today's players follow them"
       ],
       "roadmap": [],
-      "downloads": 508,
+      "downloads": 509,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
-          "downloads": 43,
-          "updates": 315
+          "downloads": 44,
+          "updates": 318
         },
         {
           "tag": "v1.1.1",
@@ -561,12 +561,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 989,
+      "downloads": 1003,
       "versions": [
         {
           "tag": "v0.7.1-beta",
           "date": "2026-12-26T01:22:39Z",
-          "downloads": 0
+          "downloads": 14
         },
         {
           "tag": "v0.7.0-beta",
@@ -648,12 +648,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2816,
+      "downloads": 2819,
       "versions": [
         {
           "tag": "v1.4.0",
           "date": "2026-12-23T10:24:45Z",
-          "downloads": 292
+          "downloads": 295
         },
         {
           "tag": "v1.3.0",
@@ -790,12 +790,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2996,
+      "downloads": 3004,
       "versions": [
         {
           "tag": "v0.8.1-beta",
           "date": "2026-12-25T10:37:58Z",
-          "downloads": 185
+          "downloads": 193
         },
         {
           "tag": "v0.8.0-beta",
@@ -892,12 +892,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 6406,
+      "downloads": 6434,
       "versions": [
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-25T12:53:08Z",
-          "downloads": 382
+          "downloads": 410
         },
         {
           "tag": "v0.3.5-beta",
@@ -999,12 +999,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 498,
+      "downloads": 500,
       "versions": [
         {
           "tag": "v1.10.1",
           "date": "2026-12-24T14:28:48Z",
-          "downloads": 35
+          "downloads": 37
         },
         {
           "tag": "v1.10.0",
@@ -1101,12 +1101,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 161,
+      "downloads": 162,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T02:25:31Z",
-          "downloads": 161
+          "downloads": 162
         }
       ],
       "issues": {
@@ -1128,12 +1128,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 201,
+      "downloads": 204,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-25T14:49:42Z",
-          "downloads": 22
+          "downloads": 25
         },
         {
           "tag": "v0.3.0-beta",
@@ -1163,24 +1163,29 @@ window.MOD_DATA = {
       }
     },
     "tabs": {
-      "tag": "v0.2.0-beta",
-      "date": "2026-12-25T13:59:34Z",
-      "url": "https://github.com/wakoop/fm27-work-tabs-kr/releases/download/v0.2.0-beta/MOTTA-FM27-WorkTabs-v0.2.0-beta.zip",
-      "size": 108050,
-      "file": "MOTTA-FM27-WorkTabs-v0.2.0-beta.zip",
+      "tag": "v0.3.0-beta",
+      "date": "2026-12-26T02:30:50Z",
+      "url": "https://github.com/wakoop/fm27-work-tabs-kr/releases/download/v0.3.0-beta/MOTTA-FM27-WorkTabs-v0.3.0-beta.zip",
+      "size": 126278,
+      "file": "MOTTA-FM27-WorkTabs-v0.3.0-beta.zip",
       "notes": [
-        "게임 화면 위에 인터넷 창 같은 탭 줄이 생겨요. 보던 선수, 전술, 훈련 화면을 탭으로 남겨 두고 오갈 수 있어요",
-        "선수나 구단 이름, 메뉴를 마우스 휠로 누르거나 Ctrl을 누른 채 클릭하면 새 탭으로 열려요",
-        "단축키는 웹 브라우저와 같아요. Ctrl+T 새 탭, Ctrl+W 닫기, Ctrl+Shift+T 다시 열기, Ctrl+Tab 옆 탭"
+        "이제 게임 안에서 설정을 바꿔요. 탭 줄의 [설정]이나 Alt+O를 누르면 단축키도 원하는 키로 바꿀 수 있어요",
+        "자주 함께 보는 탭을 묶음으로 저장해 두고 한 번에 열어요. 탭 줄의 + 옆에 있는 [묶음]을 누르세요",
+        "묶음을 열면 지금 탭 옆에 더해져요. 이미 열려 있는 화면은 또 열지 않아요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 28,
+      "downloads": 30,
       "versions": [
+        {
+          "tag": "v0.3.0-beta",
+          "date": "2026-12-26T02:30:50Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-25T13:59:34Z",
-          "downloads": 28
+          "downloads": 30
         }
       ],
       "issues": {

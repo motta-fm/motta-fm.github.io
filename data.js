@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-26T07:13:36.556Z",
-  "total": 34918,
+  "updated": "2026-12-26T09:03:53.646Z",
+  "total": 35120,
   "mods": {
     "playtime": {
       "tag": "v0.52.1-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5070,
+      "downloads": 5087,
       "versions": [
         {
           "tag": "v0.52.1-beta",
           "date": "2026-12-25T11:57:07Z",
-          "downloads": 241
+          "downloads": 258
         },
         {
           "tag": "v0.52.0-beta",
@@ -277,12 +277,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 14244,
+      "downloads": 14285,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-25T10:08:45Z",
-          "downloads": 692
+          "downloads": 732
         },
         {
           "tag": "v0.7.5-beta",
@@ -417,7 +417,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 262
+          "downloads": 263
         }
       ],
       "issues": {
@@ -449,7 +449,7 @@ window.MOD_DATA = {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
           "downloads": 48,
-          "updates": 322
+          "updates": 328
         },
         {
           "tag": "v1.1.1",
@@ -561,12 +561,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1024,
+      "downloads": 1029,
       "versions": [
         {
           "tag": "v0.7.1-beta",
           "date": "2026-12-26T01:22:39Z",
-          "downloads": 35
+          "downloads": 40
         },
         {
           "tag": "v0.7.0-beta",
@@ -648,12 +648,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2831,
+      "downloads": 2835,
       "versions": [
         {
           "tag": "v1.4.0",
           "date": "2026-12-23T10:24:45Z",
-          "downloads": 307
+          "downloads": 311
         },
         {
           "tag": "v1.3.0",
@@ -753,12 +753,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 638,
+      "downloads": 639,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 294
+          "downloads": 295
         },
         {
           "tag": "v0.1.3-beta",
@@ -790,12 +790,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3045,
+      "downloads": 3056,
       "versions": [
         {
           "tag": "v0.8.1-beta",
           "date": "2026-12-25T10:37:58Z",
-          "downloads": 234
+          "downloads": 245
         },
         {
           "tag": "v0.8.0-beta",
@@ -892,12 +892,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 6590,
+      "downloads": 6698,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-26T06:34:31Z",
-          "downloads": 42
+          "downloads": 150
         },
         {
           "tag": "v0.4.0-beta",
@@ -992,20 +992,25 @@ window.MOD_DATA = {
       }
     },
     "dof": {
-      "tag": "v1.10.1",
-      "date": "2026-12-24T14:28:48Z",
-      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.10.1/MOTTA-FM27-DirectorOfFootball-v1.10.1.zip",
-      "size": 3282559,
-      "file": "MOTTA-FM27-DirectorOfFootball-v1.10.1.zip",
+      "tag": "v1.11.0",
+      "date": "2026-12-26T09:01:36Z",
+      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.11.0/MOTTA-FM27-DirectorOfFootball-v1.11.0.zip",
+      "size": 3350070,
+      "file": "MOTTA-FM27-DirectorOfFootball-v1.11.0.zip",
       "notes": [
-        "새로 맡아 아직 전술이 없는 팀에서 경기 전날 게임이 튕기던 것을 고쳤습니다",
-        "감독이 안 쓰는 선수를 써 달라고 감독과 상의할 수 있습니다.",
-        "이야기가 잘되면 감독이 그 선수를 정한 횟수만큼 먼저 씁니다."
+        "단장실이 구단 색으로 바뀝니다.",
+        "선수를 사기 전에 감독과 상의할 수 있습니다.",
+        "추천을 안 따랐다고 바로 신뢰도가 깎이지 않습니다."
       ],
       "notesEn": [],
       "roadmap": [],
       "downloads": 504,
       "versions": [
+        {
+          "tag": "v1.11.0",
+          "date": "2026-12-26T09:01:36Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.10.1",
           "date": "2026-12-24T14:28:48Z",
@@ -1106,12 +1111,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 165,
+      "downloads": 166,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T02:25:31Z",
-          "downloads": 165
+          "downloads": 166
         }
       ],
       "issues": {
@@ -1133,12 +1138,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 223,
+      "downloads": 226,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-25T14:49:42Z",
-          "downloads": 44
+          "downloads": 47
         },
         {
           "tag": "v0.3.0-beta",
@@ -1180,12 +1185,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 71,
+      "downloads": 82,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-26T05:06:48Z",
-          "downloads": 18
+          "downloads": 29
         },
         {
           "tag": "v0.3.0-beta",

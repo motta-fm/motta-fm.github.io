@@ -269,8 +269,8 @@ window.MODS = [
     img: "tabs-1", imgAlt: "게임 화면 위의 탭 줄",
     shots: [
       { f: "tabs-1", alt: "선수단, 선수, 전술을 탭으로 열어 둔 화면" },
-      { f: "tabs-2", alt: "전술 탭: 보던 화면을 그대로 두고 옮겨 옴" },
-      { f: "tabs-3", alt: "탭을 오른쪽 클릭한 메뉴: 고정, 복제, 닫기, 다시 열기" }
+      { f: "tabs-sets", alt: "탭 묶음 창: 함께 보는 탭을 저장해 두고 한 번에 엶" },
+      { f: "tabs-settings", alt: "게임 안 설정 창: 단축키와 기능을 바꿈" }
     ],
     name: "작업 탭",
     tag: "선수도 전술도 인터넷 창처럼 탭으로", searchAlias: "탭 새 탭 브라우저 창 화면 전환 단축키 Ctrl+Tab Work Tabs",

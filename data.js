@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-26T03:58:07.513Z",
-  "total": 34538,
+  "updated": "2026-12-26T05:07:27.687Z",
+  "total": 34663,
   "mods": {
     "playtime": {
       "tag": "v0.52.1-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5035,
+      "downloads": 5046,
       "versions": [
         {
           "tag": "v0.52.1-beta",
           "date": "2026-12-25T11:57:07Z",
-          "downloads": 206
+          "downloads": 217
         },
         {
           "tag": "v0.52.0-beta",
@@ -277,12 +277,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 14130,
+      "downloads": 14174,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-25T10:08:45Z",
-          "downloads": 580
+          "downloads": 623
         },
         {
           "tag": "v0.7.5-beta",
@@ -417,7 +417,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 260
+          "downloads": 261
         }
       ],
       "issues": {
@@ -449,7 +449,7 @@ window.MOD_DATA = {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
           "downloads": 45,
-          "updates": 319
+          "updates": 321
         },
         {
           "tag": "v1.1.1",
@@ -561,12 +561,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1007,
+      "downloads": 1014,
       "versions": [
         {
           "tag": "v0.7.1-beta",
           "date": "2026-12-26T01:22:39Z",
-          "downloads": 18
+          "downloads": 25
         },
         {
           "tag": "v0.7.0-beta",
@@ -648,12 +648,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2822,
+      "downloads": 2825,
       "versions": [
         {
           "tag": "v1.4.0",
           "date": "2026-12-23T10:24:45Z",
-          "downloads": 298
+          "downloads": 301
         },
         {
           "tag": "v1.3.0",
@@ -790,12 +790,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3012,
+      "downloads": 3026,
       "versions": [
         {
           "tag": "v0.8.1-beta",
           "date": "2026-12-25T10:37:58Z",
-          "downloads": 201
+          "downloads": 215
         },
         {
           "tag": "v0.8.0-beta",
@@ -892,12 +892,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 6471,
+      "downloads": 6505,
       "versions": [
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-25T12:53:08Z",
-          "downloads": 447
+          "downloads": 481
         },
         {
           "tag": "v0.3.5-beta",
@@ -1128,12 +1128,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 207,
+      "downloads": 211,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-25T14:49:42Z",
-          "downloads": 28
+          "downloads": 32
         },
         {
           "tag": "v0.3.0-beta",
@@ -1163,24 +1163,29 @@ window.MOD_DATA = {
       }
     },
     "tabs": {
-      "tag": "v0.3.0-beta",
-      "date": "2026-12-26T02:30:50Z",
-      "url": "https://github.com/wakoop/fm27-work-tabs-kr/releases/download/v0.3.0-beta/MOTTA-FM27-WorkTabs-v0.3.0-beta.zip",
-      "size": 126278,
-      "file": "MOTTA-FM27-WorkTabs-v0.3.0-beta.zip",
+      "tag": "v0.3.1-beta",
+      "date": "2026-12-26T05:06:48Z",
+      "url": "https://github.com/wakoop/fm27-work-tabs-kr/releases/download/v0.3.1-beta/MOTTA-FM27-WorkTabs-v0.3.1-beta.zip",
+      "size": 127358,
+      "file": "MOTTA-FM27-WorkTabs-v0.3.1-beta.zip",
       "notes": [
-        "이제 게임 안에서 설정을 바꿔요. 탭 줄의 [설정]이나 Alt+O를 누르면 단축키도 원하는 키로 바꿀 수 있어요",
-        "자주 함께 보는 탭을 묶음으로 저장해 두고 한 번에 열어요. 탭 줄의 + 옆에 있는 [묶음]을 누르세요",
-        "묶음을 열면 지금 탭 옆에 더해져요. 이미 열려 있는 화면은 또 열지 않아요"
+        "경기 화면 위에 탭 줄이 뜨던 문제를 고쳤어요. 경기에 들어가서 경기 뒤 속보 화면을 지날 때까지 탭 줄이 나오지 않아요",
+        "경기가 끝나고 메뉴 화면으로 나오면 열어 둔 탭이 그대로 돌아와요",
+        "경기 중에는 작업 탭이 쉬어요. 탭을 열고 옮기는 단축키도 경기가 끝난 뒤에 다시 들어요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 45,
+      "downloads": 53,
       "versions": [
+        {
+          "tag": "v0.3.1-beta",
+          "date": "2026-12-26T05:06:48Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.3.0-beta",
           "date": "2026-12-26T02:30:50Z",
-          "downloads": 15
+          "downloads": 23
         },
         {
           "tag": "v0.2.0-beta",

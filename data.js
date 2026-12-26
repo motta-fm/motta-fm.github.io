@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-26T13:00:41.339Z",
-  "total": 35523,
+  "updated": "2026-12-26T13:52:06.136Z",
+  "total": 35600,
   "mods": {
     "playtime": {
       "tag": "v0.52.1-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5116,
+      "downloads": 5119,
       "versions": [
         {
           "tag": "v0.52.1-beta",
           "date": "2026-12-25T11:57:07Z",
-          "downloads": 287
+          "downloads": 290
         },
         {
           "tag": "v0.52.0-beta",
@@ -277,12 +277,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 14362,
+      "downloads": 14380,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-25T10:08:45Z",
-          "downloads": 808
+          "downloads": 825
         },
         {
           "tag": "v0.7.5-beta",
@@ -417,7 +417,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 264
+          "downloads": 265
         }
       ],
       "issues": {
@@ -561,12 +561,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1044,
+      "downloads": 1049,
       "versions": [
         {
           "tag": "v0.7.1-beta",
           "date": "2026-12-26T01:22:39Z",
-          "downloads": 55
+          "downloads": 60
         },
         {
           "tag": "v0.7.0-beta",
@@ -636,24 +636,29 @@ window.MOD_DATA = {
       }
     },
     "recap": {
-      "tag": "v1.4.0",
-      "date": "2026-12-23T10:24:45Z",
-      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v1.4.0/fm27-season-recap-kr-v1.4.0-release.zip",
-      "size": 6150460,
-      "file": "fm27-season-recap-kr-v1.4.0-release.zip",
+      "tag": "v2.0.0",
+      "date": "2026-12-26T13:51:11Z",
+      "url": "https://github.com/wakoop/fm27-season-recap-kr/releases/download/v2.0.0/fm27-season-recap-kr-v2.0.0-release.zip",
+      "size": 6354278,
+      "file": "fm27-season-recap-kr-v2.0.0-release.zip",
       "notes": [
-        "이야기에 '평가'와 '억까' 장이 생겼습니다.",
-        "기록실에 '평가'와 '억까' 페이지가 생겼고, 대회 페이지에 공식전 합계가 나옵니다.",
-        "[글로 복사]를 누르면 시즌 성적이 글로 복사됩니다."
+        "이야기가 아홉 쪽이 됐습니다.",
+        "시즌 포스터를 4K 이미지로 저장할 수 있습니다.",
+        "흐름에서 시즌을 처음부터 차례로 재생할 수 있습니다."
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2841,
+      "downloads": 2843,
       "versions": [
+        {
+          "tag": "v2.0.0",
+          "date": "2026-12-26T13:51:11Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.4.0",
           "date": "2026-12-23T10:24:45Z",
-          "downloads": 317
+          "downloads": 319
         },
         {
           "tag": "v1.3.0",
@@ -790,12 +795,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3075,
+      "downloads": 3078,
       "versions": [
         {
           "tag": "v0.8.1-beta",
           "date": "2026-12-25T10:37:58Z",
-          "downloads": 264
+          "downloads": 267
         },
         {
           "tag": "v0.8.0-beta",
@@ -892,12 +897,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 6894,
+      "downloads": 6927,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-26T06:34:31Z",
-          "downloads": 346
+          "downloads": 379
         },
         {
           "tag": "v0.4.0-beta",
@@ -1004,12 +1009,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 522,
+      "downloads": 524,
       "versions": [
         {
           "tag": "v1.11.0",
           "date": "2026-12-26T09:01:36Z",
-          "downloads": 18
+          "downloads": 20
         },
         {
           "tag": "v1.10.1",
@@ -1111,12 +1116,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 187,
+      "downloads": 194,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-26T11:56:59Z",
-          "downloads": 19
+          "downloads": 26
         },
         {
           "tag": "v0.1.0-beta",
@@ -1143,12 +1148,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 234,
+      "downloads": 236,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-25T14:49:42Z",
-          "downloads": 55
+          "downloads": 57
         },
         {
           "tag": "v0.3.0-beta",
@@ -1190,12 +1195,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 93,
+      "downloads": 95,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-26T05:06:48Z",
-          "downloads": 40
+          "downloads": 42
         },
         {
           "tag": "v0.3.0-beta",

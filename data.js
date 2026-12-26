@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-26T05:07:27.687Z",
-  "total": 34663,
+  "updated": "2026-12-26T06:35:03.392Z",
+  "total": 34829,
   "mods": {
     "playtime": {
       "tag": "v0.52.1-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5046,
+      "downloads": 5064,
       "versions": [
         {
           "tag": "v0.52.1-beta",
           "date": "2026-12-25T11:57:07Z",
-          "downloads": 217
+          "downloads": 235
         },
         {
           "tag": "v0.52.0-beta",
@@ -277,12 +277,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 14174,
+      "downloads": 14223,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-25T10:08:45Z",
-          "downloads": 623
+          "downloads": 672
         },
         {
           "tag": "v0.7.5-beta",
@@ -443,12 +443,12 @@ window.MOD_DATA = {
         "New [Easy] settings: choose positions, age and money to spend, and today's players follow them"
       ],
       "roadmap": [],
-      "downloads": 510,
+      "downloads": 512,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
-          "downloads": 45,
+          "downloads": 47,
           "updates": 321
         },
         {
@@ -561,12 +561,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1014,
+      "downloads": 1022,
       "versions": [
         {
           "tag": "v0.7.1-beta",
           "date": "2026-12-26T01:22:39Z",
-          "downloads": 25
+          "downloads": 33
         },
         {
           "tag": "v0.7.0-beta",
@@ -648,12 +648,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2825,
+      "downloads": 2829,
       "versions": [
         {
           "tag": "v1.4.0",
           "date": "2026-12-23T10:24:45Z",
-          "downloads": 301
+          "downloads": 305
         },
         {
           "tag": "v1.3.0",
@@ -753,12 +753,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 635,
+      "downloads": 637,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 291
+          "downloads": 293
         },
         {
           "tag": "v0.1.3-beta",
@@ -790,12 +790,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3026,
+      "downloads": 3041,
       "versions": [
         {
           "tag": "v0.8.1-beta",
           "date": "2026-12-25T10:37:58Z",
-          "downloads": 215
+          "downloads": 230
         },
         {
           "tag": "v0.8.0-beta",
@@ -880,24 +880,29 @@ window.MOD_DATA = {
       }
     },
     "complaint": {
-      "tag": "v0.4.0-beta",
-      "date": "2026-12-25T12:53:08Z",
-      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.4.0-beta/MOTTA-FM27-ComplaintTuner-v0.4.0-beta.zip",
-      "size": 1377778,
-      "file": "MOTTA-FM27-ComplaintTuner-v0.4.0-beta.zip",
+      "tag": "v0.4.1-beta",
+      "date": "2026-12-26T06:34:31Z",
+      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.4.1-beta/MOTTA-FM27-ComplaintTuner-v0.4.1-beta.zip",
+      "size": 1401465,
+      "file": "MOTTA-FM27-ComplaintTuner-v0.4.1-beta.zip",
       "notes": [
-        "설정 창을 새로 배치했어요: 여섯 화면의 크기가 같고, 지금 숫자면 어떻게 되는지 '적용 예시'로 바로 보여요",
-        "국내 컵 보호의 처음 값을 100%에서 70%로 바꿨어요. 이미 쓰던 분의 값은 그대로예요",
-        "추천 설정 '현실적'과 '균형'의 숫자를 바꿨어요. 전에 고른 숫자는 그대로 두고 '직접 설정'으로 보여요. 마우스를 올리면 바뀔 숫자가 미리 보여요"
+        "대표팀에 뽑히려고 소속팀에서 더 뛰고 싶다는 새 불만을 우리 구단에서만 막을 수 있어요",
+        "Ctrl + Shift + B로 설정을 열고 추천 설정 위의 ‘대표팀 출전 요구 차단’을 켜세요. 처음에는 꺼져 있어요",
+        "이미 생긴 불만과 약속은 남아요. 출전 보호를 모두 끄면 차단도 잠시 멈춰요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 6505,
+      "downloads": 6546,
       "versions": [
+        {
+          "tag": "v0.4.1-beta",
+          "date": "2026-12-26T06:34:31Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.4.0-beta",
           "date": "2026-12-25T12:53:08Z",
-          "downloads": 481
+          "downloads": 522
         },
         {
           "tag": "v0.3.5-beta",
@@ -999,12 +1004,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 502,
+      "downloads": 503,
       "versions": [
         {
           "tag": "v1.10.1",
           "date": "2026-12-24T14:28:48Z",
-          "downloads": 39
+          "downloads": 40
         },
         {
           "tag": "v1.10.0",
@@ -1101,12 +1106,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 162,
+      "downloads": 163,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T02:25:31Z",
-          "downloads": 162
+          "downloads": 163
         }
       ],
       "issues": {
@@ -1128,12 +1133,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 211,
+      "downloads": 221,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-25T14:49:42Z",
-          "downloads": 32
+          "downloads": 42
         },
         {
           "tag": "v0.3.0-beta",
@@ -1175,12 +1180,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 53,
+      "downloads": 68,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-26T05:06:48Z",
-          "downloads": 0
+          "downloads": 15
         },
         {
           "tag": "v0.3.0-beta",

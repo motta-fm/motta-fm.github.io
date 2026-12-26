@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-26T09:50:36.371Z",
-  "total": 35198,
+  "updated": "2026-12-26T11:57:50.577Z",
+  "total": 35401,
   "mods": {
     "playtime": {
       "tag": "v0.52.1-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5095,
+      "downloads": 5110,
       "versions": [
         {
           "tag": "v0.52.1-beta",
           "date": "2026-12-25T11:57:07Z",
-          "downloads": 266
+          "downloads": 281
         },
         {
           "tag": "v0.52.0-beta",
@@ -277,12 +277,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 14297,
+      "downloads": 14336,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-25T10:08:45Z",
-          "downloads": 744
+          "downloads": 783
         },
         {
           "tag": "v0.7.5-beta",
@@ -449,7 +449,7 @@ window.MOD_DATA = {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
           "downloads": 48,
-          "updates": 329
+          "updates": 331
         },
         {
           "tag": "v1.1.1",
@@ -561,12 +561,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1030,
+      "downloads": 1040,
       "versions": [
         {
           "tag": "v0.7.1-beta",
           "date": "2026-12-26T01:22:39Z",
-          "downloads": 41
+          "downloads": 51
         },
         {
           "tag": "v0.7.0-beta",
@@ -648,12 +648,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2837,
+      "downloads": 2841,
       "versions": [
         {
           "tag": "v1.4.0",
           "date": "2026-12-23T10:24:45Z",
-          "downloads": 313
+          "downloads": 317
         },
         {
           "tag": "v1.3.0",
@@ -753,12 +753,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 641,
+      "downloads": 642,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 297
+          "downloads": 298
         },
         {
           "tag": "v0.1.3-beta",
@@ -790,12 +790,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3062,
+      "downloads": 3072,
       "versions": [
         {
           "tag": "v0.8.1-beta",
           "date": "2026-12-25T10:37:58Z",
-          "downloads": 251
+          "downloads": 261
         },
         {
           "tag": "v0.8.0-beta",
@@ -892,12 +892,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 6738,
+      "downloads": 6837,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-26T06:34:31Z",
-          "downloads": 190
+          "downloads": 289
         },
         {
           "tag": "v0.4.0-beta",
@@ -1004,12 +1004,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 508,
+      "downloads": 520,
       "versions": [
         {
           "tag": "v1.11.0",
           "date": "2026-12-26T09:01:36Z",
-          "downloads": 4
+          "downloads": 16
         },
         {
           "tag": "v1.10.1",
@@ -1099,24 +1099,29 @@ window.MOD_DATA = {
       }
     },
     "pk": {
-      "tag": "v0.1.0-beta",
-      "date": "2026-12-21T02:25:31Z",
-      "url": "https://github.com/wakoop/fm27-pk-tuner-kr/releases/download/v0.1.0-beta/MOTTA-FM27-PkTuner-v0.1.0-beta.zip",
-      "size": 1327382,
-      "file": "MOTTA-FM27-PkTuner-v0.1.0-beta.zip",
+      "tag": "v0.2.0-beta",
+      "date": "2026-12-26T11:56:59Z",
+      "url": "https://github.com/wakoop/fm27-pk-tuner-kr/releases/download/v0.2.0-beta/MOTTA-FM27-PkTuner-v0.2.0-beta.zip",
+      "size": 1358266,
+      "file": "MOTTA-FM27-PkTuner-v0.2.0-beta.zip",
       "notes": [
-        "처음 판: PK 다섯 종류(강하게, 구석, 낮은 구석, 보통, 칩)를 100번 중 몇 번 찰지, 몇 번 넣을지 정할 수 있어요",
-        "Ctrl+P로 설정 창을 열어요. 바꾸면 다음 PK부터 적용되고, 단축키는 창에서 바꿀 수 있어요",
-        "모든 구단, 우리 팀만, 상대 팀만, 내 경기 두 팀 중에서 누구의 PK에 적용할지 골라요"
+        "설정 창에서 다섯 가지 킥의 그림과 실제 적용 비율을 함께 볼 수 있어요",
+        "파넨카 빈도를 2로 낮추거나 끄고, 다섯 가지 킥을 고르게 나눌 수 있어요",
+        "성공률을 정하면 킥 종류에 따라 빗나가는 방향과 골키퍼가 몸을 던지는 거리가 달라져요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 167,
+      "downloads": 168,
       "versions": [
+        {
+          "tag": "v0.2.0-beta",
+          "date": "2026-12-26T11:56:59Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-21T02:25:31Z",
-          "downloads": 167
+          "downloads": 168
         }
       ],
       "issues": {
@@ -1138,12 +1143,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 227,
+      "downloads": 232,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-25T14:49:42Z",
-          "downloads": 48
+          "downloads": 53
         },
         {
           "tag": "v0.3.0-beta",
@@ -1185,12 +1190,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 83,
+      "downloads": 90,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-26T05:06:48Z",
-          "downloads": 30
+          "downloads": 37
         },
         {
           "tag": "v0.3.0-beta",

@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-27T09:52:26.925Z",
-  "total": 37105,
+  "updated": "2026-12-27T10:07:32.490Z",
+  "total": 37126,
   "mods": {
     "playtime": {
       "tag": "v0.53.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5318,
+      "downloads": 5319,
       "versions": [
         {
           "tag": "v0.53.0-beta",
           "date": "2026-12-27T05:50:17Z",
-          "downloads": 135
+          "downloads": 136
         },
         {
           "tag": "v0.52.1-beta",
@@ -282,12 +282,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 14636,
+      "downloads": 14641,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-25T10:08:45Z",
-          "downloads": 1079
+          "downloads": 1084
         },
         {
           "tag": "v0.7.5-beta",
@@ -432,24 +432,29 @@ window.MOD_DATA = {
       }
     },
     "transfer": {
-      "tag": "v1.2.0",
-      "date": "2026-12-22T10:29:31Z",
-      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.2.0/MOTTA-FM27TransferAlert-1.2.0.zip",
-      "size": 1596044,
-      "file": "MOTTA-FM27TransferAlert-1.2.0.zip",
+      "tag": "v1.2.1",
+      "date": "2026-12-27T10:05:53Z",
+      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.2.1/MOTTA-FM27TransferAlert-1.2.1.zip",
+      "size": 1602565,
+      "file": "MOTTA-FM27TransferAlert-1.2.1.zip",
       "notes": [
-        "첫 화면이 '오늘 볼 선수'로 바뀌었어요. 먼저 볼 선수 한 명과 그 까닭, 다음으로 볼 네 명을 골라 드려요",
-        "마감까지 남은 날과 구단 예산이 첫 화면에 나와요",
-        "[쉬운 설정]이 생겼어요. 자리·나이·쓸 돈을 정하면 오늘 볼 선수를 거기에 맞춰 골라요"
+        "'오늘 볼 선수'와 하루 카드에서 내 팀 선수를 뺐어요. 전체 목록에는 그대로 나와요",
+        "저장하다 게임이 꺼져도 찜한 선수, 숨긴 선수, 지난 알림이 남아요. 깨진 기록 파일은 지우지 않고 사본을 남겨요",
+        "저장한 필터 조합이 사라질 수 있던 문제를 고쳤어요"
       ],
       "notesEn": [
-        "New first screen, 'Today's players': one player to see first, the reasons why, and four more to look at",
-        "Days left to the deadline and your club budget are on the first screen",
-        "New [Easy] settings: choose positions, age and money to spend, and today's players follow them"
+        "Your own players no longer show up in 'Today's players' or on the daily card. They stay in the full list",
+        "Stars, hidden players and past alerts survive a crash while saving. A damaged file is kept as a copy",
+        "Fixed saved filter sets that could disappear"
       ],
       "roadmap": [],
       "downloads": 537,
       "versions": [
+        {
+          "tag": "v1.2.1",
+          "date": "2026-12-27T10:05:53Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
@@ -653,12 +658,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3125,
+      "downloads": 3131,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 282
+          "downloads": 288
         },
         {
           "tag": "v1.4.0",
@@ -800,12 +805,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3234,
+      "downloads": 3239,
       "versions": [
         {
           "tag": "v0.8.2-beta",
           "date": "2026-12-27T06:11:31Z",
-          "downloads": 107
+          "downloads": 112
         },
         {
           "tag": "v0.8.1-beta",
@@ -907,12 +912,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 7291,
+      "downloads": 7293,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-26T06:34:31Z",
-          "downloads": 743
+          "downloads": 745
         },
         {
           "tag": "v0.4.0-beta",
@@ -1126,12 +1131,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 265,
+      "downloads": 267,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-26T11:56:59Z",
-          "downloads": 97
+          "downloads": 99
         },
         {
           "tag": "v0.1.0-beta",

@@ -1,5 +1,5 @@
 window.MOD_DATA = {
-  "updated": "2026-12-27T01:17:26.428Z",
+  "updated": "2026-12-27T01:21:57.292Z",
   "total": 36199,
   "mods": {
     "playtime": {
@@ -1136,20 +1136,24 @@ window.MOD_DATA = {
       }
     },
     "truth": {
-      "tag": "v0.3.1-beta",
-      "date": "2026-12-25T14:49:42Z",
-      "url": "https://github.com/wakoop/fm27-truth-room-kr/releases/download/v0.3.1-beta/MOTTA-FM27-TruthRoom-v0.3.1-beta.zip",
-      "size": 89427063,
-      "file": "MOTTA-FM27-TruthRoom-v0.3.1-beta.zip",
+      "tag": "v0.3.2-beta",
+      "date": "2026-12-27T01:21:03Z",
+      "url": "https://github.com/wakoop/fm27-truth-room-kr/releases/download/v0.3.2-beta/MOTTA-FM27-TruthRoom-v0.3.2-beta.zip",
+      "size": 89431140,
+      "file": "MOTTA-FM27-TruthRoom-v0.3.2-beta.zip",
       "notes": [
-        "빠따로 맞은 뒤 그림에서 유니폼 소매 색이 바뀌고 무늬가 밀리던 것을 고쳤어요",
-        "어깨와 옆구리에 서던 줄, 깃 둘레의 점, 가슴의 방패 자국처럼 유니폼에 남던 흠을 지웠어요",
-        "골키퍼 유니폼도 맞기 전과 뒤에 같은 옷으로 보이고, 가슴의 구단 문장이 또렷해졌어요"
+        "에디터로 새로 만든 선수가 진실의 방 명단에 나오지 않던 것을 고쳤어요",
+        "다음 업데이트부터는 게임을 켤 때 새 버전을 받아 바로 바뀌어요. 인터넷이 느리면 전처럼 다음에 켤 때 바뀌어요"
       ],
       "notesEn": [],
       "roadmap": [],
       "downloads": 240,
       "versions": [
+        {
+          "tag": "v0.3.2-beta",
+          "date": "2026-12-27T01:21:03Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-25T14:49:42Z",

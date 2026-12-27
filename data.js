@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-27T01:21:57.292Z",
-  "total": 36199,
+  "updated": "2026-12-27T04:01:58.009Z",
+  "total": 36390,
   "mods": {
     "playtime": {
       "tag": "v0.52.1-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5159,
+      "downloads": 5165,
       "versions": [
         {
           "tag": "v0.52.1-beta",
           "date": "2026-12-25T11:57:07Z",
-          "downloads": 330
+          "downloads": 336
         },
         {
           "tag": "v0.52.0-beta",
@@ -277,12 +277,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 14480,
+      "downloads": 14511,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-25T10:08:45Z",
-          "downloads": 924
+          "downloads": 955
         },
         {
           "tag": "v0.7.5-beta",
@@ -443,13 +443,13 @@ window.MOD_DATA = {
         "New [Easy] settings: choose positions, age and money to spend, and today's players follow them"
       ],
       "roadmap": [],
-      "downloads": 522,
+      "downloads": 528,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
-          "downloads": 57,
-          "updates": 339
+          "downloads": 63,
+          "updates": 340
         },
         {
           "tag": "v1.1.1",
@@ -561,12 +561,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1072,
+      "downloads": 1077,
       "versions": [
         {
           "tag": "v0.7.1-beta",
           "date": "2026-12-26T01:22:39Z",
-          "downloads": 83
+          "downloads": 88
         },
         {
           "tag": "v0.7.0-beta",
@@ -648,12 +648,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 2982,
+      "downloads": 3030,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 139
+          "downloads": 187
         },
         {
           "tag": "v1.4.0",
@@ -758,12 +758,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 650,
+      "downloads": 653,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 306
+          "downloads": 309
         },
         {
           "tag": "v0.1.3-beta",
@@ -795,12 +795,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3112,
+      "downloads": 3117,
       "versions": [
         {
           "tag": "v0.8.1-beta",
           "date": "2026-12-25T10:37:58Z",
-          "downloads": 301
+          "downloads": 306
         },
         {
           "tag": "v0.8.0-beta",
@@ -897,12 +897,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 7119,
+      "downloads": 7164,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-26T06:34:31Z",
-          "downloads": 571
+          "downloads": 616
         },
         {
           "tag": "v0.4.0-beta",
@@ -1009,12 +1009,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 532,
+      "downloads": 536,
       "versions": [
         {
           "tag": "v1.11.0",
           "date": "2026-12-26T09:01:36Z",
-          "downloads": 28
+          "downloads": 32
         },
         {
           "tag": "v1.10.1",
@@ -1116,12 +1116,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 222,
+      "downloads": 238,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-26T11:56:59Z",
-          "downloads": 54
+          "downloads": 70
         },
         {
           "tag": "v0.1.0-beta",
@@ -1147,12 +1147,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 240,
+      "downloads": 259,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-27T01:21:03Z",
-          "downloads": 0
+          "downloads": 19
         },
         {
           "tag": "v0.3.1-beta",
@@ -1199,12 +1199,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 109,
+      "downloads": 112,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-26T05:06:48Z",
-          "downloads": 56
+          "downloads": 59
         },
         {
           "tag": "v0.3.0-beta",

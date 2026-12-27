@@ -1,5 +1,5 @@
 // 모드 자료. 내용은 각 저장소 README와 릴리스 노트 원문에서 가져왔다(2026-12-05).
-// shots: 게임에서 직접 찍은 화면과 모드별 소개 표지. img/<이름>.webp(1600), <이름>-800.webp, <이름>-400.webp 세 크기가 있어야 한다.
+// shots: 게임에서 직접 찍은 화면. 큰 제목이 든 색 바탕 소개 표지는 쓰지 않는다(2026-12-27, 파일은 img/에 남김). img/<이름>.webp(1600), <이름>-800.webp, <이름>-400.webp 세 크기가 있어야 한다.
 // 카드 그림은 img/card-<id>.webp(800)와 card-<id>-400.webp: 목록과 추천 영역에서 사용.
 // tag: 카드에 쓰는 짧은 한 줄. also: 그 모드를 보는 사람에게 같이 권하는 모드 둘과 까닭(2026-12-09, 3초 테스트).
 // 버전·날짜·파일·바뀐 점·받은 횟수는 GitHub에서 그때그때 읽는다.
@@ -9,9 +9,8 @@ window.OWNER = "wakoop";
 window.MODS = [
   {
     id: "playtime", repo: "fm27-playtime-chat-kr", asset: /PlaytimeChat.*\.zip$/i,
-    img: "playtime-cover", imgAlt: "출전시간 알림 & 단톡방 소개 표지",
+    img: "playtime-1", imgAlt: "선수단 단톡방: 선수들이 떠드는 대화",
     shots: [
-      { f: "playtime-cover", alt: "출전시간 알림 & 단톡방 · 출전 약속을 챙기고 선수들과 대화하세요" },
       { f: "playtime-1", alt: "선수단 단톡방: 선수들이 떠드는 대화" },
       { f: "playtime-2", alt: "설정: 점검 주기와 로테이션 도우미" },
       { f: "playtime-3", alt: "메시지함 점검 카드: 먼저 챙길 선수" },
@@ -59,9 +58,8 @@ window.MODS = [
   },
   {
     id: "transfer", repo: "FM27TransferAlert", asset: /TransferAlert.*\.zip$/i,
-    img: "transfer-cover", imgAlt: "이적시장 마감 알림 소개 표지",
+    img: "transfer-today", imgAlt: "오늘 볼 선수: 마감까지 남은 날과 먼저 볼 선수 다섯 명",
     shots: [
-      { f: "transfer-cover", alt: "이적시장 마감 알림 · 마감 직전, 몸값이 떨어진 선수를 찾아보세요" },
       { f: "transfer-today", alt: "오늘 볼 선수: 마감까지 남은 날과 먼저 볼 선수 다섯 명" },
       { f: "transfer-list", alt: "전체 목록: 몸값이 떨어진 선수와 명단에 오른 선수" },
       { f: "transfer-alerts", alt: "알림 카드: 오늘 볼 선수와 찜한 선수 소식" }
@@ -79,9 +77,8 @@ window.MODS = [
   },
   {
     id: "hotline", repo: "fm27-hotline-kr", asset: /Hotline.*\.zip$/i,
-    img: "hotline-cover", imgAlt: "구단주 핫라인 소개 표지",
+    img: "hotline-1", imgAlt: "요구: 진행 중인 요구, 지금 할 일과 결과, 협상권 쓰기",
     shots: [
-      { f: "hotline-cover", alt: "구단주 핫라인 · 구단주가 보낸 요구에 직접 답하세요" },
       { f: "hotline-1", alt: "요구: 진행 중인 요구, 지금 할 일과 결과, 협상권 쓰기" },
       { f: "hotline-2", alt: "협상권 쓰기: 쓸 곳 다섯과 값" },
       { f: "hotline-3", alt: "구단주 특별 면담: 셋 가운데 하나를 부탁하고 말투를 고름" },
@@ -155,9 +152,8 @@ window.MODS = [
   },
   {
     id: "loan", repo: "fm27-loan-fit-kr", asset: /LoanFit.*\.zip$/i,
-    img: "loan-cover", imgAlt: "임대 주전 경쟁 소개 표지",
+    img: "loan-1", imgAlt: "주전 판정: 시즌 끝까지 남은 경기, 결론과 까닭, 그 자리 순위",
     shots: [
-      { f: "loan-cover", alt: "임대 주전 경쟁 · 이 팀에 임대 보내면 주전으로 뛸까요?" },
       { f: "loan-1", alt: "주전 판정: 시즌 끝까지 남은 경기, 결론과 까닭, 그 자리 순위" },
       { f: "loan-2", alt: "임대 제의에서 열기: 제의한 구단, 임대 조건, 약속과 판정이 다를 때의 안내" },
       { f: "loan-3", alt: "구단 비교: 판정해 본 구단을 좋은 순서로 보기" },
@@ -178,9 +174,8 @@ window.MODS = [
   },
   {
     id: "complaint", repo: "fm27-complaint-tuner-kr", asset: /ComplaintTuner.*\.zip$/i,
-    img: "complaint-cover", imgAlt: "출전 불만·재계약 요구 줄이기 소개 표지",
+    img: "complaint-1", imgAlt: "설정 창: 기능 여섯과 부상 복귀 보호 화면",
     shots: [
-      { f: "complaint-cover", alt: "출전 불만·재계약 요구 줄이기 · 컵 경기 휴식과 부상 복귀 때 불만을 줄여요" },
       { f: "complaint-1", alt: "설정 창: 기능 여섯과 부상 복귀 보호 화면" },
       { f: "complaint-2", alt: "컵 경기 결장 보호와 재계약 요구 간격 화면: 숫자를 직접 정함" },
       { f: "complaint-3", alt: "모드를 끄고 한 번, 켜고 한 번 돌린 결과" }
@@ -199,9 +194,8 @@ window.MODS = [
   },
   {
     id: "dof", editorRequired: true, repo: "fm27-director-of-football-kr", asset: /DirectorOfFootball.*\.zip$/i,
-    img: "dof-cover", imgAlt: "단장 모드 소개 표지",
+    img: "dof-4", imgAlt: "단장 경력서: 마친 시즌의 순위와 성적, 이사회 만족도가 한 줄씩 쌓임",
     shots: [
-      { f: "dof-cover", alt: "단장 모드 소개 표지 · 감독을 선임하고 선수 영입을 결정하세요" },
       { f: "dof-4", alt: "단장 경력서: 마친 시즌의 순위와 성적, 이사회 만족도가 한 줄씩 쌓임" },
       { f: "dof-5", alt: "3년 계획: 이사회가 앞으로 어떤 구단을 만들지 묻고 넷 가운데 하나를 고름" },
       { f: "dof-6", alt: "낸 3년 계획: 해마다 지킬 것과 이번 시즌의 진행" },

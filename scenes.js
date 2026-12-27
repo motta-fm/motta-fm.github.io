@@ -3,13 +3,13 @@
 const scenes = {
   playtime:  ["playtime-1", 28, 164, 118, 61],
   chore:     ["chore-training", 112, 70, 113, 63],
-  transfer:  ["transfer-cover", 219, 151, 157, 96],
-  hotline:   ["hotline-cover", 36, 139, 242, 110],
+  transfer:  ["transfer-today", 194, 102, 145, 59],
+  hotline:   ["hotline-1", 27, 81, 92, 39],
   recap:     ["recap-story-5", 8, 46, 246, 68],
   advice:    ["card-advice", 6, 56, 269, 127],
-  loan:      ["loan-cover", 159, 124, 220, 99],
-  complaint: ["complaint-cover", 22, 142, 82, 45],
-  dof:       ["card-dof", 34, 180, 171, 69],
+  loan:      ["loan-1", 27, 120, 138, 44],
+  complaint: ["complaint-1", 165, 84, 50, 34],
+  dof:       ["dof-2", 104, 31, 189, 70],
   pk:        ["pk-1", 68, 50, 81, 67],
   truth:     ["truth-1", 78, 20, 190, 95],
   tabs:      ["tabs-1", 38, 26, 200, 96]

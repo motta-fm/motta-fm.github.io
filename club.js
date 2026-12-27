@@ -104,18 +104,19 @@ window.refreshGuide=()=>{
   ["Install","Quit FM27 and run <code>Install_Mac.command</code> in the extracted folder."]
  ]:[
   ["Download",get+"<br>On GitHub, choose the mod ZIP instead of Source code."],
-  ["Extract and install","Close FM27. Right-click the ZIP, choose Extract All, then run <code>Install_FM27.cmd</code>."],
-  ["Follow the prompts","Select the "+platform+" game folder if asked. The installer sets up missing BepInEx files. If prompted, launch FM27 to the main menu and quit."]
+  ["Extract and install","Close FM27. Right-click the ZIP, choose Extract All, then run <code>Install_FM27.cmd</code>. If “Windows protected your PC” appears, choose More info, then Run anyway. Windows shows it for files it does not recognise yet."],
+  ["Follow the prompts","Select the "+platform+" game folder if asked. The installer sets up missing BepInEx files. If prompted, launch FM27 to the main menu and quit. The first launch can take a few minutes and may open a black window. This is normal."+(os==="gamepass"?" Then press Enter in the installer window.":"")]
  ]):mac?[
   ["Mac 환경 확인",'애플 실리콘(M1 이상)의 Steam·Epic판에서 <a href="https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified">맥용 BepInEx 안내</a>를 따라 준비하세요.'],
   ["모드 ZIP 풀기",get+"<br>내려받은 ZIP을 두 번 클릭하세요."],
   ["게임을 끄고 설치","압축을 푼 폴더의 <code>Install_Mac.command</code>를 실행하세요."]
  ]:[
   ["모드 받기",get+'<br>GitHub에서 직접 받을 때는 <i>Source code</i> 대신 모드 ZIP을 고르세요.'],
-  ["압축 풀고 설치하기","FM27을 끄고 ZIP을 우클릭해 ‘모두 압축 풀기’를 선택하세요. 풀린 폴더의 <code>Install_FM27.cmd</code>를 실행하세요."],
-  ["설치 창 안내 따르기","선택 창이 뜨면 "+platform+" 폴더를 고르세요. BepInEx가 없으면 자동으로 설치합니다. 게임 실행을 요청하면 메인 메뉴까지 연 뒤 종료하세요."]
+  ["압축 풀고 설치하기","FM27을 끄고 ZIP을 우클릭해 ‘모두 압축 풀기’를 선택하세요. 풀린 폴더의 <code>Install_FM27.cmd</code>를 실행하세요. ‘Windows의 PC 보호’ 창이 뜨면 ‘추가 정보’, ‘실행’을 차례로 누르세요. 널리 알려지지 않은 파일을 처음 열 때 뜨는 창입니다."],
+  ["설치 창 안내 따르기","선택 창이 뜨면 "+platform+" 폴더를 고르세요. BepInEx가 없으면 자동으로 설치합니다. 게임 실행을 요청하면 메인 메뉴까지 연 뒤 종료하세요. 처음에는 몇 분 걸리거나 검은 창이 함께 뜰 수 있습니다. 고장이 아닙니다."+(os==="gamepass"?" 종료한 뒤 설치 창에서 Enter를 누르세요.":"")]
  ];
  el("guide").innerHTML=steps.map(([title,body])=>'<li><h3>'+title+'</h3><p>'+body+'</p></li>').join("");
+ if(m.guideImg&&!EN&&!mac)el("guide").lastElementChild.insertAdjacentHTML("beforeend",`<details class="guide-img"><summary>그림으로 보는 설치 순서</summary><a href="${esc(m.guideImg.src)}"><img src="${esc(m.guideImg.src)}" width="${m.guideImg.w}" height="${m.guideImg.h}" alt="${esc(m.name)} 설치 순서 그림" loading="lazy"></a></details>`);
  el("checkMod").innerHTML=`<b>${tr("설치 후 확인","After installation")}</b><span>${esc(m.opens)}</span><span>${esc(mac?m.compat.lang:m.needs)}</span>`;
 };
 for(const b of el("platforms").children)b.onclick=()=>{window.choosePlatform(b.dataset.os);el("install").scrollIntoView()};

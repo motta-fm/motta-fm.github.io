@@ -553,3 +553,7 @@ body:has(#picker[open]){overflow:hidden}
  #picker .picker-actions{flex-wrap:wrap}
  #picker #downloadSelected{font-size:13px}
 }
+.guide-img{margin:12px 0 0 32px}
+.guide-img summary{cursor:pointer;color:var(--blue);font-size:15px}
+.guide-img img{display:block;width:100%;height:auto;margin-top:12px;border:1px solid var(--line);border-radius:6px}
+@media(max-width:600px){.guide-img{margin-left:0}}

@@ -276,6 +276,7 @@ window.MODS = [
       { f: "tabs-sets", alt: "탭 묶음 창: 함께 보는 탭을 저장해 두고 한 번에 엶" },
       { f: "tabs-settings", alt: "게임 안 설정 창: 단축키와 기능을 바꿈" }
     ],
+    guideImg: { src: "img/tabs-install.webp", w: 1920, h: 2401 },
     name: "작업 탭",
     tag: "선수도 전술도 인터넷 창처럼 탭으로", searchAlias: "탭 새 탭 브라우저 창 화면 전환 단축키 Ctrl+Tab Work Tabs",
     also: [{ id: "transfer", why: "영입 후보를 찾아 탭으로 열어 비교합니다" }, { id: "advice", why: "받은 편지함도 덜 어수선해집니다" }],

@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-27T13:03:32.478Z",
-  "total": 37586,
+  "updated": "2026-12-27T14:28:47.139Z",
+  "total": 37772,
   "mods": {
     "playtime": {
       "tag": "v0.53.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5389,
+      "downloads": 5411,
       "versions": [
         {
           "tag": "v0.53.0-beta",
           "date": "2026-12-27T05:50:17Z",
-          "downloads": 206
+          "downloads": 228
         },
         {
           "tag": "v0.52.1-beta",
@@ -282,12 +282,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 14833,
+      "downloads": 14928,
       "versions": [
         {
           "tag": "v0.8.1-beta",
           "date": "2026-12-27T10:51:12Z",
-          "downloads": 178
+          "downloads": 273
         },
         {
           "tag": "v0.8.0-beta",
@@ -453,13 +453,13 @@ window.MOD_DATA = {
         "Fixed saved filter sets that could disappear"
       ],
       "roadmap": [],
-      "downloads": 545,
+      "downloads": 546,
       "versions": [
         {
           "tag": "v1.2.1",
           "date": "2026-12-27T10:05:53Z",
-          "downloads": 7,
-          "updates": 85
+          "downloads": 8,
+          "updates": 107
         },
         {
           "tag": "v1.2.0",
@@ -577,12 +577,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1101,
+      "downloads": 1105,
       "versions": [
         {
           "tag": "v0.7.1-beta",
           "date": "2026-12-26T01:22:39Z",
-          "downloads": 112
+          "downloads": 116
         },
         {
           "tag": "v0.7.0-beta",
@@ -664,12 +664,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3177,
+      "downloads": 3189,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 334
+          "downloads": 346
         },
         {
           "tag": "v1.4.0",
@@ -774,12 +774,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 664,
+      "downloads": 667,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 320
+          "downloads": 323
         },
         {
           "tag": "v0.1.3-beta",
@@ -811,12 +811,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3306,
+      "downloads": 3323,
       "versions": [
         {
           "tag": "v0.8.2-beta",
           "date": "2026-12-27T06:11:31Z",
-          "downloads": 179
+          "downloads": 196
         },
         {
           "tag": "v0.8.1-beta",
@@ -918,12 +918,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 7335,
+      "downloads": 7359,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-26T06:34:31Z",
-          "downloads": 787
+          "downloads": 811
         },
         {
           "tag": "v0.4.0-beta",
@@ -1030,12 +1030,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 542,
+      "downloads": 543,
       "versions": [
         {
           "tag": "v1.11.0",
           "date": "2026-12-26T09:01:36Z",
-          "downloads": 38
+          "downloads": 39
         },
         {
           "tag": "v1.10.1",
@@ -1137,12 +1137,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 274,
+      "downloads": 279,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-26T11:56:59Z",
-          "downloads": 106
+          "downloads": 111
         },
         {
           "tag": "v0.1.0-beta",
@@ -1220,12 +1220,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 128,
+      "downloads": 130,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-26T05:06:48Z",
-          "downloads": 75
+          "downloads": 77
         },
         {
           "tag": "v0.3.0-beta",
@@ -1236,6 +1236,33 @@ window.MOD_DATA = {
           "tag": "v0.2.0-beta",
           "date": "2026-12-25T13:59:34Z",
           "downloads": 30
+        }
+      ],
+      "issues": {
+        "open": 0,
+        "closed": 0,
+        "recent": []
+      }
+    },
+    "cardtuner": {
+      "tag": "v0.1.0-beta",
+      "date": "2026-12-27T14:27:40Z",
+      "url": "https://github.com/wakoop/fm27-card-tuner-kr/releases/download/v0.1.0-beta/MOTTA-FM27-CardTuner-v0.1.0-beta.zip",
+      "size": 1342627,
+      "file": "MOTTA-FM27-CardTuner-v0.1.0-beta.zip",
+      "notes": [
+        "Ctrl+Y로 우리 팀의 첫 경고, 바로 퇴장, 두 번째 경고를 따로 조절할 수 있어요",
+        "100은 게임 기본이에요. 바로 퇴장을 176 이상으로 올리면 일반 반칙에도 레드가 나올 수 있어요",
+        "설정에서 자동 업데이트와 업데이트 알림을 따로 끌 수 있어요"
+      ],
+      "notesEn": [],
+      "roadmap": [],
+      "downloads": 0,
+      "versions": [
+        {
+          "tag": "v0.1.0-beta",
+          "date": "2026-12-27T14:27:40Z",
+          "downloads": 0
         }
       ],
       "issues": {

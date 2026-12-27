@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-27T21:46:41.400Z",
-  "total": 38175,
+  "updated": "2026-12-27T23:59:15.630Z",
+  "total": 38238,
   "mods": {
     "playtime": {
       "tag": "v0.53.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5460,
+      "downloads": 5468,
       "versions": [
         {
           "tag": "v0.53.0-beta",
           "date": "2026-12-27T05:50:17Z",
-          "downloads": 277
+          "downloads": 285
         },
         {
           "tag": "v0.52.1-beta",
@@ -282,12 +282,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 15096,
+      "downloads": 15123,
       "versions": [
         {
           "tag": "v0.8.1-beta",
           "date": "2026-12-27T10:51:12Z",
-          "downloads": 441
+          "downloads": 468
         },
         {
           "tag": "v0.8.0-beta",
@@ -453,13 +453,13 @@ window.MOD_DATA = {
         "Fixed saved filter sets that could disappear"
       ],
       "roadmap": [],
-      "downloads": 550,
+      "downloads": 552,
       "versions": [
         {
           "tag": "v1.2.1",
           "date": "2026-12-27T10:05:53Z",
-          "downloads": 12,
-          "updates": 152
+          "downloads": 14,
+          "updates": 157
         },
         {
           "tag": "v1.2.0",
@@ -565,24 +565,29 @@ window.MOD_DATA = {
       }
     },
     "hotline": {
-      "tag": "v0.7.1-beta",
-      "date": "2026-12-26T01:22:39Z",
-      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.7.1-beta/MOTTA-FM27-Hotline-v0.7.1-beta.zip",
-      "size": 1717383,
-      "file": "MOTTA-FM27-Hotline-v0.7.1-beta.zip",
+      "tag": "v0.7.2-beta",
+      "date": "2026-12-27T23:58:18Z",
+      "url": "https://github.com/wakoop/fm27-hotline-kr/releases/download/v0.7.2-beta/MOTTA-FM27-Hotline-v0.7.2-beta.zip",
+      "size": 1727021,
+      "file": "MOTTA-FM27-Hotline-v0.7.2-beta.zip",
       "notes": [
-        "'주전 아끼기' 요구에 쉬게 할 선수 이름이 나와요. 대화방 카드에는 모두, 요구 화면에는 한두 명",
-        "누가 주전인지 기준도 적혀 있어요: 최근 5경기에서 400분 이상 뛴 선수(골키퍼 제외)",
-        "약속을 어기면 누가 몇 분 뛰어서인지 구단주가 이름과 시간으로 말해요"
+        "휴대폰을 마우스로 잡아 끌어 옮길 수 있어요. 놓은 자리를 기억해요",
+        "휴대폰 글자 크기를 네 단계로 고를 수 있어요. 관리 화면의 '글자 크기'에서 바꿔요",
+        "업데이트 카드를 새로 꾸몄어요. 카드의 '알림 끄기'를 누르면 다음부터 안 떠요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1115,
+      "downloads": 1116,
       "versions": [
+        {
+          "tag": "v0.7.2-beta",
+          "date": "2026-12-27T23:58:18Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.7.1-beta",
           "date": "2026-12-26T01:22:39Z",
-          "downloads": 126
+          "downloads": 127
         },
         {
           "tag": "v0.7.0-beta",
@@ -664,12 +669,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3227,
+      "downloads": 3229,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 384
+          "downloads": 386
         },
         {
           "tag": "v1.4.0",
@@ -774,12 +779,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 673,
+      "downloads": 676,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 329
+          "downloads": 332
         },
         {
           "tag": "v0.1.3-beta",
@@ -811,12 +816,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3367,
+      "downloads": 3372,
       "versions": [
         {
           "tag": "v0.8.2-beta",
           "date": "2026-12-27T06:11:31Z",
-          "downloads": 240
+          "downloads": 245
         },
         {
           "tag": "v0.8.1-beta",
@@ -918,12 +923,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 7401,
+      "downloads": 7407,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-26T06:34:31Z",
-          "downloads": 853
+          "downloads": 859
         },
         {
           "tag": "v0.4.0-beta",
@@ -1030,12 +1035,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 545,
+      "downloads": 546,
       "versions": [
         {
           "tag": "v1.11.0",
           "date": "2026-12-26T09:01:36Z",
-          "downloads": 41
+          "downloads": 42
         },
         {
           "tag": "v1.10.1",
@@ -1137,12 +1142,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 287,
+      "downloads": 289,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-26T11:56:59Z",
-          "downloads": 119
+          "downloads": 121
         },
         {
           "tag": "v0.1.0-beta",
@@ -1220,12 +1225,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 133,
+      "downloads": 136,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-26T05:06:48Z",
-          "downloads": 80
+          "downloads": 83
         },
         {
           "tag": "v0.3.0-beta",
@@ -1257,12 +1262,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 20,
+      "downloads": 23,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-27T14:27:40Z",
-          "downloads": 20
+          "downloads": 23
         }
       ],
       "issues": {

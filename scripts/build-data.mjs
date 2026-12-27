@@ -1,4 +1,4 @@
-// 모드 아홉 개의 최신 릴리스 정보, 판마다 받은 횟수, 버그 제보(이슈)를 data.json 하나로 모은다.
+// 모드 열세 개의 최신 릴리스 정보, 판마다 받은 횟수, 버그 제보(이슈)를 data.json 하나로 모은다.
 // 홈페이지는 이 파일만 읽는다(방문자마다 GitHub에 묻지 않아서 호출 한도에 안 걸림).
 // 쓰는 법: node build-data.mjs <출력 경로>   (GITHUB_TOKEN이 있으면 씀)
 import { roadmapItems, englishHighlights } from "./roadmap.mjs";
@@ -18,6 +18,7 @@ const MODS = [
   { id: "pk",       repo: "fm27-pk-tuner-kr",      asset: /PkTuner.*\.zip$/i },
   { id: "truth",    repo: "fm27-truth-room-kr",    asset: /TruthRoom.*\.zip$/i },
   { id: "tabs",     repo: "fm27-work-tabs-kr",     asset: /WorkTabs.*\.zip$/i },
+  { id: "cardtuner", repo: "fm27-card-tuner-kr",   asset: /CardTuner.*\.zip$/i },
 ];
 
 const headers = { Accept: "application/vnd.github+json", "User-Agent": "motta-fm27-site" };

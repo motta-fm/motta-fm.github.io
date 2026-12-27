@@ -12,7 +12,8 @@ const scenes = {
   dof:       ["dof-2", 104, 31, 189, 70],
   pk:        ["pk-1", 68, 50, 81, 67],
   truth:     ["truth-1", 78, 20, 190, 95],
-  tabs:      ["tabs-1", 38, 26, 200, 96]
+  tabs:      ["tabs-1", 38, 26, 200, 96],
+  cardtuner: ["cardtuner-1", 100, 48, 215, 96]
 };
 // 삽화는 한 파일로 받고 모드 ID로 좌표를 고정한다.
 const art = {
@@ -21,7 +22,7 @@ const art = {
   loan:"0% 100%", complaint:"50% 100%", dof:"100% 100%"
 };
 window.thumbnail = function(m, gameView=false) {
-  if (!gameView && (m.id === "pk" || m.id === "truth" || m.id === "tabs")) {
+  if (!gameView && (m.id === "pk" || m.id === "truth" || m.id === "tabs" || m.id === "cardtuner")) {
     return `<span class="th sample artwork ${m.id}-art" aria-hidden="true"><span></span></span>`;
   }
   if (!gameView && art[m.id]) {

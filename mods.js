@@ -284,6 +284,28 @@ window.MODS = [
     caution: "베타입니다. 탭은 열두 개까지이고, 경기 중에는 탭 줄이 숨습니다. 게임 기본 스킨, 그록, 네로에서 확인했습니다. 사진 속 스킨과 선수 얼굴은 들어 있지 않습니다.",
     opens: "Ctrl + Shift + Y", needs: "BepInEx be.788 이상",
     compat: { steam: "ok", gamepass: "wait", mac: "wait", lang: "한국어에서 확인" }
+  },
+  {
+    id: "cardtuner", repo: "fm27-card-tuner-kr", asset: /CardTuner.*\.zip$/i,
+    img: "cardtuner-1", imgAlt: "카드 조절기 설정 창",
+    shots: [
+      { f: "cardtuner-1", alt: "설정 창: 첫 옐로, 바로 퇴장, 두 번째 옐로를 200으로 올린 모습" },
+      { f: "cardtuner-2", alt: "두 번째 옐로를 0으로 두면 카드가 점선으로 바뀜" },
+      { f: "cardtuner-3", alt: "세 항목을 200으로 두고 치른 경기: 토트넘 경고 5장, 퇴장 2명" }
+    ],
+    name: "카드 조절기",
+    tag: "옐로와 레드를 덜 받거나 더 받게", searchAlias: "카드 옐로카드 레드카드 경고 퇴장 누적 심판 판정 반칙 파울 Card Tuner",
+    also: [{ id: "pk", why: "페널티킥의 빈도와 성공률도 정합니다" }, { id: "truth", why: "퇴장당한 선수를 경기 뒤에 불러 이야기합니다" }],
+    line: "내가 맡은 팀이 받는 카드를 조절합니다. 첫 옐로, 바로 퇴장, 두 번째 옐로를 0부터 200까지 따로 정합니다.",
+    points: [
+      "100이 게임 기본입니다. 0으로 두면 그 카드를 받지 않고, 50이면 절반쯤만 받습니다. 반칙은 그대로 남습니다.",
+      "100보다 올리면 말로만 주의받고 넘어갈 반칙에도 카드가 나옵니다. 151부터는 일반 반칙에도 옐로가 나올 수 있습니다.",
+      "바로 퇴장을 176 이상으로 올리면 일반 반칙에도 레드가 나올 수 있습니다. 200이면 한 경기에 여러 명이 퇴장하기도 합니다.",
+      "카드의 숫자를 눌러 입력하거나 막대를 끌어 바꿉니다. ‘게임대로’를 누르면 100으로 돌아갑니다."
+    ],
+    caution: "베타입니다. 상대 팀의 카드는 바꾸지 않습니다. 경기 전에 정하고, 다시 보기가 끝날 때까지 같은 값을 두세요. FM 27.2.1에서만 작동하며, 게임이 업데이트되면 새 판이 나올 때까지 꺼질 수 있습니다. 사진 속 선수 얼굴은 들어 있지 않습니다.",
+    opens: "Ctrl + Y", needs: "BepInEx be.788 이상, 윈도우판",
+    compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "한국어에서 확인" }
   }
 ];
 
@@ -386,7 +408,7 @@ window.FAQ = [
     a: `<p><strong>구단주 핫라인</strong>은 먼저 금고를 확인하세요. 돈이 묶여 있다면 설정에서 <code>Vault = false</code>로 바꾸고 해당 세이브에서 돈이 돌아온 것을 확인한 뒤 저장하세요. <a href="https://github.com/wakoop/fm27-hotline-kr#readme">핫라인 삭제 안내</a></p>
         <p>FM27을 종료한 뒤 게임 폴더의 <code>BepInEx/plugins</code>에서 아래 해당 폴더만 게임 폴더 밖으로 옮기세요. 세이브와 설정, 다른 모드는 그대로 두세요.</p>
         <dl class="uninstall">${window.MODS.map(m=>{
-          const folder={playtime:"PromiseKeeper",chore:"FM27ChoreButler",transfer:"FM27TransferAlert",hotline:"Hotline",recap:"SeasonRecapKR",advice:"FM27StaffAdviceMute",loan:"FM27LoanFit",complaint:"FM27PlaytimeRules",dof:"FM27DirectorOfFootball",pk:"FM27LessPanenka",truth:"FM27TruthRoom",tabs:"FM27WorkTabs"}[m.id];
+          const folder={playtime:"PromiseKeeper",chore:"FM27ChoreButler",transfer:"FM27TransferAlert",hotline:"Hotline",recap:"SeasonRecapKR",advice:"FM27StaffAdviceMute",loan:"FM27LoanFit",complaint:"FM27PlaytimeRules",dof:"FM27DirectorOfFootball",pk:"FM27LessPanenka",truth:"FM27TruthRoom",tabs:"FM27WorkTabs",cardtuner:"FM27CardTuner"}[m.id];
           return '<dt>'+m.name+'</dt><dd><code>'+(folder||"모드별 설치 안내 확인")+'</code>'+(m.id==="recap"?'<br><strong>추가로</strong> <code>BepInEx/patchers/SeasonRecapKR</code>도 게임 폴더 밖으로 옮겨 업데이트를 중지하세요.':'')+'</dd>';
         }).join("")}</dl>
         <p>게임을 다시 켜서 해당 모드만 빠졌는지 확인하세요. 다시 사용하려면 게임을 끄고 옮긴 폴더를 원래 위치로 돌려놓으세요.</p>` }

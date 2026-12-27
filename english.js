@@ -38,7 +38,10 @@
    ["Choosing a player, with how far he fell below his average","He opens with your last talk. One remark is enough","After two hits with the bat: a bandaged, broken helmet and one last remark to choose","A signed pledge for the next match","A strong backlash: morale drops from 18 to 8 and he refuses to sign","Settings for the shortcut, backlash and update alerts"],"Talk outcomes change morale, motivation and unhappiness and stay in your save. The bat scene is dark comedy in which the manager hits the player's helmet. AI replies use your own subscription's usage. The mod's interface is in Korean."],
   tabs:["Work Tabs","Keep players, tactics and training open in browser-style tabs.","Ctrl + Shift + Y","BepInEx be.788+",
    ["Middle-click or Ctrl + click a player, club or menu item to open it in a new tab. Alt + P opens the current screen in a new tab.","Shortcuts match your web browser. Ctrl + Tab switches tabs, Ctrl + W closes one and Ctrl + Shift + T brings it back.","Right-click a tab to pin a screen you use often. It stays put when you open other menus.","Tabs come back for each save after you restart the game. Ctrl + Shift + Y hides or shows the tab bar."],
-   ["The squad, a player and tactics open in tabs","The tab sets window: save tabs you use together and open them at once","The in-game settings window: change shortcuts and options"],"This is a beta. Up to twelve tabs can be open and the tab bar hides during matches. Tested with the default, Grok and Nero skins. The skin and player faces in the pictures are not included. The mod's interface is in Korean."]
+   ["The squad, a player and tactics open in tabs","The tab sets window: save tabs you use together and open them at once","The in-game settings window: change shortcuts and options"],"This is a beta. Up to twelve tabs can be open and the tab bar hides during matches. Tested with the default, Grok and Nero skins. The skin and player faces in the pictures are not included. The mod's interface is in Korean."],
+  cardtuner:["Card Tuner","Get fewer or more yellow and red cards.","Ctrl + Y","Windows · BepInEx be.788+",
+   ["Set first yellows, straight reds and second yellows separately for the team you manage, from 0 to 200. 100 is the game default, 0 removes that card and 50 keeps about half. The foul still counts.","Above 100, fouls that would only earn a verbal warning can bring a card. From 151, ordinary fouls can bring a yellow too.","With straight reds at 176 or more, ordinary fouls can bring a red. At 200, several players can be sent off in one match.","Select the number on a card to type a value, or drag the slider. 게임대로 (Game default) returns it to 100."],
+   ["All three settings raised to 200","Second yellows set to 0: the card turns into a dotted outline","A match played with everything at 200: five bookings and two red cards for Tottenham"],"This is a beta. Opponents' cards do not change. Choose your values before the match and keep them until you finish the replay. It works only on FM 27.2.1 and may switch off after a game update until a new version is out. The player faces in the pictures are not included. The mod's interface is in Korean."]
  };
  // Never attach an old translation to a newer release.
  const releases={
@@ -67,7 +70,7 @@
  window.COMPAT_WORD={ok:"Yes",wait:"Untested",no:"No"};
  fmt.date=iso=>new Date(iso).toLocaleDateString("en-GB",{year:"numeric",month:"short",day:"numeric"});
  fmt.num=n=>n.toLocaleString("en-GB");
- const dirs=["PromiseKeeper","FM27ChoreButler","FM27TransferAlert","Hotline","SeasonRecapKR","FM27StaffAdviceMute","FM27LoanFit","FM27PlaytimeRules","FM27DirectorOfFootball"];
+ const dirs=["PromiseKeeper","FM27ChoreButler","FM27TransferAlert","Hotline","SeasonRecapKR","FM27StaffAdviceMute","FM27LoanFit","FM27PlaytimeRules","FM27DirectorOfFootball","FM27LessPanenka","FM27TruthRoom","FM27WorkTabs","FM27CardTuner"];
  window.FAQ=[
   ["Do I need BepInEx first?","The Windows installer can set up BepInEx 6 IL2CPP if missing. On Mac, use the Mac setup guide."],
   ["Does PC Game Pass work?","Check the compatibility table. An Xbox repair or game update may remove the loader."],

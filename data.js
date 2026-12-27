@@ -1,26 +1,31 @@
 window.MOD_DATA = {
-  "updated": "2026-12-27T04:01:58.009Z",
-  "total": 36390,
+  "updated": "2026-12-27T05:50:44.777Z",
+  "total": 36575,
   "mods": {
     "playtime": {
-      "tag": "v0.52.1-beta",
-      "date": "2026-12-25T11:57:07Z",
-      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.52.1-beta/MOTTA-FM27-PlaytimeChat-v0.52.1-beta.zip",
-      "size": 2493617,
-      "file": "MOTTA-FM27-PlaytimeChat-v0.52.1-beta.zip",
+      "tag": "v0.53.0-beta",
+      "date": "2026-12-27T05:50:17Z",
+      "url": "https://github.com/wakoop/fm27-playtime-chat-kr/releases/download/v0.53.0-beta/MOTTA-FM27-PlaytimeChat-v0.53.0-beta.zip",
+      "size": 2510830,
+      "file": "MOTTA-FM27-PlaytimeChat-v0.53.0-beta.zip",
       "notes": [
-        "두 선수가 몇 주에 걸쳐 이어 가는 이야기가 단톡방에 생겨요. 선배의 조언, 포지션 경쟁, 골 세리머니, 단체 사진 같은 이야기예요",
-        "부상 재활, 주전에서 밀린 일, 재계약처럼 실제로 일어난 일에서 시작하는 이야기도 있어요",
-        "선수들은 실제로 뛴 경기와 넣은 골만 이야기해요. 다쳐서 빠진 동료는 돌아올 때까지 기다려요"
+        "예전에 지도했던 선수나 나를 좋아하는 선수를 영입하면 반가운 인사를 건넵니다.",
+        "이적 요청에 직접 써서 답할 때는 이적 명단에 등록할지 한 번 더 확인해요. 명단은 그대로 두고 대화를 이어 가거나 취소할 수도 있어요.",
+        "이전 세이브로 돌아가면 경기 기록과 답장 대기를 복원하고, 기록을 저장하지 못하면 알려 드려요."
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5165,
+      "downloads": 5182,
       "versions": [
+        {
+          "tag": "v0.53.0-beta",
+          "date": "2026-12-27T05:50:17Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.52.1-beta",
           "date": "2026-12-25T11:57:07Z",
-          "downloads": 336
+          "downloads": 353
         },
         {
           "tag": "v0.52.0-beta",
@@ -277,12 +282,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 14511,
+      "downloads": 14548,
       "versions": [
         {
           "tag": "v0.8.0-beta",
           "date": "2026-12-25T10:08:45Z",
-          "downloads": 955
+          "downloads": 991
         },
         {
           "tag": "v0.7.5-beta",
@@ -417,7 +422,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 266
+          "downloads": 267
         }
       ],
       "issues": {
@@ -443,13 +448,13 @@ window.MOD_DATA = {
         "New [Easy] settings: choose positions, age and money to spend, and today's players follow them"
       ],
       "roadmap": [],
-      "downloads": 528,
+      "downloads": 533,
       "versions": [
         {
           "tag": "v1.2.0",
           "date": "2026-12-22T10:29:31Z",
-          "downloads": 63,
-          "updates": 340
+          "downloads": 68,
+          "updates": 343
         },
         {
           "tag": "v1.1.1",
@@ -561,12 +566,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1077,
+      "downloads": 1082,
       "versions": [
         {
           "tag": "v0.7.1-beta",
           "date": "2026-12-26T01:22:39Z",
-          "downloads": 88
+          "downloads": 93
         },
         {
           "tag": "v0.7.0-beta",
@@ -648,12 +653,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3030,
+      "downloads": 3066,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 187
+          "downloads": 223
         },
         {
           "tag": "v1.4.0",
@@ -758,12 +763,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 653,
+      "downloads": 655,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 309
+          "downloads": 311
         },
         {
           "tag": "v0.1.3-beta",
@@ -795,12 +800,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3117,
+      "downloads": 3126,
       "versions": [
         {
           "tag": "v0.8.1-beta",
           "date": "2026-12-25T10:37:58Z",
-          "downloads": 306
+          "downloads": 315
         },
         {
           "tag": "v0.8.0-beta",
@@ -897,12 +902,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 7164,
+      "downloads": 7208,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-26T06:34:31Z",
-          "downloads": 616
+          "downloads": 660
         },
         {
           "tag": "v0.4.0-beta",
@@ -1009,12 +1014,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 536,
+      "downloads": 537,
       "versions": [
         {
           "tag": "v1.11.0",
           "date": "2026-12-26T09:01:36Z",
-          "downloads": 32
+          "downloads": 33
         },
         {
           "tag": "v1.10.1",
@@ -1116,12 +1121,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 238,
+      "downloads": 247,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-26T11:56:59Z",
-          "downloads": 70
+          "downloads": 79
         },
         {
           "tag": "v0.1.0-beta",
@@ -1147,12 +1152,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 259,
+      "downloads": 274,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-27T01:21:03Z",
-          "downloads": 19
+          "downloads": 34
         },
         {
           "tag": "v0.3.1-beta",
@@ -1199,12 +1204,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 112,
+      "downloads": 117,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-26T05:06:48Z",
-          "downloads": 59
+          "downloads": 64
         },
         {
           "tag": "v0.3.0-beta",

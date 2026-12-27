@@ -290,8 +290,8 @@ window.MODS = [
     img: "cardtuner-1", imgAlt: "카드 조절기 설정 창",
     shots: [
       { f: "cardtuner-1", alt: "설정 창: 첫 옐로, 바로 퇴장, 두 번째 옐로를 200으로 올린 모습" },
-      { f: "cardtuner-2", alt: "두 번째 옐로를 0으로 두면 카드가 점선으로 바뀜" },
-      { f: "cardtuner-3", alt: "세 항목을 200으로 두고 치른 경기: 토트넘 경고 5장, 퇴장 2명" }
+      { f: "cardtuner-2", alt: "0으로 두면 카드가 점선으로 바뀜" },
+      { f: "cardtuner-3", alt: "세 항목을 200으로 두고 치른 경기: 토트넘 경고 9장, 퇴장 2명" }
     ],
     name: "카드 조절기",
     tag: "옐로와 레드를 덜 받거나 더 받게", searchAlias: "카드 옐로카드 레드카드 경고 퇴장 누적 심판 판정 반칙 파울 Card Tuner",

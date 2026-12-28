@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-28T07:44:15.912Z",
-  "total": 38738,
+  "updated": "2026-12-28T11:04:53.003Z",
+  "total": 39075,
   "mods": {
     "playtime": {
       "tag": "v0.53.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5507,
+      "downloads": 5533,
       "versions": [
         {
           "tag": "v0.53.0-beta",
           "date": "2026-12-27T05:50:17Z",
-          "downloads": 324
+          "downloads": 350
         },
         {
           "tag": "v0.52.1-beta",
@@ -282,12 +282,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 15375,
+      "downloads": 15583,
       "versions": [
         {
           "tag": "v0.8.2-beta",
           "date": "2026-12-28T04:45:33Z",
-          "downloads": 154
+          "downloads": 362
         },
         {
           "tag": "v0.8.1-beta",
@@ -442,29 +442,34 @@ window.MOD_DATA = {
       }
     },
     "transfer": {
-      "tag": "v1.2.1",
-      "date": "2026-12-27T10:05:53Z",
-      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.2.1/MOTTA-FM27TransferAlert-1.2.1.zip",
-      "size": 1602565,
-      "file": "MOTTA-FM27TransferAlert-1.2.1.zip",
+      "tag": "v1.2.2",
+      "date": "2026-12-28T11:04:04Z",
+      "url": "https://github.com/wakoop/FM27TransferAlert/releases/download/v1.2.2/MOTTA-FM27TransferAlert-1.2.2.zip",
+      "size": 1607049,
+      "file": "MOTTA-FM27TransferAlert-1.2.2.zip",
       "notes": [
-        "'오늘 볼 선수'와 하루 카드에서 내 팀 선수를 뺐어요. 전체 목록에는 그대로 나와요",
-        "저장하다 게임이 꺼져도 찜한 선수, 숨긴 선수, 지난 알림이 남아요. 깨진 기록 파일은 지우지 않고 사본을 남겨요",
-        "저장한 필터 조합이 사라질 수 있던 문제를 고쳤어요"
+        "경기 중에는 버튼과 카드를 숨겨요. 경기 중에도 단축키를 누르면 창이 열려요",
+        "업데이트 카드를 새로 그렸어요. 이적시장 마감 날의 속보 화면처럼 보여요",
+        "기록 파일이 잠겨 있으면 풀릴 때까지 기다려요. 찜한 선수와 지난 알림이 빈 채로 시작하지 않아요"
       ],
       "notesEn": [
-        "Your own players no longer show up in 'Today's players' or on the daily card. They stay in the full list",
-        "Stars, hidden players and past alerts survive a crash while saving. A damaged file is kept as a copy",
-        "Fixed saved filter sets that could disappear"
+        "The button and cards are hidden during matches. The shortcut key still opens the window",
+        "Redesigned update card. It now looks like deadline-day breaking news",
+        "If the record file is locked, the mod waits for it. Stars and past alerts no longer start out empty"
       ],
       "roadmap": [],
-      "downloads": 560,
+      "downloads": 561,
       "versions": [
+        {
+          "tag": "v1.2.2",
+          "date": "2026-12-28T11:04:04Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.2.1",
           "date": "2026-12-27T10:05:53Z",
-          "downloads": 22,
-          "updates": 198
+          "downloads": 23,
+          "updates": 222
         },
         {
           "tag": "v1.2.0",
@@ -582,12 +587,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1152,
+      "downloads": 1167,
       "versions": [
         {
           "tag": "v0.7.2-beta",
           "date": "2026-12-27T23:58:18Z",
-          "downloads": 36
+          "downloads": 51
         },
         {
           "tag": "v0.7.1-beta",
@@ -674,12 +679,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3263,
+      "downloads": 3282,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 420
+          "downloads": 439
         },
         {
           "tag": "v1.4.0",
@@ -784,12 +789,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 681,
+      "downloads": 683,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 337
+          "downloads": 339
         },
         {
           "tag": "v0.1.3-beta",
@@ -821,12 +826,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3411,
+      "downloads": 3429,
       "versions": [
         {
           "tag": "v0.8.2-beta",
           "date": "2026-12-27T06:11:31Z",
-          "downloads": 284
+          "downloads": 302
         },
         {
           "tag": "v0.8.1-beta",
@@ -928,12 +933,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 7460,
+      "downloads": 7487,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-26T06:34:31Z",
-          "downloads": 912
+          "downloads": 939
         },
         {
           "tag": "v0.4.0-beta",
@@ -1040,12 +1045,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 548,
+      "downloads": 549,
       "versions": [
         {
           "tag": "v1.11.0",
           "date": "2026-12-26T09:01:36Z",
-          "downloads": 44
+          "downloads": 45
         },
         {
           "tag": "v1.10.1",
@@ -1147,12 +1152,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 296,
+      "downloads": 299,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-26T11:56:59Z",
-          "downloads": 128
+          "downloads": 131
         },
         {
           "tag": "v0.1.0-beta",
@@ -1178,12 +1183,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 303,
+      "downloads": 304,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-27T01:21:03Z",
-          "downloads": 63
+          "downloads": 64
         },
         {
           "tag": "v0.3.1-beta",
@@ -1267,12 +1272,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 44,
+      "downloads": 60,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-27T14:27:40Z",
-          "downloads": 44
+          "downloads": 60
         }
       ],
       "issues": {

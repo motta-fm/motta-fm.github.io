@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-28T11:04:53.003Z",
-  "total": 39075,
+  "updated": "2026-12-28T13:33:38.834Z",
+  "total": 39401,
   "mods": {
     "playtime": {
       "tag": "v0.53.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5533,
+      "downloads": 5552,
       "versions": [
         {
           "tag": "v0.53.0-beta",
           "date": "2026-12-27T05:50:17Z",
-          "downloads": 350
+          "downloads": 369
         },
         {
           "tag": "v0.52.1-beta",
@@ -282,12 +282,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 15583,
+      "downloads": 15751,
       "versions": [
         {
           "tag": "v0.8.2-beta",
           "date": "2026-12-28T04:45:33Z",
-          "downloads": 362
+          "downloads": 530
         },
         {
           "tag": "v0.8.1-beta",
@@ -458,18 +458,19 @@ window.MOD_DATA = {
         "If the record file is locked, the mod waits for it. Stars and past alerts no longer start out empty"
       ],
       "roadmap": [],
-      "downloads": 561,
+      "downloads": 566,
       "versions": [
         {
           "tag": "v1.2.2",
           "date": "2026-12-28T11:04:04Z",
-          "downloads": 0
+          "downloads": 5,
+          "updates": 83
         },
         {
           "tag": "v1.2.1",
           "date": "2026-12-27T10:05:53Z",
           "downloads": 23,
-          "updates": 222
+          "updates": 223
         },
         {
           "tag": "v1.2.0",
@@ -587,12 +588,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1167,
+      "downloads": 1189,
       "versions": [
         {
           "tag": "v0.7.2-beta",
           "date": "2026-12-27T23:58:18Z",
-          "downloads": 51
+          "downloads": 73
         },
         {
           "tag": "v0.7.1-beta",
@@ -679,12 +680,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3282,
+      "downloads": 3323,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 439
+          "downloads": 480
         },
         {
           "tag": "v1.4.0",
@@ -789,12 +790,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 683,
+      "downloads": 685,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 339
+          "downloads": 341
         },
         {
           "tag": "v0.1.3-beta",
@@ -826,12 +827,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3429,
+      "downloads": 3444,
       "versions": [
         {
           "tag": "v0.8.2-beta",
           "date": "2026-12-27T06:11:31Z",
-          "downloads": 302
+          "downloads": 317
         },
         {
           "tag": "v0.8.1-beta",
@@ -921,24 +922,29 @@ window.MOD_DATA = {
       }
     },
     "complaint": {
-      "tag": "v0.4.1-beta",
-      "date": "2026-12-26T06:34:31Z",
-      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.4.1-beta/MOTTA-FM27-ComplaintTuner-v0.4.1-beta.zip",
-      "size": 1401465,
-      "file": "MOTTA-FM27-ComplaintTuner-v0.4.1-beta.zip",
+      "tag": "v0.4.2-beta",
+      "date": "2026-12-28T13:32:37Z",
+      "url": "https://github.com/wakoop/fm27-complaint-tuner-kr/releases/download/v0.4.2-beta/MOTTA-FM27-ComplaintTuner-v0.4.2-beta.zip",
+      "size": 1388443,
+      "file": "MOTTA-FM27-ComplaintTuner-v0.4.2-beta.zip",
       "notes": [
-        "대표팀에 뽑히려고 소속팀에서 더 뛰고 싶다는 새 불만을 우리 구단에서만 막을 수 있어요",
-        "Ctrl + Shift + B로 설정을 열고 추천 설정 위의 ‘대표팀 출전 요구 차단’을 켜세요. 처음에는 꺼져 있어요",
-        "이미 생긴 불만과 약속은 남아요. 출전 보호를 모두 끄면 차단도 잠시 멈춰요"
+        "일부 PC에서 ‘재계약 요구 간격’과 ‘대표팀 출전 요구 차단’이 켜지지 않던 문제를 고쳤어요",
+        "이때 재계약 쪽에 ‘게임 업데이트로 꺼짐’이라고 나왔지만 게임 업데이트 때문이 아니었어요",
+        "기능이 꺼지면 까닭을 나눠서 보여요: 게임 업데이트, 다른 모드와 겹침, 오류"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 7487,
+      "downloads": 7518,
       "versions": [
+        {
+          "tag": "v0.4.2-beta",
+          "date": "2026-12-28T13:32:37Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-26T06:34:31Z",
-          "downloads": 939
+          "downloads": 970
         },
         {
           "tag": "v0.4.0-beta",
@@ -1045,12 +1051,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 549,
+      "downloads": 550,
       "versions": [
         {
           "tag": "v1.11.0",
           "date": "2026-12-26T09:01:36Z",
-          "downloads": 45
+          "downloads": 46
         },
         {
           "tag": "v1.10.1",
@@ -1152,12 +1158,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 299,
+      "downloads": 303,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-26T11:56:59Z",
-          "downloads": 131
+          "downloads": 135
         },
         {
           "tag": "v0.1.0-beta",
@@ -1183,12 +1189,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 304,
+      "downloads": 309,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-27T01:21:03Z",
-          "downloads": 64
+          "downloads": 69
         },
         {
           "tag": "v0.3.1-beta",
@@ -1235,12 +1241,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 138,
+      "downloads": 140,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-26T05:06:48Z",
-          "downloads": 85
+          "downloads": 87
         },
         {
           "tag": "v0.3.0-beta",
@@ -1272,12 +1278,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 60,
+      "downloads": 71,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-27T14:27:40Z",
-          "downloads": 60
+          "downloads": 71
         }
       ],
       "issues": {

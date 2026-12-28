@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-28T04:13:31.635Z",
-  "total": 38459,
+  "updated": "2026-12-28T04:46:18.132Z",
+  "total": 38486,
   "mods": {
     "playtime": {
       "tag": "v0.53.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5491,
+      "downloads": 5493,
       "versions": [
         {
           "tag": "v0.53.0-beta",
           "date": "2026-12-27T05:50:17Z",
-          "downloads": 308
+          "downloads": 310
         },
         {
           "tag": "v0.52.1-beta",
@@ -270,24 +270,29 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.8.1-beta",
-      "date": "2026-12-27T10:51:12Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.8.1-beta/MOTTA-FM27-ChoreButler-v0.8.1-beta.zip",
-      "size": 1632811,
-      "file": "MOTTA-FM27-ChoreButler-v0.8.1-beta.zip",
+      "tag": "v0.8.2-beta",
+      "date": "2026-12-28T04:45:33Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.8.2-beta/MOTTA-FM27-ChoreButler-v0.8.2-beta.zip",
+      "size": 1640781,
+      "file": "MOTTA-FM27-ChoreButler-v0.8.2-beta.zip",
       "notes": [
-        "'재활 훈련'이 생겼어요(육성 규칙 탭, 기본 꺼짐). 재활 중에는 추가 집중을 '일반 재활'로, 복귀하면 원래대로 바꿔요",
-        "재활 훈련은 자동 관리를 켠 커리어의 자동 칸에만 써요. 고정한 칸과 직접 관리하는 선수는 안 건드려요",
-        "다음부터는 자동 업데이트로 받은 새 판이 게임을 다시 켜지 않아도 바로 적용돼요"
+        "'모두 자동으로 맡기기'를 고르면 직접 정해 둔 칸까지 정말 모두 자동이 돼요",
+        "[모두 게임 추천으로]를 눌러도 추가 집중이 괜히 고정되지 않아요. 육성 규칙이 되돌릴 것만 고정해요",
+        "하나씩 고르기에서 자동으로 맡긴 선수는 그날 못 읽은 칸도 고정하지 않고, 읽히는 날 맞춰요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 15207,
+      "downloads": 15219,
       "versions": [
+        {
+          "tag": "v0.8.2-beta",
+          "date": "2026-12-28T04:45:33Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.8.1-beta",
           "date": "2026-12-27T10:51:12Z",
-          "downloads": 552
+          "downloads": 564
         },
         {
           "tag": "v0.8.0-beta",
@@ -577,12 +582,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1135,
+      "downloads": 1138,
       "versions": [
         {
           "tag": "v0.7.2-beta",
           "date": "2026-12-27T23:58:18Z",
-          "downloads": 19
+          "downloads": 22
         },
         {
           "tag": "v0.7.1-beta",
@@ -669,12 +674,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3247,
+      "downloads": 3250,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 404
+          "downloads": 407
         },
         {
           "tag": "v1.4.0",
@@ -779,12 +784,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 679,
+      "downloads": 680,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 335
+          "downloads": 336
         },
         {
           "tag": "v0.1.3-beta",
@@ -816,12 +821,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3391,
+      "downloads": 3393,
       "versions": [
         {
           "tag": "v0.8.2-beta",
           "date": "2026-12-27T06:11:31Z",
-          "downloads": 264
+          "downloads": 266
         },
         {
           "tag": "v0.8.1-beta",
@@ -923,12 +928,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 7442,
+      "downloads": 7445,
       "versions": [
         {
           "tag": "v0.4.1-beta",
           "date": "2026-12-26T06:34:31Z",
-          "downloads": 894
+          "downloads": 897
         },
         {
           "tag": "v0.4.0-beta",
@@ -1035,12 +1040,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 546,
+      "downloads": 547,
       "versions": [
         {
           "tag": "v1.11.0",
           "date": "2026-12-26T09:01:36Z",
-          "downloads": 42
+          "downloads": 43
         },
         {
           "tag": "v1.10.1",

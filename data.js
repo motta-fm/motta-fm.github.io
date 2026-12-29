@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-29T03:43:26.168Z",
-  "total": 40199,
+  "updated": "2026-12-29T04:08:19.804Z",
+  "total": 40212,
   "mods": {
     "playtime": {
       "tag": "v0.53.0-beta",
@@ -282,12 +282,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 16022,
+      "downloads": 16031,
       "versions": [
         {
           "tag": "v0.8.3-beta",
           "date": "2026-12-29T02:11:47Z",
-          "downloads": 70
+          "downloads": 79
         },
         {
           "tag": "v0.8.2-beta",
@@ -469,7 +469,7 @@ window.MOD_DATA = {
           "tag": "v1.2.2",
           "date": "2026-12-28T11:04:04Z",
           "downloads": 10,
-          "updates": 163
+          "updates": 164
         },
         {
           "tag": "v1.2.1",
@@ -939,12 +939,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 7870,
+      "downloads": 7873,
       "versions": [
         {
           "tag": "v0.4.2-beta",
           "date": "2026-12-28T13:32:37Z",
-          "downloads": 350
+          "downloads": 353
         },
         {
           "tag": "v0.4.1-beta",
@@ -1234,20 +1234,25 @@ window.MOD_DATA = {
       }
     },
     "tabs": {
-      "tag": "v0.3.1-beta",
-      "date": "2026-12-26T05:06:48Z",
-      "url": "https://github.com/wakoop/fm27-work-tabs-kr/releases/download/v0.3.1-beta/MOTTA-FM27-WorkTabs-v0.3.1-beta.zip",
-      "size": 127358,
-      "file": "MOTTA-FM27-WorkTabs-v0.3.1-beta.zip",
+      "tag": "v0.3.2-beta",
+      "date": "2026-12-29T04:07:37Z",
+      "url": "https://github.com/wakoop/fm27-work-tabs-kr/releases/download/v0.3.2-beta/MOTTA-FM27-WorkTabs-v0.3.2-beta.zip",
+      "size": 426717,
+      "file": "MOTTA-FM27-WorkTabs-v0.3.2-beta.zip",
       "notes": [
-        "경기 화면 위에 탭 줄이 뜨던 문제를 고쳤어요. 경기에 들어가서 경기 뒤 속보 화면을 지날 때까지 탭 줄이 나오지 않아요",
-        "경기가 끝나고 메뉴 화면으로 나오면 열어 둔 탭이 그대로 돌아와요",
-        "경기 중에는 작업 탭이 쉬어요. 탭을 열고 옮기는 단축키도 경기가 끝난 뒤에 다시 들어요"
+        "게임을 켠 채 스킨을 바꾸면 탭 줄이 게임 위쪽 메뉴를 덮던 문제를 고쳤어요",
+        "다음 업데이트부터는 게임을 한 번만 켜도 새 버전으로 바뀌어요. 전에는 받은 뒤에 게임을 한 번 더 켜야 했어요",
+        "인터넷이 느려 바로 바꾸지 못했을 때는 게임을 한 번 더 켜면 된다고 카드에 크게 알려 줘요"
       ],
       "notesEn": [],
       "roadmap": [],
       "downloads": 143,
       "versions": [
+        {
+          "tag": "v0.3.2-beta",
+          "date": "2026-12-29T04:07:37Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-26T05:06:48Z",
@@ -1310,12 +1315,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 18,
+      "downloads": 19,
       "versions": [
         {
           "tag": "v1.0.0",
           "date": "2026-12-29T00:18:17Z",
-          "downloads": 18
+          "downloads": 19
         }
       ],
       "issues": {

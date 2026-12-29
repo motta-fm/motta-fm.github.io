@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-28T20:03:48.196Z",
-  "total": 39863,
+  "updated": "2026-12-29T00:22:09.162Z",
+  "total": 39981,
   "mods": {
     "playtime": {
       "tag": "v0.53.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5574,
+      "downloads": 5576,
       "versions": [
         {
           "tag": "v0.53.0-beta",
           "date": "2026-12-27T05:50:17Z",
-          "downloads": 391
+          "downloads": 393
         },
         {
           "tag": "v0.52.1-beta",
@@ -282,12 +282,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 15893,
+      "downloads": 15930,
       "versions": [
         {
           "tag": "v0.8.2-beta",
           "date": "2026-12-28T04:45:33Z",
-          "downloads": 672
+          "downloads": 709
         },
         {
           "tag": "v0.8.1-beta",
@@ -464,7 +464,7 @@ window.MOD_DATA = {
           "tag": "v1.2.2",
           "date": "2026-12-28T11:04:04Z",
           "downloads": 9,
-          "updates": 138
+          "updates": 150
         },
         {
           "tag": "v1.2.1",
@@ -588,12 +588,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1201,
+      "downloads": 1202,
       "versions": [
         {
           "tag": "v0.7.2-beta",
           "date": "2026-12-27T23:58:18Z",
-          "downloads": 85
+          "downloads": 86
         },
         {
           "tag": "v0.7.1-beta",
@@ -680,12 +680,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3345,
+      "downloads": 3354,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 502
+          "downloads": 511
         },
         {
           "tag": "v1.4.0",
@@ -790,12 +790,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 690,
+      "downloads": 692,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 346
+          "downloads": 348
         },
         {
           "tag": "v0.1.3-beta",
@@ -827,12 +827,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3463,
+      "downloads": 3464,
       "versions": [
         {
           "tag": "v0.8.2-beta",
           "date": "2026-12-27T06:11:31Z",
-          "downloads": 336
+          "downloads": 337
         },
         {
           "tag": "v0.8.1-beta",
@@ -934,12 +934,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 7732,
+      "downloads": 7795,
       "versions": [
         {
           "tag": "v0.4.2-beta",
           "date": "2026-12-28T13:32:37Z",
-          "downloads": 212
+          "downloads": 275
         },
         {
           "tag": "v0.4.1-beta",
@@ -1158,12 +1158,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 308,
+      "downloads": 310,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-26T11:56:59Z",
-          "downloads": 140
+          "downloads": 142
         },
         {
           "tag": "v0.1.0-beta",
@@ -1278,12 +1278,39 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 80,
+      "downloads": 81,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-27T14:27:40Z",
-          "downloads": 80
+          "downloads": 81
+        }
+      ],
+      "issues": {
+        "open": 0,
+        "closed": 0,
+        "recent": []
+      }
+    },
+    "turf": {
+      "tag": "v1.0.0",
+      "date": "2026-12-29T00:18:17Z",
+      "url": "https://github.com/wakoop/fm27-turf-tuner-kr/releases/download/v1.0.0/MOTTA-FM27-TurfTuner-v1.0.0.zip",
+      "size": 1367425,
+      "file": "MOTTA-FM27-TurfTuner-v1.0.0.zip",
+      "notes": [
+        "3D 경기장의 잔디를 내 마음대로 바꿔요. Ctrl+G를 누르면 잔디 설정 창이 열려요.",
+        "잔디밭을 직접 만져 바꿔요. 줄 손잡이를 끌면 너비가, 돌림판을 돌리면 방향이 바뀌어요.",
+        "처음부터 있는 잔디 8가지 가운데 고를 수 있어요. 마음에 드는 모습은 이름을 붙여 저장해요."
+      ],
+      "notesEn": [],
+      "roadmap": [],
+      "downloads": 0,
+      "versions": [
+        {
+          "tag": "v1.0.0",
+          "date": "2026-12-29T00:18:17Z",
+          "downloads": 0
         }
       ],
       "issues": {

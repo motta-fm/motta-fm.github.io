@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-29T04:08:19.804Z",
-  "total": 40212,
+  "updated": "2026-12-29T10:43:22.765Z",
+  "total": 40812,
   "mods": {
     "playtime": {
       "tag": "v0.53.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5579,
+      "downloads": 5597,
       "versions": [
         {
           "tag": "v0.53.0-beta",
           "date": "2026-12-27T05:50:17Z",
-          "downloads": 396
+          "downloads": 414
         },
         {
           "tag": "v0.52.1-beta",
@@ -270,24 +270,29 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.8.3-beta",
-      "date": "2026-12-29T02:11:47Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.8.3-beta/MOTTA-FM27-ChoreButler-v0.8.3-beta.zip",
-      "size": 1645110,
-      "file": "MOTTA-FM27-ChoreButler-v0.8.3-beta.zip",
+      "tag": "v0.8.4-beta",
+      "date": "2026-12-29T10:42:41Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.8.4-beta/MOTTA-FM27-ChoreButler-v0.8.4-beta.zip",
+      "size": 1646906,
+      "file": "MOTTA-FM27-ChoreButler-v0.8.4-beta.zip",
       "notes": [
-        "전술에 없는 자리도 훈련시킬 수 있어요. 공 소유 역할 목록 맨 아래의 [경기장에서 고르기]를 눌러 보세요",
-        "전술판에 전술에 없는 자리가 점선 원으로 보여요. 누르면 그 자리로 훈련을 바꿀 수 있어요",
-        "제보 버튼의 이름이 '오류 제보 및 의견'으로 바뀌었어요. 바라는 점도 여기로 보내 주세요"
+        "창을 열 때 선수를 기다리는 시간이 짧아졌어요",
+        "훈련 강도 카드에서 [오늘은 그만]을 누르면 게임 날짜로 그날은 다시 뜨지 않아요",
+        "강도 카드를 아예 안 보려면 창의 강도 탭에서 '끔'을 고르세요. 강도를 되돌리라는 추천도 함께 멈춰요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 16031,
+      "downloads": 16342,
       "versions": [
+        {
+          "tag": "v0.8.4-beta",
+          "date": "2026-12-29T10:42:41Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.8.3-beta",
           "date": "2026-12-29T02:11:47Z",
-          "downloads": 79
+          "downloads": 390
         },
         {
           "tag": "v0.8.2-beta",
@@ -463,13 +468,13 @@ window.MOD_DATA = {
         "If the record file is locked, the mod waits for it. Stars and past alerts no longer start out empty"
       ],
       "roadmap": [],
-      "downloads": 571,
+      "downloads": 577,
       "versions": [
         {
           "tag": "v1.2.2",
           "date": "2026-12-28T11:04:04Z",
-          "downloads": 10,
-          "updates": 164
+          "downloads": 16,
+          "updates": 198
         },
         {
           "tag": "v1.2.1",
@@ -593,12 +598,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1204,
+      "downloads": 1208,
       "versions": [
         {
           "tag": "v0.7.2-beta",
           "date": "2026-12-27T23:58:18Z",
-          "downloads": 88
+          "downloads": 92
         },
         {
           "tag": "v0.7.1-beta",
@@ -685,12 +690,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3366,
+      "downloads": 3392,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 523
+          "downloads": 549
         },
         {
           "tag": "v1.4.0",
@@ -795,12 +800,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 693,
+      "downloads": 696,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 349
+          "downloads": 352
         },
         {
           "tag": "v0.1.3-beta",
@@ -832,12 +837,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3472,
+      "downloads": 3480,
       "versions": [
         {
           "tag": "v0.8.2-beta",
           "date": "2026-12-27T06:11:31Z",
-          "downloads": 345
+          "downloads": 353
         },
         {
           "tag": "v0.8.1-beta",
@@ -939,12 +944,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 7873,
+      "downloads": 8019,
       "versions": [
         {
           "tag": "v0.4.2-beta",
           "date": "2026-12-28T13:32:37Z",
-          "downloads": 353
+          "downloads": 499
         },
         {
           "tag": "v0.4.1-beta",
@@ -1163,12 +1168,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 310,
+      "downloads": 313,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-26T11:56:59Z",
-          "downloads": 142
+          "downloads": 145
         },
         {
           "tag": "v0.1.0-beta",
@@ -1194,12 +1199,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 312,
+      "downloads": 314,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-27T01:21:03Z",
-          "downloads": 72
+          "downloads": 74
         },
         {
           "tag": "v0.3.1-beta",
@@ -1246,12 +1251,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 143,
+      "downloads": 173,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-29T04:07:37Z",
-          "downloads": 0
+          "downloads": 30
         },
         {
           "tag": "v0.3.1-beta",
@@ -1288,12 +1293,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 86,
+      "downloads": 98,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-27T14:27:40Z",
-          "downloads": 86
+          "downloads": 98
         }
       ],
       "issues": {
@@ -1315,12 +1320,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 19,
+      "downloads": 50,
       "versions": [
         {
           "tag": "v1.0.0",
           "date": "2026-12-29T00:18:17Z",
-          "downloads": 19
+          "downloads": 50
         }
       ],
       "issues": {

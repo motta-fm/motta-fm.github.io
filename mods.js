@@ -306,6 +306,28 @@ window.MODS = [
     caution: "베타입니다. 상대 팀의 카드는 바꾸지 않습니다. 경기 전에 정하고, 다시 보기가 끝날 때까지 같은 값을 두세요. FM 27.2.1에서만 작동하며, 게임이 업데이트되면 새 판이 나올 때까지 꺼질 수 있습니다. 사진 속 선수 얼굴은 들어 있지 않습니다.",
     opens: "Ctrl + Y", needs: "BepInEx be.788 이상, 윈도우판",
     compat: { steam: "ok", gamepass: "wait", mac: "no", lang: "한국어에서 확인" }
+  },
+  {
+    id: "turf", repo: "fm27-turf-tuner-kr", asset: /TurfTuner.*\.zip$/i,
+    img: "turf-1", imgAlt: "잔디 설정 창",
+    shots: [
+      { f: "turf-1", alt: "잔디 설정 창: 바둑판 줄을 45도로 돌리고 너비를 넓힌 모습" },
+      { f: "turf-2", alt: "비스듬한 바둑판으로 바꾼 경기장" },
+      { f: "turf-3", alt: "처음부터 있는 잔디 '중계 화면'으로 바꾼 경기장" }
+    ],
+    name: "Turf Tuner",
+    tag: "3D 경기장 잔디를 내 마음대로", searchAlias: "잔디 설정 잔디밭 구장 경기장 그라운드 피치 무늬 줄무늬 바둑판 색 그래픽 터프 튜너",
+    also: [{ id: "cardtuner", why: "경기에서 받는 카드 수도 정합니다" }, { id: "pk", why: "페널티킥의 빈도와 성공률도 정합니다" }],
+    line: "3D 경기장의 잔디를 바꿉니다. 경기를 보면서 바꾸면 바로 보입니다.",
+    points: [
+      "실제 잔디, 중계 화면, 짙은 바둑판, FM26 느낌처럼 처음부터 있는 잔디 8가지 가운데 고릅니다.",
+      "창 안의 잔디밭을 직접 만집니다. 줄 손잡이를 끌면 너비가, 돌림판을 돌리면 방향이 바뀝니다.",
+      "잎 색과 재질, 얼룩, 닳은 곳, 흰 선, 물과 눈, 입체 풀잎까지 따로 맞춥니다.",
+      "마음에 드는 모습은 이름을 붙여 저장합니다. 누르는 동안 게임 원래 잔디와 비교할 수 있습니다."
+    ],
+    caution: "DeepGreen 같은 다른 잔디 패치와 함께 쓸 수 없습니다. 윈도우 설치 파일이 찾아서 따로 옮겨 둡니다. 창이 열려 있는 동안에는 게임 단축키가 멈춥니다. 비 오는 경기와 눈 오는 경기는 아직 확인하지 못했습니다. 사진 속 스킨과 다른 단추는 들어 있지 않습니다.",
+    opens: "Ctrl + G", needs: "BepInEx be.788 이상",
+    compat: { steam: "ok", gamepass: "wait", mac: "wait", lang: "한국어에서 확인" }
   }
 ];
 
@@ -408,7 +430,7 @@ window.FAQ = [
     a: `<p><strong>구단주 핫라인</strong>은 먼저 금고를 확인하세요. 돈이 묶여 있다면 설정에서 <code>Vault = false</code>로 바꾸고 해당 세이브에서 돈이 돌아온 것을 확인한 뒤 저장하세요. <a href="https://github.com/wakoop/fm27-hotline-kr#readme">핫라인 삭제 안내</a></p>
         <p>FM27을 종료한 뒤 게임 폴더의 <code>BepInEx/plugins</code>에서 아래 해당 폴더만 게임 폴더 밖으로 옮기세요. 세이브와 설정, 다른 모드는 그대로 두세요.</p>
         <dl class="uninstall">${window.MODS.map(m=>{
-          const folder={playtime:"PromiseKeeper",chore:"FM27ChoreButler",transfer:"FM27TransferAlert",hotline:"Hotline",recap:"SeasonRecapKR",advice:"FM27StaffAdviceMute",loan:"FM27LoanFit",complaint:"FM27PlaytimeRules",dof:"FM27DirectorOfFootball",pk:"FM27LessPanenka",truth:"FM27TruthRoom",tabs:"FM27WorkTabs",cardtuner:"FM27CardTuner"}[m.id];
+          const folder={playtime:"PromiseKeeper",chore:"FM27ChoreButler",transfer:"FM27TransferAlert",hotline:"Hotline",recap:"SeasonRecapKR",advice:"FM27StaffAdviceMute",loan:"FM27LoanFit",complaint:"FM27PlaytimeRules",dof:"FM27DirectorOfFootball",pk:"FM27LessPanenka",truth:"FM27TruthRoom",tabs:"FM27WorkTabs",cardtuner:"FM27CardTuner",turf:"FM27TurfControl"}[m.id];
           return '<dt>'+m.name+'</dt><dd><code>'+(folder||"모드별 설치 안내 확인")+'</code>'+(m.id==="recap"?'<br><strong>추가로</strong> <code>BepInEx/patchers/SeasonRecapKR</code>도 게임 폴더 밖으로 옮겨 업데이트를 중지하세요.':'')+'</dd>';
         }).join("")}</dl>
         <p>게임을 다시 켜서 해당 모드만 빠졌는지 확인하세요. 다시 사용하려면 게임을 끄고 옮긴 폴더를 원래 위치로 돌려놓으세요.</p>` }

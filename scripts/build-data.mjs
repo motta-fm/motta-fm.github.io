@@ -19,6 +19,7 @@ const MODS = [
   { id: "truth",    repo: "fm27-truth-room-kr",    asset: /TruthRoom.*\.zip$/i },
   { id: "tabs",     repo: "fm27-work-tabs-kr",     asset: /WorkTabs.*\.zip$/i },
   { id: "cardtuner", repo: "fm27-card-tuner-kr",   asset: /CardTuner.*\.zip$/i },
+  { id: "turf",     repo: "fm27-turf-tuner-kr",    asset: /TurfTuner.*\.zip$/i },
 ];
 
 const headers = { Accept: "application/vnd.github+json", "User-Agent": "motta-fm27-site" };

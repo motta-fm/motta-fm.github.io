@@ -79,6 +79,7 @@ body{--blue:#73b3ff;--blue-chip:#192434;--blue-chip-on:#203249;--page:#101113;--
 .card[data-id="truth"]{--ink:#e3b98b;--mat:#2a2119}
 .card[data-id="tabs"]{--ink:#8fc4ff;--mat:#18232f}
 .card[data-id="cardtuner"]{--ink:#f0cb5e;--mat:#1a2b24}
+.card[data-id="turf"]{--ink:#9fd67a;--mat:#1a2a18}
 .card .sample{display:grid;place-items:center;background:var(--mat);border:1px solid transparent;padding:0 4%}
 .sample-screen{display:block;position:relative;overflow:hidden;border-radius:3px}
 .card .sample-screen img{position:absolute;height:auto;max-width:none;filter:none}
@@ -108,6 +109,7 @@ body{--blue:#73b3ff;--blue-chip:#192434;--blue-chip-on:#203249;--page:#101113;--
 .pk-art>span{background-image:url(img/card-pk-800.webp);background-image:image-set(url(img/card-pk-400.webp) 1x,url(img/card-pk-800.webp) 2x);background-size:cover;background-position:center}
 .tabs-art>span{background-image:url(img/card-tabs-800.webp);background-image:image-set(url(img/card-tabs-400.webp) 1x,url(img/card-tabs-800.webp) 2x);background-size:cover;background-position:center}
 .cardtuner-art>span{background-image:url(img/card-cardtuner-800.webp);background-image:image-set(url(img/card-cardtuner-400.webp) 1x,url(img/card-cardtuner-800.webp) 2x);background-size:cover;background-position:center}
+.turf-art>span{background-image:url(img/card-turf-800.webp);background-image:image-set(url(img/card-turf-400.webp) 1x,url(img/card-turf-800.webp) 2x);background-size:cover;background-position:center}
 .truth-art>span{background-image:url(img/card-truth-800.webp);background-image:image-set(url(img/card-truth-400.webp) 1x,url(img/card-truth-800.webp) 2x);background-size:cover;background-position:center}
 @media(max-width:600px){.artwork>span{width:90%}.view-options label{font-size:13px}}
 

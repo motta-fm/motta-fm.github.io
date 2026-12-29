@@ -18,7 +18,8 @@
     pk: [/PK Tuner/i, /PK 조절/],
     truth: [/진실의 방/, /Truth Room/i],
     tabs: [/작업 탭/, /Work Tabs/i],
-    cardtuner: [/Card Tuner/i, /카드 조절/]
+    cardtuner: [/Card Tuner/i, /카드 조절/],
+    turf: [/Turf Tuner/i, /Turf Control/i]
   };
 
   // 사람 이름이 아닌 사용자 폴더

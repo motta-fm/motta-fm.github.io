@@ -41,7 +41,10 @@
    ["The squad, a player and tactics open in tabs","The tab sets window: save tabs you use together and open them at once","The in-game settings window: change shortcuts and options"],"This is a beta. Up to twelve tabs can be open and the tab bar hides during matches. Tested with the default, Grok and Nero skins. The skin and player faces in the pictures are not included. The mod's interface is in Korean."],
   cardtuner:["Card Tuner","Get fewer or more yellow and red cards.","Ctrl + Y","Windows · BepInEx be.788+",
    ["Set first yellows, straight reds and second yellows separately for the team you manage, from 0 to 200. 100 is the game default, 0 removes that card and 50 keeps about half. The foul still counts.","Above 100, fouls that would only earn a verbal warning can bring a card. From 151, ordinary fouls can bring a yellow too.","With straight reds at 176 or more, ordinary fouls can bring a red. At 200, several players can be sent off in one match.","Select the number on a card to type a value, or drag the slider. 게임대로 (Game default) returns it to 100."],
-   ["All three settings raised to 200","Set to 0: the cards turn into dotted outlines","A match played with everything at 200: nine bookings and two red cards for Tottenham"],"This is a beta. Opponents' cards do not change. Choose your values before the match and keep them until you finish the replay. It works only on FM 27.2.1 and may switch off after a game update until a new version is out. The player faces in the pictures are not included. The mod's interface is in Korean."]
+   ["All three settings raised to 200","Set to 0: the cards turn into dotted outlines","A match played with everything at 200: nine bookings and two red cards for Tottenham"],"This is a beta. Opponents' cards do not change. Choose your values before the match and keep them until you finish the replay. It works only on FM 27.2.1 and may switch off after a game update until a new version is out. The player faces in the pictures are not included. The mod's interface is in Korean."],
+  turf:["Turf Tuner","Make the 3D match pitch look the way you want.","Ctrl + G","Windows · BepInEx be.788+",
+   ["Pick from eight ready-made pitches, including real grass, broadcast look, dark checkerboard and an FM26 feel.","Work directly on the pitch in the window: drag the handle to change stripe width and turn the dial to change direction.","Adjust grass colour and texture, patches, worn areas, white lines, water and snow, and 3D blades.","Save looks you like under your own names, and hold a button to compare with the game's original pitch."],
+   ["The settings window with a checkerboard turned 45 degrees","A pitch with a diagonal checkerboard","The broadcast look, one of the ready-made pitches"],"It cannot be used with other pitch patches such as DeepGreen; the Windows installer moves them aside. Game shortcuts pause while the window is open. Rain and snow matches are untested. The skin and other buttons in the pictures are not included. The mod's interface is in Korean."]
  };
  // Never attach an old translation to a newer release.
  const releases={
@@ -70,7 +73,7 @@
  window.COMPAT_WORD={ok:"Yes",wait:"Untested",no:"No"};
  fmt.date=iso=>new Date(iso).toLocaleDateString("en-GB",{year:"numeric",month:"short",day:"numeric"});
  fmt.num=n=>n.toLocaleString("en-GB");
- const dirs=["PromiseKeeper","FM27ChoreButler","FM27TransferAlert","Hotline","SeasonRecapKR","FM27StaffAdviceMute","FM27LoanFit","FM27PlaytimeRules","FM27DirectorOfFootball","FM27LessPanenka","FM27TruthRoom","FM27WorkTabs","FM27CardTuner"];
+ const dirs=["PromiseKeeper","FM27ChoreButler","FM27TransferAlert","Hotline","SeasonRecapKR","FM27StaffAdviceMute","FM27LoanFit","FM27PlaytimeRules","FM27DirectorOfFootball","FM27LessPanenka","FM27TruthRoom","FM27WorkTabs","FM27CardTuner","FM27TurfControl"];
  window.FAQ=[
   ["Do I need BepInEx first?","The Windows installer can set up BepInEx 6 IL2CPP if missing. On Mac, use the Mac setup guide."],
   ["Does PC Game Pass work?","Check the compatibility table. An Xbox repair or game update may remove the loader."],

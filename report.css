@@ -17,11 +17,22 @@ dialog.rp::backdrop{background:rgba(0,0,0,.62)}
 .rp-pick:focus-within,.rp-chip input:focus-visible+span,.rp-drop:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .rp-x{width:32px;height:32px;border-radius:6px;background:var(--cell);border:1px solid var(--line-strong);display:grid;place-items:center;color:var(--dim);font:inherit;font-size:18px;line-height:1;cursor:pointer;padding:0}
 
-.rp-tabs{flex:none;display:grid;grid-template-columns:1fr 1fr;background:var(--head);border-bottom:1px solid var(--line)}
-.rp-tabs button{font:inherit;font-size:15px;font-weight:600;line-height:1.5;color:var(--dim);background:none;border:0;border-bottom:3px solid transparent;padding:11px 8px 9px;cursor:pointer}
-.rp-tabs button:hover{color:var(--text);background:rgba(255,255,255,.04)}
-.rp-tabs button:focus-visible{outline-offset:-3px}
-.rp-tabs button[aria-pressed="true"]{color:var(--text);border-bottom-color:var(--blue);background:rgba(115,179,255,.08)}
+/* 첫 질문. 고르기 전(.rp-ask)에는 큰 칸 둘만 보이고, 고르면 한 줄로 줄어 위에 남는다 */
+.rp-start h3{font-size:14.5px;font-weight:700;line-height:1.35;margin-bottom:8px}
+.rp-start>div{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.rp-start button{font:inherit;color:var(--dim);text-align:left;background:var(--cell);border:1px solid var(--line-strong);border-radius:8px;padding:12px 14px;cursor:pointer;transition:background .12s,border-color .12s}
+@media (hover:hover){.rp-start button:hover{background:#2E2E2E;border-color:var(--blue)}}
+.rp-start b{font-size:15px;font-weight:700;line-height:1.35}
+.rp-start span,.rp-start i{display:none}
+.rp-start button[aria-pressed="true"]{background:var(--blue-chip);border-color:var(--blue);color:var(--text)}
+.rp-start button[aria-pressed="true"] b::after{content:"\00a0✓";color:var(--blue)}
+.rp-ask .rp-bd>:not(.rp-start),.rp-ask [data-send]{display:none !important}
+.rp-ask .rp-start h3{font-size:21px;margin-bottom:14px}
+.rp-ask .rp-start>div{grid-template-columns:1fr;gap:12px}
+.rp-ask .rp-start button{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:center;color:var(--text);padding:20px 20px 18px}
+.rp-ask .rp-start b{font-size:19px}
+.rp-ask .rp-start span{display:block;grid-column:1;font-size:15px;line-height:1.55;color:var(--dim);margin-top:4px}
+.rp-ask .rp-start i{display:block;grid-column:2;grid-row:1/3;font-style:normal;font-size:26px;line-height:1;color:var(--blue)}
 
 .rp-bd{padding:20px;display:flex;flex-direction:column;gap:18px;overflow-y:auto;min-height:0;scrollbar-width:thin}
 .rp-f{border:0;padding:0;margin:0;min-width:0}
@@ -115,6 +126,7 @@ dialog.rp::backdrop{background:rgba(0,0,0,.62)}
 @media (max-width:520px){
   .rp-bd{padding:16px;gap:16px}
   .rp-two{grid-template-columns:1fr}
+  .rp-ask .rp-start button{padding:16px}
   .rp-drop{padding:18px 12px}
   .rp-drop b{font-size:16px}
   .rp-path{flex-direction:column}

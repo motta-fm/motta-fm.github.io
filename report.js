@@ -1,6 +1,7 @@
 // 홈페이지 제보 창 (A안: 로그 먼저). MottaReport.open("모드 id") 로 띄운다.
 // 버그 제보에는 로그나 진단 파일이 하나는 있어야 한다. 넣을 수 없으면 까닭을 고르게 하고, 그 까닭을 글 끝에 붙여 보낸다(2026-12-24).
-// 창 하나에 탭이 둘이다: 'bug' 버그 제보, 'idea' 아쉬운 점·바라는 점(글 한 칸만 꼭). open("모드 id", { topic: 'idea', version: '0.6.15' })
+// 창 하나에서 둘을 받는다: 'bug' 안 되거나 이상해요, 'idea' 바라는 점이 있어요(글 한 칸만 꼭). open("모드 id", { topic: 'idea', version: '0.6.15' })
+// topic: 'ask' 면 어느 쪽도 미리 고르지 않고 "어떤 이야기인가요?"부터 묻는다(2026-12-29). 게임 안 버튼과 홈페이지 맨 위 버튼이 이렇게 연다.
 // 모드 id 를 비우면(홈페이지 맨 위 버튼) 창 첫 칸에서 모드를 고르게 한다.
 // 필요한 것: report-core.js(이름 가리기·로그 읽기), report.css, window.MODS·OWNER(mods.js), window.REPORT_URL(접수 서버 주소).
 // 접수 서버가 받는 모양과 한도는 fm27-plugins-src 의 홈페이지-제보접수\worker\src\index.js 와 맞춘다.
@@ -147,11 +148,12 @@
           (window.MODS || []).map(function (m) { return '<option value="' + esc(m.id) + '">' + esc(m.name) + '</option>'; }).join('') +
         '</select></label>' +
         local('<button type="button" class="rp-x" data-close aria-label="닫기">×</button></div></header>', '<button type="button" class="rp-x" data-close aria-label="Close">×</button></div></header>') +
-      local('<div class="rp-tabs" role="group" aria-label="무엇을 보낼까요?" data-tabs>', '<div class="rp-tabs" role="group" aria-label="What would you like to send?" data-tabs>') +
-        local('<button type="button" data-topic="bug">버그 제보</button><button type="button" data-topic="idea">아쉬운 점·바라는 점</button></div>', '<button type="button" data-topic="bug">Bug report</button><button type="button" data-topic="idea">Feedback</button></div>') +
-
       '<div class="rp-view" data-view="form">' +
       '<div class="rp-bd">' +
+        '<div class="rp-f rp-start" role="group" aria-labelledby="rpAsk"><h3 id="rpAsk">' + local('어떤 이야기인가요?', 'What is this about?') + '</h3><div>' +
+          '<button type="button" data-topic="bug"><b>' + local('안 되거나 이상해요', "Something's wrong") + '</b><span>' + local('창이 안 열림, 값이 틀림, 게임이 꺼짐<br>로그 파일이 있으면 원인을 찾기 쉬워요.', 'A window won\'t open, a value is wrong, the game closes<br>A log file helps us find the cause.') + '</span><i aria-hidden="true">›</i></button>' +
+          '<button type="button" data-topic="idea"><b>' + local('바라는 점이 있어요', 'I have a suggestion') + '</b><span>' + local('있었으면 하는 기능, 쓰면서 불편한 점<br>한 줄만 적어도 돼요.', 'A missing feature, something inconvenient<br>One line is enough.') + '</span><i aria-hidden="true">›</i></button>' +
+        '</div></div>' +
         local('<fieldset class="rp-f" data-choose hidden><legend class="rp-l"><span>어떤 모드인가요?<i class="rp-need">꼭</i></span></legend><div class="rp-chips">', '<fieldset class="rp-f" data-choose hidden><legend class="rp-l"><span>Which mod?<i class="rp-need">Required</i></span></legend><div class="rp-chips">') +
           (window.MODS || []).map(function (m) { return '<label class="rp-chip"><input type="radio" name="rpMod" value="' + esc(m.id) + '"><span>' + esc(m.name) + '</span></label>'; }).join('') +
         '</div></fieldset>' +
@@ -187,7 +189,7 @@
         local('<div class="rp-f"><label class="rp-l" for="rpText"><span><span data-text-name></span><i class="rp-need">꼭</i></span></label>', '<div class="rp-f"><label class="rp-l" for="rpText"><span><span data-text-name></span><i class="rp-need">Required</i></span></label>') +
           '<textarea class="rp-ta" id="rpText" maxlength="' + CFG.textMax + '"></textarea></div>' +
 
-        local('<fieldset class="rp-f" data-for="idea"><legend class="rp-l"><span>어떤 이야기인가요?</span><small>선택</small></legend><div class="rp-chips">', '<fieldset class="rp-f" data-for="idea"><legend class="rp-l"><span>Type of feedback</span><small>Optional</small></legend><div class="rp-chips">') +
+        local('<fieldset class="rp-f" data-for="idea"><legend class="rp-l"><span>어느 쪽에 가까운가요?</span><small>선택</small></legend><div class="rp-chips">', '<fieldset class="rp-f" data-for="idea"><legend class="rp-l"><span>Type of feedback</span><small>Optional</small></legend><div class="rp-chips">') +
           IDEAS.map(function (k) { return '<label class="rp-chip"><input type="radio" name="rpIdea" value="' + k + '"><span>' + label(k) + '</span></label>'; }).join('') +
         '</div></fieldset>' +
 
@@ -300,6 +302,7 @@
 
   async function take(fileList) {
     if (S.sending) return;
+    if (!S.topic) { S.topic = 'bug'; paintTopic(); paintSend(); } // 고르기 전에 파일부터 놓으면 그 파일을 넣는 칸이 있는 쪽을 연다
     // 먼저 따로 담아 둔다. 고르는 칸을 비우거나 끌어다 놓기가 끝나면 원래 목록은 비어 버린다.
     fileList = [].slice.call(fileList);
     var problems = [], mine = S, topic = S.topic;
@@ -309,7 +312,7 @@
       try {
         var ext = extOf(f.name);
         if (/^image\//.test(f.type) || /^(png|jpe?g|webp|bmp|gif)$/.test(ext)) await takeShot(f);
-        else if (S.topic === 'idea') throw new Error(local('여기에는 그림만 넣을 수 있습니다. 로그와 진단 파일은 [버그 제보]에 넣어 주세요.', 'Only images are accepted here. Attach logs and diagnostics under Bug report.'));
+        else if (S.topic === 'idea') throw new Error(local('여기에는 그림만 넣을 수 있습니다. 로그와 진단 파일은 [안 되거나 이상해요]에 넣어 주세요.', 'Only images are accepted here. Attach logs and diagnostics under "Something\'s wrong".'));
         else if (ext === 'zip' || f.type === 'application/zip' || f.type === 'application/x-zip-compressed') await takeZip(f);
         else await takeText(f);
       } catch (err) { problems.push(err.message || local('파일을 읽지 못했습니다.', 'Could not read file.')); }
@@ -435,6 +438,7 @@
   function paintTopic() {
     var idea = S.topic === 'idea';
     [].forEach.call(dlg.querySelectorAll('[data-for]'), function (el) { el.hidden = el.dataset.for !== S.topic; });
+    dlg.classList.toggle('rp-ask', !S.topic); // 아직 안 골랐으면 질문만 보인다
     paintKindBox();
     [].forEach.call(dlg.querySelectorAll('[data-topic]'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.topic === S.topic)); });
     q('[data-text-name]').textContent = idea ? local('쓰면서 아쉬웠던 것 하나만 알려 주세요', 'What could be better?') : local('생긴 일', 'What happened?');
@@ -450,14 +454,14 @@
   function paintKindBox() { q('[data-kindbox]').hidden = S.topic === 'idea' || !S.mod; } // 문제 종류는 모드마다 달라서 모드를 고른 뒤에 보인다
   function paintFoot() {
     var m = modOf(S.mod);
-    q('[data-foot]').innerHTML = S.topic === 'idea' ? local('로그인 없이 보내고, 만든 사람만 봅니다.', 'No sign-in. Only the developer sees your submission.')
+    q('[data-foot]').innerHTML = S.topic !== 'bug' ? local('로그인 없이 보내고, 만든 사람만 봅니다.', 'No sign-in. Only the developer sees your submission.')
       : local("'꼭' ", "Complete ") + (S.choose ? local('네', 'four') : local('세', 'three')) + local(' 칸을 채우면 보낼 수 있습니다.<br>로그인 없이 보내고, 만든 사람만 봅니다. ', '  required fields before sending.<br>No sign-in. Only the developer sees your submission. ') +
         (m ? '<a href="https://github.com/' + esc(window.OWNER) + '/' + esc(m.repo) + local('/issues/new/choose" target="_blank" rel="noopener">GitHub에 쓰기</a>', '/issues/new/choose" target="_blank" rel="noopener">Post on GitHub</a>') : '');
   }
 
   function paintMod() {
     var m = modOf(S.mod);
-    q('[data-mod]').textContent = m ? m.name : local('아쉬운 점 · 버그 남기기', 'Feedback & bug reports');
+    q('[data-mod]').textContent = m ? m.name : local('의견 · 오류 남기기', 'Feedback & bug reports');
     q('[data-pick]').value = S.mod;
     q('[data-choose]').hidden = !S.choose;
     q('[data-pickbox]').hidden = S.choose; // 고르는 칸이 창 안에 있으면 위의 local('모드 바꾸기', 'Change mod')는 겹친다
@@ -597,7 +601,6 @@
     q('[data-view="form"]').hidden = true;
     q('[data-view="done"]').hidden = false;
     q('[data-pickbox]').hidden = true;
-    q('[data-tabs]').hidden = true;
     q('#rpTitle').textContent = local('보냈습니다', 'Sent');
     if (S.shot && S.shot.url) URL.revokeObjectURL(S.shot.url);
     S = fresh(S.mod);
@@ -619,7 +622,6 @@
       q('[data-more]').open = false;
       q('[data-howbox]').hidden = true;
       q('#rpTitle').innerHTML = '<em data-mod></em>';
-      q('[data-tabs]').hidden = false;
       q('[data-view="form"]').hidden = false;
       q('[data-view="done"]').hidden = true;
       showErr('');
@@ -629,7 +631,7 @@
     showErr(''); // 닫기 전에 뜬 안내가 다른 탭에 남지 않게
     [].forEach.call(dlg.querySelectorAll('.rp-bad'), function (x) { x.classList.remove('rp-bad'); });
     S.choose = choose;
-    S.topic = opt.topic === 'idea' ? 'idea' : 'bug';
+    S.topic = opt.topic === 'ask' ? '' : opt.topic === 'idea' ? 'idea' : 'bug';
     if (opt.version) S.version = String(opt.version);
     paintTopic(); paintMod(); paintFiles(); paintSend();
     if (!dlg.open) {

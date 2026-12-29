@@ -173,9 +173,9 @@ const REPORT_URL = "https://motta-fm-report.motta-fm.workers.dev";
 window.REPORT_URL = REPORT_URL;
 let reportParts;
 const loadReport = () => reportParts || (reportParts = new Promise((ok, no) => {
-  const css = document.createElement("link"); css.rel = "stylesheet"; css.href = "report.css?v=log1"; document.head.appendChild(css);
+  const css = document.createElement("link"); css.rel = "stylesheet"; css.href = "report.css?v=ask1"; document.head.appendChild(css);
   const add = (src, next) => { const s = document.createElement("script"); s.src = src; s.onload = next; s.onerror = () => { reportParts = null; no(); }; document.head.appendChild(s); };
-  add("report-core.js?v=turf100", () => add("report.js?v=turf100", ok));
+  add("report-core.js?v=turf100", () => add("report.js?v=ask1", ok));
 }));
 document.addEventListener("click", e => {
   const a = e.target.closest && e.target.closest("a[data-report]");
@@ -184,7 +184,7 @@ document.addEventListener("click", e => {
   loadReport().then(() => MottaReport.open(a.dataset.report, { topic: a.dataset.topic }), () => { location.href = a.href; });
 });
 
-// 게임 안의 [한 줄 남기기]가 여는 주소: ?say=<모드 id>&v=<모드 버전>#<모드 id>. 그 모드의 아쉬운 점 창을 바로 띄운다.
+// 게임 안의 [오류 제보 및 의견]이 여는 주소: ?say=<모드 id>&v=<모드 버전>#<모드 id>. 그 모드의 제보 창을 띄우고 어떤 이야기인지부터 묻는다.
 (() => {
   const ask = new URLSearchParams(location.search), id = ask.get("say"), m = id && byId(id);
   if (!id) return;
@@ -192,5 +192,5 @@ document.addEventListener("click", e => {
   if (!m || !REPORT_URL) return;
   const v = /^[0-9][0-9A-Za-z.+-]{0,19}$/.test(ask.get("v") || "") ? ask.get("v") : "";
   show(MODS.indexOf(m));
-  loadReport().then(() => MottaReport.open(m.id, { topic: "idea", version: v }), () => {});
+  loadReport().then(() => MottaReport.open(m.id, { topic: "ask", version: v }), () => {});
 })();

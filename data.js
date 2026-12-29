@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-29T00:22:09.162Z",
-  "total": 39981,
+  "updated": "2026-12-29T02:12:35.837Z",
+  "total": 40072,
   "mods": {
     "playtime": {
       "tag": "v0.53.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5576,
+      "downloads": 5578,
       "versions": [
         {
           "tag": "v0.53.0-beta",
           "date": "2026-12-27T05:50:17Z",
-          "downloads": 393
+          "downloads": 395
         },
         {
           "tag": "v0.52.1-beta",
@@ -270,24 +270,29 @@ window.MOD_DATA = {
       }
     },
     "chore": {
-      "tag": "v0.8.2-beta",
-      "date": "2026-12-28T04:45:33Z",
-      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.8.2-beta/MOTTA-FM27-ChoreButler-v0.8.2-beta.zip",
-      "size": 1640781,
-      "file": "MOTTA-FM27-ChoreButler-v0.8.2-beta.zip",
+      "tag": "v0.8.3-beta",
+      "date": "2026-12-29T02:11:47Z",
+      "url": "https://github.com/wakoop/fm27-chore-butler-kr/releases/download/v0.8.3-beta/MOTTA-FM27-ChoreButler-v0.8.3-beta.zip",
+      "size": 1645110,
+      "file": "MOTTA-FM27-ChoreButler-v0.8.3-beta.zip",
       "notes": [
-        "'모두 자동으로 맡기기'를 고르면 직접 정해 둔 칸까지 정말 모두 자동이 돼요",
-        "[모두 게임 추천으로]를 눌러도 추가 집중이 괜히 고정되지 않아요. 육성 규칙이 되돌릴 것만 고정해요",
-        "하나씩 고르기에서 자동으로 맡긴 선수는 그날 못 읽은 칸도 고정하지 않고, 읽히는 날 맞춰요"
+        "전술에 없는 자리도 훈련시킬 수 있어요. 공 소유 역할 목록 맨 아래의 [경기장에서 고르기]를 눌러 보세요",
+        "전술판에 전술에 없는 자리가 점선 원으로 보여요. 누르면 그 자리로 훈련을 바꿀 수 있어요",
+        "제보 버튼의 이름이 '오류 제보 및 의견'으로 바뀌었어요. 바라는 점도 여기로 보내 주세요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 15930,
+      "downloads": 15950,
       "versions": [
+        {
+          "tag": "v0.8.3-beta",
+          "date": "2026-12-29T02:11:47Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.8.2-beta",
           "date": "2026-12-28T04:45:33Z",
-          "downloads": 709
+          "downloads": 729
         },
         {
           "tag": "v0.8.1-beta",
@@ -458,13 +463,13 @@ window.MOD_DATA = {
         "If the record file is locked, the mod waits for it. Stars and past alerts no longer start out empty"
       ],
       "roadmap": [],
-      "downloads": 570,
+      "downloads": 571,
       "versions": [
         {
           "tag": "v1.2.2",
           "date": "2026-12-28T11:04:04Z",
-          "downloads": 9,
-          "updates": 150
+          "downloads": 10,
+          "updates": 158
         },
         {
           "tag": "v1.2.1",
@@ -588,12 +593,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1202,
+      "downloads": 1204,
       "versions": [
         {
           "tag": "v0.7.2-beta",
           "date": "2026-12-27T23:58:18Z",
-          "downloads": 86
+          "downloads": 88
         },
         {
           "tag": "v0.7.1-beta",
@@ -680,12 +685,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3354,
+      "downloads": 3362,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 511
+          "downloads": 519
         },
         {
           "tag": "v1.4.0",
@@ -790,12 +795,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 692,
+      "downloads": 693,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 348
+          "downloads": 349
         },
         {
           "tag": "v0.1.3-beta",
@@ -827,12 +832,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3464,
+      "downloads": 3470,
       "versions": [
         {
           "tag": "v0.8.2-beta",
           "date": "2026-12-27T06:11:31Z",
-          "downloads": 337
+          "downloads": 343
         },
         {
           "tag": "v0.8.1-beta",
@@ -934,12 +939,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 7795,
+      "downloads": 7836,
       "versions": [
         {
           "tag": "v0.4.2-beta",
           "date": "2026-12-28T13:32:37Z",
-          "downloads": 275
+          "downloads": 316
         },
         {
           "tag": "v0.4.1-beta",
@@ -1241,12 +1246,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 142,
+      "downloads": 143,
       "versions": [
         {
           "tag": "v0.3.1-beta",
           "date": "2026-12-26T05:06:48Z",
-          "downloads": 89
+          "downloads": 90
         },
         {
           "tag": "v0.3.0-beta",
@@ -1278,12 +1283,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 81,
+      "downloads": 83,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-27T14:27:40Z",
-          "downloads": 81
+          "downloads": 83
         }
       ],
       "issues": {
@@ -1305,12 +1310,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 0,
+      "downloads": 7,
       "versions": [
         {
           "tag": "v1.0.0",
           "date": "2026-12-29T00:18:17Z",
-          "downloads": 0
+          "downloads": 7
         }
       ],
       "issues": {

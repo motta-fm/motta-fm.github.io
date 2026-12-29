@@ -482,6 +482,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 44px}
  .mast::before{animation:unveil .72s ease-out both}
  @keyframes unveil{from{opacity:0;transform:translateY(5px)}}
  .changed{animation:appear .28s ease-out both}
+ #cards.game-view .changed{animation-fill-mode:backwards}
  .btn:active{transform:translateY(1px)}
  .btn.requested{animation:request .72s ease-out}
  @keyframes request{25%{background:#d0e6ff;color:#101722;box-shadow:0 0 0 4px #77b8ff30}}
@@ -498,13 +499,16 @@ footer{border-top:1px solid var(--line);padding:28px 0 44px}
  .maker::before{opacity:.26}
 }
 
-/* Match footage needs more room than the illustrated covers. */
+/* 게임 화면은 기본 삽화보다 넓게 표시한다. */
+#cards.game-view{grid-template-columns:repeat(2,minmax(0,1fr))}
+#cards.game-view .th{aspect-ratio:16/10;padding:0;background:#111214;border-color:var(--line)}
+#cards.game-view .card:is(:hover,:focus-visible,[aria-current=true]) .th{border-color:var(--blue)}
+#cards.game-view .th>img{object-fit:contain;filter:none}
 @media(max-width:720px){
  #cards.game-view{grid-template-columns:minmax(0,1fr);gap:28px}
  #cards.game-view .card small{flex-direction:row;font-size:13px}
  #cards.game-view .card b{font-size:17px}
  #cards.game-view .card .tag{font-size:14px}
- #cards.game-view .sample{padding-inline:2%}
 }
 #news #updates [hidden],#picker [hidden],#moreNews[hidden]{display:none}
 #moreNews{display:block;margin:0 auto 20px;padding:10px 18px;border:1px solid var(--line-strong);background:transparent;color:var(--dim);border-radius:5px;cursor:pointer;font:inherit;font-size:14px}

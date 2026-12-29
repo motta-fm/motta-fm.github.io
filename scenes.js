@@ -1,20 +1,21 @@
 (()=>{
-// 원본은 그대로 두고 400 × 250 기준으로 보여 줄 범위만 지정한다.
+// 원본 너비 400 기준 [파일, 왼쪽, 위, 너비, 높이]. 16:9 화면은 높이 225, 16:10은 250.
+// 설명과 화면이 한 장이면 게임 창을, 목록이 길면 제목과 주요 조작부를 함께 담는다.
 const scenes = {
-  playtime:  ["playtime-1", 28, 164, 118, 61],
-  chore:     ["chore-training", 112, 70, 113, 63],
-  transfer:  ["transfer-today", 194, 102, 145, 59],
-  hotline:   ["hotline-1", 27, 81, 92, 39],
-  recap:     ["recap-story-5", 8, 46, 246, 68],
-  advice:    ["card-advice", 6, 56, 269, 127],
-  loan:      ["loan-1", 27, 120, 138, 44],
-  complaint: ["complaint-1", 165, 84, 50, 34],
-  dof:       ["dof-2", 104, 31, 189, 70],
-  pk:        ["pk-1", 68, 50, 81, 67],
-  truth:     ["truth-1", 78, 20, 190, 95],
-  tabs:      ["tabs-1", 38, 26, 200, 96],
-  cardtuner: ["cardtuner-1", 100, 48, 215, 96],
-  turf:      ["turf-1", 40, 20, 190, 90]
+  playtime:  ["playtime-1", 175, 46, 215, 158],
+  chore:     ["chore-board", 36, 0, 328, 250],
+  transfer:  ["transfer-today", 55, 7, 290, 236],
+  hotline:   ["hotline-1", 0, 0, 400, 250],
+  recap:     ["recap-story-1", 0, 0, 400, 225],
+  advice:    ["advice-1", 118, 0, 164, 126],
+  loan:      ["loan-1", 176, 39, 213, 131],
+  complaint: ["complaint-1", 161, 62, 222, 140],
+  dof:       ["dof-4", 0, 0, 324, 183],
+  pk:        ["pk-1", 58, 4, 284, 180],
+  truth:     ["truth-9", 0, 0, 400, 225],
+  tabs:      ["tabs-3", 36, 13, 213, 133],
+  cardtuner: ["cardtuner-1", 0, 0, 400, 250],
+  turf:      ["turf-1", 0, 0, 400, 250]
 };
 // 삽화는 한 파일로 받고 모드 ID로 좌표를 고정한다.
 const art = {
@@ -33,10 +34,11 @@ window.thumbnail = function(m, gameView=false) {
   if (!scene) return `<span class="th"><img src="${"img/"+m.img+"-800.webp"}" alt="" loading="lazy"></span>`;
   const [file,x,y,w,h] = scene;
   const src = "img/" + file + ".webp";
-  const width = Math.min(100, 52 * w / h);
+  // 16:10 틀 안에서 선택한 범위의 가로와 세로가 모두 보이게 맞춘다.
+  const width = Math.min(100, 100 * (10 / 16) * w / h);
   return `<span class="th sample" aria-hidden="true">
     <span class="sample-screen" style="width:${width}%;aspect-ratio:${w}/${h}">
-      <img src="${src}" alt="" style="width:${40000/w}%;left:${-100*x/w}%;top:${-100*y/h}%">
+      <img src="${src}" alt="" loading="lazy" style="width:${40000/w}%;left:${-100*x/w}%;top:${-100*y/h}%">
     </span>
   </span>`;
 };

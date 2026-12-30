@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-30T06:36:13.042Z",
-  "total": 41911,
+  "updated": "2026-12-30T07:25:15.331Z",
+  "total": 41948,
   "mods": {
     "playtime": {
       "tag": "v0.53.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5634,
+      "downloads": 5636,
       "versions": [
         {
           "tag": "v0.53.0-beta",
           "date": "2026-12-27T05:50:17Z",
-          "downloads": 451
+          "downloads": 453
         },
         {
           "tag": "v0.52.1-beta",
@@ -282,12 +282,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 16927,
+      "downloads": 16944,
       "versions": [
         {
           "tag": "v0.8.4-beta",
           "date": "2026-12-29T10:42:41Z",
-          "downloads": 580
+          "downloads": 597
         },
         {
           "tag": "v0.8.3-beta",
@@ -474,7 +474,7 @@ window.MOD_DATA = {
           "tag": "v1.2.2",
           "date": "2026-12-28T11:04:04Z",
           "downloads": 27,
-          "updates": 252
+          "updates": 253
         },
         {
           "tag": "v1.2.1",
@@ -690,12 +690,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3451,
+      "downloads": 3454,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 608
+          "downloads": 611
         },
         {
           "tag": "v1.4.0",
@@ -800,12 +800,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 702,
+      "downloads": 703,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 358
+          "downloads": 359
         },
         {
           "tag": "v0.1.3-beta",
@@ -825,24 +825,29 @@ window.MOD_DATA = {
       }
     },
     "loan": {
-      "tag": "v0.8.2-beta",
-      "date": "2026-12-27T06:11:31Z",
-      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.8.2-beta/MOTTA-FM27-LoanFit-v0.8.2-beta.zip",
-      "size": 1444877,
-      "file": "MOTTA-FM27-LoanFit-v0.8.2-beta.zip",
+      "tag": "v0.8.3-beta",
+      "date": "2026-12-30T07:24:19Z",
+      "url": "https://github.com/wakoop/fm27-loan-fit-kr/releases/download/v0.8.3-beta/MOTTA-FM27-LoanFit-v0.8.3-beta.zip",
+      "size": 1473908,
+      "file": "MOTTA-FM27-LoanFit-v0.8.3-beta.zip",
       "notes": [
-        "윈도우에서는 인게임 에디터(유료 DLC)가 없어도 주전 판정과 구단 비교가 돼요. 전에는 모든 선수가 '판정 보류'로 나왔어요",
-        "에디터가 정말 없는 게임에서는 아직 직접 보지 못했어요. 윈도우인데 그대로 '판정 보류'만 나오면 알려 주세요",
-        "능력을 확실히 읽지 못한 선수는 지어내지 않고 전처럼 '판정 보류'로 알려요. 맥에서는 아직 에디터가 있어야 해요"
+        "화면에 '임대 짐표' 아이콘이 생겼어요. 누르면 단축키처럼 창이 열려요",
+        "아이콘은 세이브를 열면 나오고 경기에 들어가면 숨어요. 끌어서 옮길 수 있고, ×로 숨기면 단축키로 창을 열거나 게임을 다시 켤 때 다시 나와요",
+        "업데이트 카드를 가방 끌고 임대 가는 선수 그림으로 바꿨어요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3507,
+      "downloads": 3508,
       "versions": [
+        {
+          "tag": "v0.8.3-beta",
+          "date": "2026-12-30T07:24:19Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.8.2-beta",
           "date": "2026-12-27T06:11:31Z",
-          "downloads": 380
+          "downloads": 381
         },
         {
           "tag": "v0.8.1-beta",
@@ -944,12 +949,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 8256,
+      "downloads": 8259,
       "versions": [
         {
           "tag": "v0.4.2-beta",
           "date": "2026-12-28T13:32:37Z",
-          "downloads": 736
+          "downloads": 739
         },
         {
           "tag": "v0.4.1-beta",
@@ -1061,12 +1066,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 555,
+      "downloads": 556,
       "versions": [
         {
           "tag": "v1.11.0",
           "date": "2026-12-26T09:01:36Z",
-          "downloads": 51
+          "downloads": 52
         },
         {
           "tag": "v1.10.1",
@@ -1251,12 +1256,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 195,
+      "downloads": 197,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-29T04:07:37Z",
-          "downloads": 52
+          "downloads": 54
         },
         {
           "tag": "v0.3.1-beta",
@@ -1320,12 +1325,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 114,
+      "downloads": 121,
       "versions": [
         {
           "tag": "v1.0.2",
           "date": "2026-12-30T02:50:22Z",
-          "downloads": 21
+          "downloads": 28
         },
         {
           "tag": "v1.0.1",

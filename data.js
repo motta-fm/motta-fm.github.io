@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-29T23:21:50.990Z",
-  "total": 41610,
+  "updated": "2026-12-30T02:51:02.199Z",
+  "total": 41749,
   "mods": {
     "playtime": {
       "tag": "v0.53.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5625,
+      "downloads": 5630,
       "versions": [
         {
           "tag": "v0.53.0-beta",
           "date": "2026-12-27T05:50:17Z",
-          "downloads": 442
+          "downloads": 447
         },
         {
           "tag": "v0.52.1-beta",
@@ -282,12 +282,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 16774,
+      "downloads": 16850,
       "versions": [
         {
           "tag": "v0.8.4-beta",
           "date": "2026-12-29T10:42:41Z",
-          "downloads": 428
+          "downloads": 504
         },
         {
           "tag": "v0.8.3-beta",
@@ -468,13 +468,13 @@ window.MOD_DATA = {
         "If the record file is locked, the mod waits for it. Stars and past alerts no longer start out empty"
       ],
       "roadmap": [],
-      "downloads": 584,
+      "downloads": 585,
       "versions": [
         {
           "tag": "v1.2.2",
           "date": "2026-12-28T11:04:04Z",
-          "downloads": 23,
-          "updates": 244
+          "downloads": 24,
+          "updates": 247
         },
         {
           "tag": "v1.2.1",
@@ -598,12 +598,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1224,
+      "downloads": 1227,
       "versions": [
         {
           "tag": "v0.7.2-beta",
           "date": "2026-12-27T23:58:18Z",
-          "downloads": 108
+          "downloads": 111
         },
         {
           "tag": "v0.7.1-beta",
@@ -690,12 +690,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3436,
+      "downloads": 3439,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 593
+          "downloads": 596
         },
         {
           "tag": "v1.4.0",
@@ -800,12 +800,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 700,
+      "downloads": 701,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 356
+          "downloads": 357
         },
         {
           "tag": "v0.1.3-beta",
@@ -837,12 +837,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3499,
+      "downloads": 3503,
       "versions": [
         {
           "tag": "v0.8.2-beta",
           "date": "2026-12-27T06:11:31Z",
-          "downloads": 372
+          "downloads": 376
         },
         {
           "tag": "v0.8.1-beta",
@@ -944,12 +944,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 8206,
+      "downloads": 8226,
       "versions": [
         {
           "tag": "v0.4.2-beta",
           "date": "2026-12-28T13:32:37Z",
-          "downloads": 686
+          "downloads": 706
         },
         {
           "tag": "v0.4.1-beta",
@@ -1168,12 +1168,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 316,
+      "downloads": 317,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-26T11:56:59Z",
-          "downloads": 148
+          "downloads": 149
         },
         {
           "tag": "v0.1.0-beta",
@@ -1199,12 +1199,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 317,
+      "downloads": 318,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-27T01:21:03Z",
-          "downloads": 77
+          "downloads": 78
         },
         {
           "tag": "v0.3.1-beta",
@@ -1251,12 +1251,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 193,
+      "downloads": 194,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-29T04:07:37Z",
-          "downloads": 50
+          "downloads": 51
         },
         {
           "tag": "v0.3.1-beta",
@@ -1293,12 +1293,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 107,
+      "downloads": 112,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-27T14:27:40Z",
-          "downloads": 107
+          "downloads": 112
         }
       ],
       "issues": {
@@ -1308,29 +1308,34 @@ window.MOD_DATA = {
       }
     },
     "turf": {
-      "tag": "v1.0.1",
-      "date": "2026-12-29T23:21:01Z",
-      "url": "https://github.com/wakoop/fm27-turf-tuner-kr/releases/download/v1.0.1/MOTTA-FM27-TurfTuner-v1.0.1.zip",
-      "size": 1370478,
-      "file": "MOTTA-FM27-TurfTuner-v1.0.1.zip",
+      "tag": "v1.0.2",
+      "date": "2026-12-30T02:50:22Z",
+      "url": "https://github.com/wakoop/fm27-turf-tuner-kr/releases/download/v1.0.2/MOTTA-FM27-TurfTuner-v1.0.2.zip",
+      "size": 1376979,
+      "file": "MOTTA-FM27-TurfTuner-v1.0.2.zip",
       "notes": [
-        "경기 중에 잔디 줄무늬가 잠깐 짙어졌다가 연해지던 깜빡임을 고쳤어요.",
-        "카메라가 바뀔 때 화면 밝기가 변했다가 돌아오던 것을 줄였어요. 설정 파일에서 끌 수 있어요.",
-        "잔디 창 맨 아래에 [오류 제보 및 의견] 단추가 생겼어요. 로그인 없이 보낼 수 있어요."
+        "흰 유니폼이 너무 하얗게 빛나 보이면 '선수 밝기'를 낮춰 보세요. 잔디 창(Ctrl+G)의 [선수]에 있어요.",
+        "'선수 밝기'는 처음에 '게임대로'예요. 낮추면 관중석과 하늘도 어두워지고, 잔디도 조금 어두워져요.",
+        "잔디 창과 업데이트 안내에 MOTTA 로고가 들어갔어요."
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 75,
+      "downloads": 93,
       "versions": [
+        {
+          "tag": "v1.0.2",
+          "date": "2026-12-30T02:50:22Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.0.1",
           "date": "2026-12-29T23:21:01Z",
-          "downloads": 0
+          "downloads": 17
         },
         {
           "tag": "v1.0.0",
           "date": "2026-12-29T00:18:17Z",
-          "downloads": 75
+          "downloads": 76
         }
       ],
       "issues": {

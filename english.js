@@ -22,7 +22,7 @@
    ["Inbox after filtering"]],
   loan:["Loan Playing Time","Will he start there or warm the bench?","Ctrl + Shift + L","BepInEx be.788+ · Tested in Korean",
    ["Compare the player with potential teammates in the same position.","See whether a starting spot is likely, contested or at risk.","Check whether players already on loan are getting their promised minutes."],
-   ["Starting chances and depth chart","Offer details","Club comparison","Promised and actual minutes","Quick guide"]],
+   ["Starting chances and depth chart","Offer details","Club comparison with training facilities","Promised and actual minutes"]],
   complaint:["Player Requests","Rotate for the cup and ease injured players back in.","Ctrl + Shift + B","Windows · BepInEx be.788+",
    ["Adjust how missed cup matches affect playing time.","Set a grace period after injury or rest.","Extend the interval between contract requests. The effect is still being tested."],
    ["Preferences","Cup and contract settings","Test results"]],

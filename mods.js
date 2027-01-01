@@ -288,11 +288,11 @@ window.MODS = [
   },
   {
     id: "cardtuner", repo: "fm27-card-tuner-kr", asset: /CardTuner.*\.zip$/i,
-    img: "cardtuner-1", imgAlt: "카드 조절기 설정 창",
+    img: "cardtuner-scope", imgAlt: "카드 조절기 설정 창",
     shots: [
-      { f: "cardtuner-1", alt: "설정 창: 첫 옐로, 바로 퇴장, 두 번째 옐로를 200으로 올린 모습" },
-      { f: "cardtuner-2", alt: "0으로 두면 카드가 점선으로 바뀜" },
-      { f: "cardtuner-3", alt: "세 항목을 200으로 두고 치른 경기: 토트넘 경고 9장, 퇴장 2명" }
+      { f: "cardtuner-scope", alt: "설정 창: 적용할 팀을 내 리그 전체로 고르고 세 항목을 199로 올린 모습" },
+      { f: "cardtuner-zero", alt: "다른 리그까지 고르고 0으로 둔 모습: 카드가 점선으로 바뀜" },
+      { f: "cardtuner-match", alt: "내 리그 전체를 199로 두었을 때 다른 팀끼리 한 경기: 경고 7장, 퇴장 4명" }
     ],
     name: "카드 조절기",
     tag: "옐로와 레드를 덜 받거나 더 받게", searchAlias: "카드 옐로카드 레드카드 경고 퇴장 누적 심판 판정 반칙 파울 Card Tuner",

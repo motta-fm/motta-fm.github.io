@@ -14,7 +14,7 @@ const scenes = {
   pk:        ["pk-1", 58, 4, 284, 180],
   truth:     ["truth-9", 0, 0, 400, 225],
   tabs:      ["tabs-3", 36, 13, 213, 133],
-  cardtuner: ["cardtuner-1", 0, 0, 400, 250],
+  cardtuner: ["cardtuner-scope", 0, 0, 400, 250],
   turf:      ["turf-1", 0, 0, 400, 250]
 };
 // 삽화는 한 파일로 받고 모드 ID로 좌표를 고정한다.

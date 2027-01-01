@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2027-01-01T17:29:24.966Z",
-  "total": 44050,
+  "updated": "2027-01-01T23:43:53.808Z",
+  "total": 44153,
   "mods": {
     "playtime": {
       "tag": "v0.53.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5720,
+      "downloads": 5724,
       "versions": [
         {
           "tag": "v0.53.0-beta",
           "date": "2026-12-27T05:50:17Z",
-          "downloads": 535
+          "downloads": 539
         },
         {
           "tag": "v0.52.1-beta",
@@ -282,12 +282,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 17634,
+      "downloads": 17649,
       "versions": [
         {
           "tag": "v0.8.4-beta",
           "date": "2026-12-29T10:42:41Z",
-          "downloads": 1277
+          "downloads": 1292
         },
         {
           "tag": "v0.8.3-beta",
@@ -468,12 +468,12 @@ window.MOD_DATA = {
         "If the record file is locked, the mod waits for it. Stars and past alerts no longer start out empty"
       ],
       "roadmap": [],
-      "downloads": 612,
+      "downloads": 614,
       "versions": [
         {
           "tag": "v1.2.2",
           "date": "2026-12-28T11:04:04Z",
-          "downloads": 51,
+          "downloads": 53,
           "updates": 341
         },
         {
@@ -690,12 +690,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3627,
+      "downloads": 3634,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 784
+          "downloads": 791
         },
         {
           "tag": "v1.4.0",
@@ -837,12 +837,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3945,
+      "downloads": 3983,
       "versions": [
         {
           "tag": "v0.8.4-beta",
           "date": "2027-01-01T14:43:36Z",
-          "downloads": 68
+          "downloads": 106
         },
         {
           "tag": "v0.8.3-beta",
@@ -954,12 +954,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 8647,
+      "downloads": 8667,
       "versions": [
         {
           "tag": "v0.4.2-beta",
           "date": "2026-12-28T13:32:37Z",
-          "downloads": 1127
+          "downloads": 1147
         },
         {
           "tag": "v0.4.1-beta",
@@ -1071,12 +1071,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 583,
+      "downloads": 584,
       "versions": [
         {
           "tag": "v1.11.1",
           "date": "2027-01-01T03:29:21Z",
-          "downloads": 20
+          "downloads": 21
         },
         {
           "tag": "v1.11.0",
@@ -1266,12 +1266,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 216,
+      "downloads": 219,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-29T04:07:37Z",
-          "downloads": 73
+          "downloads": 76
         },
         {
           "tag": "v0.3.1-beta",
@@ -1308,12 +1308,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 226,
+      "downloads": 237,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2027-01-01T10:14:53Z",
-          "downloads": 65
+          "downloads": 76
         },
         {
           "tag": "v0.1.0-beta",
@@ -1340,12 +1340,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 198,
+      "downloads": 200,
       "versions": [
         {
           "tag": "v1.0.2",
           "date": "2026-12-30T02:50:22Z",
-          "downloads": 105
+          "downloads": 107
         },
         {
           "tag": "v1.0.1",

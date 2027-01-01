@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2027-01-01T06:59:44.004Z",
-  "total": 43634,
+  "updated": "2027-01-01T10:15:31.308Z",
+  "total": 43722,
   "mods": {
     "playtime": {
       "tag": "v0.53.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5708,
+      "downloads": 5712,
       "versions": [
         {
           "tag": "v0.53.0-beta",
           "date": "2026-12-27T05:50:17Z",
-          "downloads": 523
+          "downloads": 527
         },
         {
           "tag": "v0.52.1-beta",
@@ -282,12 +282,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 17530,
+      "downloads": 17561,
       "versions": [
         {
           "tag": "v0.8.4-beta",
           "date": "2026-12-29T10:42:41Z",
-          "downloads": 1174
+          "downloads": 1204
         },
         {
           "tag": "v0.8.3-beta",
@@ -442,7 +442,7 @@ window.MOD_DATA = {
         {
           "tag": "v0.5.8-beta",
           "date": "2026-12-01T08:21:46Z",
-          "downloads": 278
+          "downloads": 279
         }
       ],
       "issues": {
@@ -474,7 +474,7 @@ window.MOD_DATA = {
           "tag": "v1.2.2",
           "date": "2026-12-28T11:04:04Z",
           "downloads": 48,
-          "updates": 328
+          "updates": 333
         },
         {
           "tag": "v1.2.1",
@@ -690,12 +690,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3594,
+      "downloads": 3604,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 751
+          "downloads": 761
         },
         {
           "tag": "v1.4.0",
@@ -800,12 +800,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 717,
+      "downloads": 718,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 373
+          "downloads": 374
         },
         {
           "tag": "v0.1.3-beta",
@@ -837,12 +837,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3856,
+      "downloads": 3861,
       "versions": [
         {
           "tag": "v0.8.3-beta",
           "date": "2026-12-30T07:24:19Z",
-          "downloads": 347
+          "downloads": 352
         },
         {
           "tag": "v0.8.2-beta",
@@ -949,12 +949,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 8573,
+      "downloads": 8598,
       "versions": [
         {
           "tag": "v0.4.2-beta",
           "date": "2026-12-28T13:32:37Z",
-          "downloads": 1053
+          "downloads": 1078
         },
         {
           "tag": "v0.4.1-beta",
@@ -1066,12 +1066,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 571,
+      "downloads": 576,
       "versions": [
         {
           "tag": "v1.11.1",
           "date": "2027-01-01T03:29:21Z",
-          "downloads": 8
+          "downloads": 13
         },
         {
           "tag": "v1.11.0",
@@ -1178,12 +1178,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 333,
+      "downloads": 335,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-26T11:56:59Z",
-          "downloads": 165
+          "downloads": 167
         },
         {
           "tag": "v0.1.0-beta",
@@ -1209,12 +1209,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 325,
+      "downloads": 327,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-27T01:21:03Z",
-          "downloads": 85
+          "downloads": 87
         },
         {
           "tag": "v0.3.1-beta",
@@ -1261,12 +1261,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 214,
+      "downloads": 215,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-29T04:07:37Z",
-          "downloads": 71
+          "downloads": 72
         },
         {
           "tag": "v0.3.1-beta",
@@ -1291,24 +1291,29 @@ window.MOD_DATA = {
       }
     },
     "cardtuner": {
-      "tag": "v0.1.0-beta",
-      "date": "2026-12-27T14:27:40Z",
-      "url": "https://github.com/wakoop/fm27-card-tuner-kr/releases/download/v0.1.0-beta/MOTTA-FM27-CardTuner-v0.1.0-beta.zip",
-      "size": 1342627,
-      "file": "MOTTA-FM27-CardTuner-v0.1.0-beta.zip",
+      "tag": "v0.2.0-beta",
+      "date": "2027-01-01T10:14:53Z",
+      "url": "https://github.com/wakoop/fm27-card-tuner-kr/releases/download/v0.2.0-beta/MOTTA-FM27-CardTuner-v0.2.0-beta.zip",
+      "size": 1355888,
+      "file": "MOTTA-FM27-CardTuner-v0.2.0-beta.zip",
       "notes": [
-        "Ctrl+Y로 우리 팀의 첫 경고, 바로 퇴장, 두 번째 경고를 따로 조절할 수 있어요",
-        "100은 게임 기본이에요. 바로 퇴장을 176 이상으로 올리면 일반 반칙에도 레드가 나올 수 있어요",
-        "설정에서 자동 업데이트와 업데이트 알림을 따로 끌 수 있어요"
+        "설정 창에서 적용할 팀을 고를 수 있어요: 내 팀만, 내 경기 두 팀, 내 리그 전체, 다른 리그까지",
+        "처음에는 전처럼 내 팀만이에요. 유소년 경기와 다른 팀끼리 하는 컵대회에는 적용하지 않아요",
+        "경기를 시작할 때 가끔 그 경기에 카드 설정이 적용되지 않던 일을 줄였어요"
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 159,
+      "downloads": 160,
       "versions": [
+        {
+          "tag": "v0.2.0-beta",
+          "date": "2027-01-01T10:14:53Z",
+          "downloads": 0
+        },
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-27T14:27:40Z",
-          "downloads": 159
+          "downloads": 160
         }
       ],
       "issues": {
@@ -1330,12 +1335,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 195,
+      "downloads": 196,
       "versions": [
         {
           "tag": "v1.0.2",
           "date": "2026-12-30T02:50:22Z",
-          "downloads": 102
+          "downloads": 103
         },
         {
           "tag": "v1.0.1",

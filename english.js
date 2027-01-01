@@ -28,7 +28,7 @@
    ["Preferences","Cup and contract settings","Test results"]],
   dof:["Director of Football","Hire the manager. Sign off on transfers. Run the club.","Ctrl + Shift + D","Paid In-Game Editor · BepInEx be.788+",
    ["Review appointments, contracts and club policy.","Approve recruitment requests, scouting reports and commercial deals.","Negotiate budgets with the board and appoint a caretaker if needed.","Build a career record season by season, and commit to a three-year plan the board reviews every year."],
-   ["Career record with finished seasons","The board asks for a three-year plan","A submitted plan with this season's progress","Match report","Transfer recommendation","Dismissal notice"],
+   ["Your office on a home match night","Manager contract and trust","Manager shortlist","Recruitment request in your club colours","Match report","The board asks for a three-year plan","Dismissal notice"],
    "Requires the paid In-Game Editor. Its use is recorded in your save. Optional AI news may incur extra charges if additional usage is enabled on your Claude account."],
   pk:["PK Tuner","Adjust how often each penalty type is taken and scored.","Ctrl + P","Windows · BepInEx be.788+",
    ["Set power shots, corners, low corners, regular shots and chips separately for penalties and shootouts. Set chip frequency to zero to disable Panenkas.","Apply your settings to all clubs, your team, your opponents or both teams in your matches.","Changes apply from the next penalty. You can restore the game defaults at any time."],

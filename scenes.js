@@ -10,7 +10,7 @@ const scenes = {
   advice:    ["advice-1", 118, 0, 164, 126],
   loan:      ["loan-1", 176, 39, 213, 131],
   complaint: ["complaint-1", 161, 62, 222, 140],
-  dof:       ["dof-4", 0, 0, 324, 183],
+  dof:       ["dof-room", 0, 0, 400, 250],
   pk:        ["pk-1", 58, 4, 284, 180],
   truth:     ["truth-9", 0, 0, 400, 225],
   tabs:      ["tabs-3", 36, 13, 213, 133],

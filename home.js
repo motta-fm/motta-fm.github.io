@@ -30,8 +30,8 @@ const shotsOf = m => {
  const frames=m.shots?.length?m.shots:[{f:m.img,alt:m.imgAlt,pos:m.imgPos}];
  return [...frames.filter(s=>!s.f.endsWith("-cover")),...frames.filter(s=>s.f.endsWith("-cover"))];
 };
-// 목록에는 게임 화면, 상세에는 표지를 사용한다. 교체된 단장 표지는 이전 캐시와 구분한다.
-const picture = (f, size = "") => `${IMG}${f}${size}.webp${f === "dof-cover" ? "?v=e231042" : ""}`;
+// 목록에는 게임 화면, 상세에는 표지를 사용한다.
+const picture = (f, size = "") => `${IMG}${f}${size}.webp`;
 const big = f => picture(f);
 const tiny = f => picture(f, "-400");
 const medium = f => picture(f, "-800");

@@ -1,6 +1,6 @@
 window.MOD_DATA = {
-  "updated": "2026-12-31T23:39:20.253Z",
-  "total": 43455,
+  "updated": "2027-01-01T03:30:24.173Z",
+  "total": 43542,
   "mods": {
     "playtime": {
       "tag": "v0.53.0-beta",
@@ -15,12 +15,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 5704,
+      "downloads": 5707,
       "versions": [
         {
           "tag": "v0.53.0-beta",
           "date": "2026-12-27T05:50:17Z",
-          "downloads": 519
+          "downloads": 522
         },
         {
           "tag": "v0.52.1-beta",
@@ -282,12 +282,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 17466,
+      "downloads": 17494,
       "versions": [
         {
           "tag": "v0.8.4-beta",
           "date": "2026-12-29T10:42:41Z",
-          "downloads": 1110
+          "downloads": 1138
         },
         {
           "tag": "v0.8.3-beta",
@@ -468,13 +468,13 @@ window.MOD_DATA = {
         "If the record file is locked, the mod waits for it. Stars and past alerts no longer start out empty"
       ],
       "roadmap": [],
-      "downloads": 608,
+      "downloads": 609,
       "versions": [
         {
           "tag": "v1.2.2",
           "date": "2026-12-28T11:04:04Z",
-          "downloads": 47,
-          "updates": 323
+          "downloads": 48,
+          "updates": 325
         },
         {
           "tag": "v1.2.1",
@@ -598,12 +598,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 1249,
+      "downloads": 1250,
       "versions": [
         {
           "tag": "v0.7.2-beta",
           "date": "2026-12-27T23:58:18Z",
-          "downloads": 133
+          "downloads": 134
         },
         {
           "tag": "v0.7.1-beta",
@@ -690,12 +690,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3574,
+      "downloads": 3586,
       "versions": [
         {
           "tag": "v2.0.0",
           "date": "2026-12-26T13:51:11Z",
-          "downloads": 731
+          "downloads": 743
         },
         {
           "tag": "v1.4.0",
@@ -800,12 +800,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 715,
+      "downloads": 716,
       "versions": [
         {
           "tag": "v0.1.4-beta",
           "date": "2026-12-16T01:00:30Z",
-          "downloads": 371
+          "downloads": 372
         },
         {
           "tag": "v0.1.3-beta",
@@ -837,12 +837,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 3841,
+      "downloads": 3848,
       "versions": [
         {
           "tag": "v0.8.3-beta",
           "date": "2026-12-30T07:24:19Z",
-          "downloads": 332
+          "downloads": 339
         },
         {
           "tag": "v0.8.2-beta",
@@ -949,12 +949,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 8534,
+      "downloads": 8555,
       "versions": [
         {
           "tag": "v0.4.2-beta",
           "date": "2026-12-28T13:32:37Z",
-          "downloads": 1014
+          "downloads": 1035
         },
         {
           "tag": "v0.4.1-beta",
@@ -1054,24 +1054,29 @@ window.MOD_DATA = {
       }
     },
     "dof": {
-      "tag": "v1.11.0",
-      "date": "2026-12-26T09:01:36Z",
-      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.11.0/MOTTA-FM27-DirectorOfFootball-v1.11.0.zip",
-      "size": 3350070,
-      "file": "MOTTA-FM27-DirectorOfFootball-v1.11.0.zip",
+      "tag": "v1.11.1",
+      "date": "2027-01-01T03:29:21Z",
+      "url": "https://github.com/wakoop/fm27-director-of-football-kr/releases/download/v1.11.1/MOTTA-FM27-DirectorOfFootball-v1.11.1.zip",
+      "size": 7604637,
+      "file": "MOTTA-FM27-DirectorOfFootball-v1.11.1.zip",
       "notes": [
-        "단장실이 구단 색으로 바뀝니다.",
-        "선수를 사기 전에 감독과 상의할 수 있습니다.",
-        "추천을 안 따랐다고 바로 신뢰도가 깎이지 않습니다."
+        "결재할 서류가 없으면 단장의 방이 나옵니다.",
+        "방은 낮, 노을, 홈경기 날의 밤으로 바뀌고 구단 색을 입습니다.",
+        "감독이 선수를 엉뚱한 자리에 교체해 넣던 것을 고쳤습니다."
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 562,
+      "downloads": 563,
       "versions": [
+        {
+          "tag": "v1.11.1",
+          "date": "2027-01-01T03:29:21Z",
+          "downloads": 0
+        },
         {
           "tag": "v1.11.0",
           "date": "2026-12-26T09:01:36Z",
-          "downloads": 58
+          "downloads": 59
         },
         {
           "tag": "v1.10.1",
@@ -1173,12 +1178,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 331,
+      "downloads": 332,
       "versions": [
         {
           "tag": "v0.2.0-beta",
           "date": "2026-12-26T11:56:59Z",
-          "downloads": 163
+          "downloads": 164
         },
         {
           "tag": "v0.1.0-beta",
@@ -1256,12 +1261,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 211,
+      "downloads": 213,
       "versions": [
         {
           "tag": "v0.3.2-beta",
           "date": "2026-12-29T04:07:37Z",
-          "downloads": 68
+          "downloads": 70
         },
         {
           "tag": "v0.3.1-beta",
@@ -1298,12 +1303,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 146,
+      "downloads": 152,
       "versions": [
         {
           "tag": "v0.1.0-beta",
           "date": "2026-12-27T14:27:40Z",
-          "downloads": 146
+          "downloads": 152
         }
       ],
       "issues": {
@@ -1325,12 +1330,12 @@ window.MOD_DATA = {
       ],
       "notesEn": [],
       "roadmap": [],
-      "downloads": 189,
+      "downloads": 192,
       "versions": [
         {
           "tag": "v1.0.2",
           "date": "2026-12-30T02:50:22Z",
-          "downloads": 96
+          "downloads": 99
         },
         {
           "tag": "v1.0.1",
